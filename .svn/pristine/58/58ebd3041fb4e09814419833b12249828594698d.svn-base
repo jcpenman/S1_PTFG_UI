@@ -1,0 +1,18 @@
+#Tue Apr 13 18:47:48 BST 2010
+javax.portlet.preference.name.ExecuteLock=ExecuteLock
+javax.portlet.preference.description.ShowDebug=
+javax.portlet.preference.name.ReferenceIDType=ReferenceIDType
+javax.portlet.preference.name.SuppressMessages=SuppressMessages
+javax.portlet.preference.description.ReferenceID=
+javax.portlet.preference.name.TaskViewAlias=TaskViewAlias
+javax.portlet.preference.description.SuppressMessages=
+javax.portlet.keywords=
+javax.portlet.preference.name.ShowDebug=ShowDebug
+javax.portlet.preference.description.ExecuteLock=
+javax.portlet.short-title=
+javax.portlet.preference.name.EditMode=EditMode
+javax.portlet.preference.description.TaskViewAlias=
+javax.portlet.title=RequestLock
+javax.portlet.preference.description.ReferenceIDType=
+javax.portlet.preference.description.EditMode=
+javax.portlet.preference.name.ReferenceID=ReferenceID

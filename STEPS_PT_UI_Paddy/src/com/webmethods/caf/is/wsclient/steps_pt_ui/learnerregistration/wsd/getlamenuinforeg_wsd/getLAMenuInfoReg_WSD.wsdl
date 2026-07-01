@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerRegistration/WSD/getLAMenuInfoReg_WSD" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getLAMenuInfoReg_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerRegistration/WSD/getLAMenuInfoReg_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerRegistration/WSD/getLAMenuInfoReg_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerRegistration/WSD/getLAMenuInfoReg_WSD">
+          
+          <xsd:complexType name="getLAMenuInfoReg">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getLAMenuInfoRegResponse">
+            <xsd:sequence>
+              <xsd:element name="StatusDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="RejectDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="LearningProviderDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="CourseTypeDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="CourseLevelDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="DebtStatusDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="IncomeEvidDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="GenericDD">
+            <xsd:sequence>
+              <xsd:element name="value" nillable="true" type="xsd:string"/>
+              <xsd:element name="label" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfGenericDD">
+<xsd:sequence>
+			<xsd:element name="ArrayOfGenericDDItem" type="tns:GenericDD" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getLAMenuInfoReg" type="tns:getLAMenuInfoReg"/>
+			<xsd:element name="getLAMenuInfoRegResponse" type="tns:getLAMenuInfoRegResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getLAMenuInfoReg_WSD_PortType_getLAMenuInfoReg">
+    <wsdl:part name="parameters" element="tns:getLAMenuInfoReg">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getLAMenuInfoReg_WSD_PortType_getLAMenuInfoRegResponse">
+    <wsdl:part name="parameters" element="tns:getLAMenuInfoRegResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getLAMenuInfoReg_WSD_PortType">
+    <wsdl:operation name="getLAMenuInfoReg">
+      <wsdl:input message="tns:getLAMenuInfoReg_WSD_PortType_getLAMenuInfoReg">
+    </wsdl:input>
+      <wsdl:output message="tns:getLAMenuInfoReg_WSD_PortType_getLAMenuInfoRegResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_LearnerRegistration_WSD_getLAMenuInfoReg_WSD_Binder" type="tns:getLAMenuInfoReg_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getLAMenuInfoReg">
+      <soap:operation soapAction="STEPS_PT_UI_LearnerRegistration_WSD_getLAMenuInfoReg_WSD_Binder_getLAMenuInfoReg" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getLAMenuInfoReg_WSD">
+    <wsdl:port name="STEPS_PT_UI_LearnerRegistration_WSD_getLAMenuInfoReg_WSD_Port" binding="tns:STEPS_PT_UI_LearnerRegistration_WSD_getLAMenuInfoReg_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.LearnerRegistration.WSD:getLAMenuInfoReg_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

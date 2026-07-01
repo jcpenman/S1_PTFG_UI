@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="sendPaymentReports_WSD" targetNamespace="http://saas208/StEPS_PartTime_Interfaces.reports.utilities" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:tns="http://saas208/StEPS_PartTime_Interfaces.reports.utilities" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas208/StEPS_PartTime_Interfaces.reports.utilities" xmlns:tns="http://saas208/StEPS_PartTime_Interfaces.reports.utilities" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="sendPaymentReports" type="tns:sendPaymentReports"/>
+          <xsd:element name="sendPaymentReportsResponse" type="tns:sendPaymentReportsResponse"/>
+          <xsd:complexType name="sendPaymentReports">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="sendPaymentReportsResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_message" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="sendPaymentReports_WSD_PortType_sendPaymentReports">
+    <wsdl:part name="parameters" element="tns:sendPaymentReports">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="sendPaymentReports_WSD_PortType_sendPaymentReportsResponse">
+    <wsdl:part name="parameters" element="tns:sendPaymentReportsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="sendPaymentReports_WSD_PortType">
+    <wsdl:operation name="sendPaymentReports">
+      <wsdl:input message="tns:sendPaymentReports_WSD_PortType_sendPaymentReports">
+    </wsdl:input>
+      <wsdl:output message="tns:sendPaymentReports_WSD_PortType_sendPaymentReportsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="StEPS_PartTime_Interfaces_reports_utilities_sendPaymentReports_WSD_Binder" type="tns:sendPaymentReports_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="sendPaymentReports">
+      <soap:operation soapAction="StEPS_PartTime_Interfaces_reports_utilities_sendPaymentReports_WSD_Binder_sendPaymentReports" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="StEPS_PartTime_Interfaces.reports.utilities.sendPaymentReports_WSD">
+    <wsdl:port name="StEPS_PartTime_Interfaces_reports_utilities_sendPaymentReports_WSD_Port" binding="tns:StEPS_PartTime_Interfaces_reports_utilities_sendPaymentReports_WSD_Binder">
+      <soap:address location="http://saas208:5555/ws/StEPS_PartTime_Interfaces.reports.utilities.sendPaymentReports_WSD/StEPS_PartTime_Interfaces_reports_utilities_sendPaymentReports_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

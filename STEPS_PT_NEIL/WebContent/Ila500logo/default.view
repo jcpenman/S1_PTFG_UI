@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='Ila500logodefaultviewview' />
+  <property name='preferencesBean' value='Ila500logo' />
+  <design-time-attribute name='portlet' value='ILA500Logo' />
+  <design-time-attribute name='convertedFile' value='true' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='logoForm' />
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow' />
+      <property name='width' value='135px' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell' />
+        <property name='width' value='100px' />
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText' />
+          <property name='style' value='font-size:20px;' />
+          <property name='value' value='ILA500 &#13;&#10;System' />
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

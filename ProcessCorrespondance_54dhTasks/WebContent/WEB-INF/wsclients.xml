@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Tasks.WSD:getAppStatus_WSD" name="getAppStatus_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.getappstatus_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/tasks/wsd/getappstatus_wsd/getAppStatus_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Tasks.WSD:getAppStatus_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.getappstatus_wsd.IgetAppStatus_WSD_PortType">
+<wsclient managedBean="GetAppStatusPCQA" operation="getAppStatus"/>
+<wsclient managedBean="GetAppStatusLC" operation="getAppStatus"/>
+<wsclient managedBean="GetAppStatusLCQA" operation="getAppStatus"/>
+<wsclient managedBean="GetAppStatusPC" operation="getAppStatus"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Tasks.WSD:assignToFinanceRole_WSD" name="assignToFinanceRole_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.assigntofinancerole_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/tasks/wsd/assigntofinancerole_wsd/assignToFinanceRole_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Tasks.WSD:assignToFinanceRole_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.assigntofinancerole_wsd.IassignToFinanceRole_WSD_PortType">
+<wsclient managedBean="AssignToFinanceRolePC" operation="assignToFinanceRole"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Tasks.WSD:assignToFinanceRole" name="assignToFinanceRole" package="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.assigntofinancerole" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/tasks/wsd/assigntofinancerole/assignToFinanceRole.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Tasks.WSD:assignToFinanceRole?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.assigntofinancerole.ISTEPS_PT_UITasksWSD_assignToFinanceRole_PortType">
+<wsclient managedBean="AssignToFinanceRole" operation="assignToFinanceRole"/>
+</wsproxy>
+</webservice>
+</wsclients>

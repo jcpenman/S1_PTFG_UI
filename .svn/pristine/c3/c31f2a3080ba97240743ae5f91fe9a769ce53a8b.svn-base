@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getNoteIdAndDesription" targetNamespace="http://gv37eda/STEPS_PT_UI.CaseworkerNote.WSD" xmlns:tns="http://gv37eda/STEPS_PT_UI.CaseworkerNote.WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://gv37eda/STEPS_PT_UI.CaseworkerNote.WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://gv37eda/STEPS_PT_UI.CaseworkerNote.WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+          
+          <xsd:complexType name="getNoteIDAndDescription">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getNoteIDAndDescriptionResponse">
+            <xsd:sequence>
+              <xsd:element name="noteTypeIdAndDescriptionDoc" nillable="true" type="tns:ArrayOfnoteTypeIdAndDescriptionDoc"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="noteTypeIdAndDescriptionDoc">
+            <xsd:sequence>
+              <xsd:element name="note_type_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="description" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfnoteTypeIdAndDescriptionDoc">
+<xsd:sequence>
+			<xsd:element name="ArrayOfnoteTypeIdAndDescriptionDocItem" type="tns:noteTypeIdAndDescriptionDoc" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getNoteIDAndDescription" type="tns:getNoteIDAndDescription"/>
+			<xsd:element name="getNoteIDAndDescriptionResponse" type="tns:getNoteIDAndDescriptionResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getNoteIDAndDescriptionResponse">
+    <wsdl:part name="parameters" element="tns:getNoteIDAndDescriptionResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getNoteIDAndDescription">
+    <wsdl:part name="parameters" element="tns:getNoteIDAndDescription">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="STEPS_PT_UI.CaseworkerNote.WSD_getNoteIdAndDesription_PortType">
+    <wsdl:operation name="getNoteIDAndDescription">
+      <wsdl:input message="tns:getNoteIDAndDescription">
+    </wsdl:input>
+      <wsdl:output message="tns:getNoteIDAndDescriptionResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI.CaseworkerNote.WSD_getNoteIdAndDesription_Binder" type="tns:STEPS_PT_UI.CaseworkerNote.WSD_getNoteIdAndDesription_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getNoteIDAndDescription">
+      <soap:operation soapAction="STEPS_PT_UI.CaseworkerNote.WSD_getNoteIdAndDesription_Binder_getNoteIDAndDescription" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getNoteIdAndDesription">
+    <wsdl:port name="STEPS_PT_UI.CaseworkerNote.WSD_getNoteIdAndDesription_Port" binding="tns:STEPS_PT_UI.CaseworkerNote.WSD_getNoteIdAndDesription_Binder">
+      <soap:address location="http://gv37eda:5555/ws/STEPS_PT_UI.CaseworkerNote.WSD:getNoteIdAndDesription"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

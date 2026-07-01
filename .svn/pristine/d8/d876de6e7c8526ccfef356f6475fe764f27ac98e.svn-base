@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="WSD_getEnquiriesByLearnerId" targetNamespace="http://s5871v/STEPS_PT_UI.StudentEnquiry.WSD:WSD_getEnquiriesByLearnerId" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://s5871v/STEPS_PT_UI.StudentEnquiry.WSD:WSD_getEnquiriesByLearnerId" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://s5871v/STEPS_PT_UI.StudentEnquiry.WSD:WSD_getEnquiriesByLearnerId" xmlns:tns="http://s5871v/STEPS_PT_UI.StudentEnquiry.WSD:WSD_getEnquiriesByLearnerId" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="FS_getEnquiriesByLearnerId" type="tns:FS_getEnquiriesByLearnerId"/>
+          <xsd:element name="FS_getEnquiriesByLearnerIdResponse" type="tns:FS_getEnquiriesByLearnerIdResponse"/>
+          <xsd:complexType name="FS_getEnquiriesByLearnerId">
+            <xsd:sequence>
+              <xsd:element name="learnerId" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="FS_getEnquiriesByLearnerIdResponse">
+            <xsd:sequence>
+              <xsd:element maxOccurs="unbounded" name="EnquiryList" nillable="true" type="tns:StudentEnquiry"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="StudentEnquiry">
+            <xsd:sequence>
+              <xsd:element name="enquiryId" nillable="true" type="xsd:string"/>
+              <xsd:element name="learnerId" nillable="true" type="xsd:string"/>
+              <xsd:element name="enquiryType" nillable="true" type="xsd:string"/>
+              <xsd:element name="enquiryText" nillable="true" type="xsd:string"/>
+              <xsd:element name="enquiryDateDisplay" nillable="true" type="xsd:string"/>
+              <xsd:element name="enquiryDateSortable" nillable="true" type="xsd:string"/>
+              <xsd:element name="sessionCode" nillable="true" type="xsd:string"/>
+              <xsd:element name="isViewed" nillable="true" type="xsd:string"/>
+              <xsd:element name="lastUpdatedBy" nillable="true" type="xsd:string"/>
+              <xsd:element name="lastUpdatedOn" nillable="true" type="xsd:string"/>
+              <xsd:element name="createdDate" nillable="true" type="xsd:string"/>
+              <xsd:element name="enquiryTextSummary" nillable="true" type="xsd:string"/>
+              <xsd:element name="enquiryTypeDescription" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="WSD_getEnquiriesByLearnerId_PortType_FS_getEnquiriesByLearnerId">
+    <wsdl:part name="parameters" element="tns:FS_getEnquiriesByLearnerId">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="WSD_getEnquiriesByLearnerId_PortType_FS_getEnquiriesByLearnerIdResponse">
+    <wsdl:part name="parameters" element="tns:FS_getEnquiriesByLearnerIdResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="WSD_getEnquiriesByLearnerId_PortType">
+    <wsdl:operation name="FS_getEnquiriesByLearnerId">
+      <wsdl:input message="tns:WSD_getEnquiriesByLearnerId_PortType_FS_getEnquiriesByLearnerId">
+    </wsdl:input>
+      <wsdl:output message="tns:WSD_getEnquiriesByLearnerId_PortType_FS_getEnquiriesByLearnerIdResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_StudentEnquiry_WSD_WSD_getEnquiriesByLearnerId_Binder" type="tns:WSD_getEnquiriesByLearnerId_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="FS_getEnquiriesByLearnerId">
+      <soap:operation soapAction="STEPS_PT_UI_StudentEnquiry_WSD_WSD_getEnquiriesByLearnerId_Binder_FS_getEnquiriesByLearnerId" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_PT_UI.StudentEnquiry.WSD.WSD_getEnquiriesByLearnerId">
+    <wsdl:port name="STEPS_PT_UI_StudentEnquiry_WSD_WSD_getEnquiriesByLearnerId_Port" binding="tns:STEPS_PT_UI_StudentEnquiry_WSD_WSD_getEnquiriesByLearnerId_Binder">
+      <soap:address location="http://s5871v:5555/ws/STEPS_PT_UI.StudentEnquiry.WSD:WSD_getEnquiriesByLearnerId/STEPS_PT_UI_StudentEnquiry_WSD_WSD_getEnquiriesByLearnerId_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

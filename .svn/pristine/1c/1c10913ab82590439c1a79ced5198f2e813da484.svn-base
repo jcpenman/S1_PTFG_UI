@@ -1,0 +1,17 @@
+<CONFIG>
+	<CONTEXT alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.task.app">
+		<folder name="Details" description="Provider Correspondence QA Details" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.task.app.details.page" isTaskFolder="false">
+            <page>
+            	<row>
+            		<column>
+            			<wm_task_search___taskviews name="Task View" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.task.app.details.portlet">
+                            <layout name="titlebar" value="false"/>
+                            <layout name="border" value="false"/>            			
+            			</wm_task_search___taskviews> 
+                    </column>
+                </row>
+                <hobos/>
+            </page>
+        </folder>
+    </CONTEXT>
+</CONFIG>

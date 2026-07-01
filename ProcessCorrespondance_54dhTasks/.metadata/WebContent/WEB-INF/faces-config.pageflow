@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pageflow:Pageflow xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:pageflow="http://www.sybase.com/suade/pageflow" id="pf12719436243590" configfile="/ProcessCorrespondance_54dhTasks/WebContent/WEB-INF/faces-config.xml">
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceView/*" x="122" y="178" id="pf16831195732870" referenceLink="//@navigationRule.0/@fromViewId|" outlinks="pf16831195732881" path="LearnerCorrespondenceView/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceView/default.view" x="338" y="178" id="pf16831195732882" referenceLink="//@navigationRule.0/@navigationCase.0/@toViewId|" inlinks="pf16831195732881" path="/LearnerCorrespondenceView/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceInboxBar/*" x="122" y="562" id="pf16831195732883" referenceLink="//@navigationRule.1/@fromViewId|" outlinks="pf16831195732884" path="LearnerCorrespondenceInboxBar/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceInboxBar/default.view" x="338" y="562" id="pf16831195732885" referenceLink="//@navigationRule.1/@navigationCase.0/@toViewId|" inlinks="pf16831195732884" path="/LearnerCorrespondenceInboxBar/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceInboxResults/*" x="122" y="1138" id="pf16831195732886" referenceLink="//@navigationRule.3/@fromViewId|" outlinks="pf16831195732887 pf16831195732888" path="LearnerCorrespondenceInboxResults/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceInboxResults/default.view" x="338" y="946" id="pf16831195732889" referenceLink="//@navigationRule.2/@navigationCase.0/@toViewId|" inlinks="pf16831195732887" path="/LearnerCorrespondenceInboxResults/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceInboxResults/edit.view" x="338" y="1330" id="pf168311957328810" referenceLink="//@navigationRule.3/@navigationCase.0/@toViewId|" inlinks="pf16831195732888" path="/LearnerCorrespondenceInboxResults/edit.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="Lpcorrespview/*" x="122" y="1723" id="pf168311957328811" referenceLink="//@navigationRule.4/@fromViewId|" outlinks="pf168311957328812" path="Lpcorrespview/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Lpcorrespview/default.view" x="338" y="1723" id="pf168311957328813" referenceLink="//@navigationRule.4/@navigationCase.0/@toViewId|" inlinks="pf168311957328812" path="/Lpcorrespview/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="Lpcorrespinboxbar/*" x="122" y="2211" id="pf168311957328814" referenceLink="//@navigationRule.5/@fromViewId|" outlinks="pf168311957328815" path="Lpcorrespinboxbar/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Lpcorrespinboxbar/default.view" x="338" y="2211" id="pf168311957328816" referenceLink="//@navigationRule.5/@navigationCase.0/@toViewId|" inlinks="pf168311957328815" path="/Lpcorrespinboxbar/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="Lpcorrespinboxresults/*" x="122" y="2794" id="pf168311957328817" referenceLink="//@navigationRule.7/@fromViewId|" outlinks="pf168311957328818 pf168311957328819" path="Lpcorrespinboxresults/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Lpcorrespinboxresults/default.view" x="338" y="2602" id="pf168311957328820" referenceLink="//@navigationRule.6/@navigationCase.0/@toViewId|" inlinks="pf168311957328818" path="/Lpcorrespinboxresults/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="Lpcorrespinboxresults/edit.view" x="338" y="2986" id="pf168311957328821" referenceLink="//@navigationRule.7/@navigationCase.0/@toViewId|" inlinks="pf168311957328819" path="/Lpcorrespinboxresults/edit.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceQAView/*" x="122" y="3370" id="pf168311957328822" referenceLink="//@navigationRule.8/@fromViewId|" outlinks="pf168311957328823" path="LearnerCorrespondenceQAView/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceQAView/default.view" x="338" y="3370" id="pf168311957328824" referenceLink="//@navigationRule.8/@navigationCase.0/@toViewId|" inlinks="pf168311957328823" path="/LearnerCorrespondenceQAView/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceQAInboxBar/*" x="122" y="3790" id="pf168311957328925" referenceLink="//@navigationRule.9/@fromViewId|" outlinks="pf168311957328926" path="LearnerCorrespondenceQAInboxBar/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceQAInboxBar/default.view" x="338" y="3790" id="pf168311957328927" referenceLink="//@navigationRule.9/@navigationCase.0/@toViewId|" inlinks="pf168311957328926" path="/LearnerCorrespondenceQAInboxBar/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceQAInboxResults/*" x="122" y="4366" id="pf168311957328928" referenceLink="//@navigationRule.11/@fromViewId|" outlinks="pf168311957328929 pf168311957328930" path="LearnerCorrespondenceQAInboxResults/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceQAInboxResults/default.view" x="338" y="4174" id="pf168311957328931" referenceLink="//@navigationRule.10/@navigationCase.0/@toViewId|" inlinks="pf168311957328929" path="/LearnerCorrespondenceQAInboxResults/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceQAInboxResults/edit.view" x="338" y="4558" id="pf168311957328932" referenceLink="//@navigationRule.11/@navigationCase.0/@toViewId|" inlinks="pf168311957328930" path="/LearnerCorrespondenceQAInboxResults/edit.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceQAView/*" x="122" y="4942" id="pf168311957328933" referenceLink="//@navigationRule.12/@fromViewId|" outlinks="pf168311957328934" path="ProviderCorrespondenceQAView/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceQAView/default.view" x="338" y="4942" id="pf168311957328935" referenceLink="//@navigationRule.12/@navigationCase.0/@toViewId|" inlinks="pf168311957328934" path="/ProviderCorrespondenceQAView/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceQAInboxBar/*" x="122" y="5344" id="pf168311957329136" referenceLink="//@navigationRule.13/@fromViewId|" outlinks="pf168311957329137" path="ProviderCorrespondenceQAInboxBar/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceQAInboxBar/default.view" x="338" y="5344" id="pf168311957329138" referenceLink="//@navigationRule.13/@navigationCase.0/@toViewId|" inlinks="pf168311957329137" path="/ProviderCorrespondenceQAInboxBar/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceQAInboxResults/*" x="122" y="5920" id="pf168311957329139" referenceLink="//@navigationRule.15/@fromViewId|" outlinks="pf168311957329140 pf168311957329141" path="ProviderCorrespondenceQAInboxResults/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceQAInboxResults/default.view" x="338" y="5728" id="pf168311957329242" referenceLink="//@navigationRule.14/@navigationCase.0/@toViewId|" inlinks="pf168311957329140" path="/ProviderCorrespondenceQAInboxResults/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceQAInboxResults/edit.view" x="338" y="6112" id="pf168311957329243" referenceLink="//@navigationRule.15/@navigationCase.0/@toViewId|" inlinks="pf168311957329141" path="/ProviderCorrespondenceQAInboxResults/edit.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceView/*" x="122" y="6496" id="pf168311957329244" referenceLink="//@navigationRule.16/@fromViewId|" outlinks="pf168311957329245" path="ProviderCorrespondenceView/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceView/default.view" x="338" y="6496" id="pf168311957329246" referenceLink="//@navigationRule.16/@navigationCase.0/@toViewId|" inlinks="pf168311957329245" path="/ProviderCorrespondenceView/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceInboxBar/*" x="122" y="6889" id="pf168311957329247" referenceLink="//@navigationRule.17/@fromViewId|" outlinks="pf168311957329248" path="ProviderCorrespondenceInboxBar/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceInboxBar/default.view" x="338" y="6889" id="pf168311957329249" referenceLink="//@navigationRule.17/@navigationCase.0/@toViewId|" inlinks="pf168311957329248" path="/ProviderCorrespondenceInboxBar/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceInboxResults/*" x="122" y="7465" id="pf168311957329250" referenceLink="//@navigationRule.19/@fromViewId|" outlinks="pf168311957329351 pf168311957329352" path="ProviderCorrespondenceInboxResults/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceInboxResults/default.view" x="338" y="7273" id="pf168311957329353" referenceLink="//@navigationRule.18/@navigationCase.0/@toViewId|" inlinks="pf168311957329351" path="/ProviderCorrespondenceInboxResults/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceInboxResults/edit.view" x="338" y="7657" id="pf168311957329354" referenceLink="//@navigationRule.19/@navigationCase.0/@toViewId|" inlinks="pf168311957329352" path="/ProviderCorrespondenceInboxResults/edit.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceTaskStart/*" x="122" y="8041" id="pf168311957329355" referenceLink="//@navigationRule.20/@fromViewId|" outlinks="pf168311957329356" path="ProviderCorrespondenceTaskStart/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceTaskStart/default.view" x="338" y="8041" id="pf168311957329357" referenceLink="//@navigationRule.20/@navigationCase.0/@toViewId|" inlinks="pf168311957329356" path="/ProviderCorrespondenceTaskStart/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceQATaskStart/*" x="122" y="8428" id="pf168311957329358" referenceLink="//@navigationRule.21/@fromViewId|" outlinks="pf168311957329359" path="ProviderCorrespondenceQATaskStart/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderCorrespondenceQATaskStart/default.view" x="338" y="8428" id="pf168311957329360" referenceLink="//@navigationRule.21/@navigationCase.0/@toViewId|" inlinks="pf168311957329359" path="/ProviderCorrespondenceQATaskStart/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceQATaskStart/*" x="122" y="8814" id="pf168311957329361" referenceLink="//@navigationRule.22/@fromViewId|" outlinks="pf168311957329362" path="LearnerCorrespondenceQATaskStart/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceQATaskStart/default.view" x="338" y="8814" id="pf168311957329363" referenceLink="//@navigationRule.22/@navigationCase.0/@toViewId|" inlinks="pf168311957329362" path="/LearnerCorrespondenceQATaskStart/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceTaskStart/*" x="122" y="9199" id="pf168311957329364" referenceLink="//@navigationRule.23/@fromViewId|" outlinks="pf168311957329365" path="LearnerCorrespondenceTaskStart/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerCorrespondenceTaskStart/default.view" x="338" y="9199" id="pf168311957329366" referenceLink="//@navigationRule.23/@navigationCase.0/@toViewId|" inlinks="pf168311957329365" path="/LearnerCorrespondenceTaskStart/default.view"/>
+  <links id="pf16831195732881" target="pf16831195732882" source="pf16831195732870" outcome="default"/>
+  <links id="pf16831195732884" target="pf16831195732885" source="pf16831195732883" outcome="default"/>
+  <links id="pf16831195732887" target="pf16831195732889" source="pf16831195732886" outcome="default"/>
+  <links id="pf16831195732888" target="pf168311957328810" source="pf16831195732886" outcome="edit"/>
+  <links id="pf168311957328812" target="pf168311957328813" source="pf168311957328811" outcome="default"/>
+  <links id="pf168311957328815" target="pf168311957328816" source="pf168311957328814" outcome="default"/>
+  <links id="pf168311957328818" target="pf168311957328820" source="pf168311957328817" outcome="default"/>
+  <links id="pf168311957328819" target="pf168311957328821" source="pf168311957328817" outcome="edit"/>
+  <links id="pf168311957328823" target="pf168311957328824" source="pf168311957328822" outcome="default"/>
+  <links id="pf168311957328926" target="pf168311957328927" source="pf168311957328925" outcome="default"/>
+  <links id="pf168311957328929" target="pf168311957328931" source="pf168311957328928" outcome="default"/>
+  <links id="pf168311957328930" target="pf168311957328932" source="pf168311957328928" outcome="edit"/>
+  <links id="pf168311957328934" target="pf168311957328935" source="pf168311957328933" outcome="default"/>
+  <links id="pf168311957329137" target="pf168311957329138" source="pf168311957329136" outcome="default"/>
+  <links id="pf168311957329140" target="pf168311957329242" source="pf168311957329139" outcome="default"/>
+  <links id="pf168311957329141" target="pf168311957329243" source="pf168311957329139" outcome="edit"/>
+  <links id="pf168311957329245" target="pf168311957329246" source="pf168311957329244" outcome="default"/>
+  <links id="pf168311957329248" target="pf168311957329249" source="pf168311957329247" outcome="default"/>
+  <links id="pf168311957329351" target="pf168311957329353" source="pf168311957329250" outcome="default"/>
+  <links id="pf168311957329352" target="pf168311957329354" source="pf168311957329250" outcome="edit"/>
+  <links id="pf168311957329356" target="pf168311957329357" source="pf168311957329355" outcome="default"/>
+  <links id="pf168311957329359" target="pf168311957329360" source="pf168311957329358" outcome="default"/>
+  <links id="pf168311957329362" target="pf168311957329363" source="pf168311957329361" outcome="default"/>
+  <links id="pf168311957329365" target="pf168311957329366" source="pf168311957329364" outcome="default"/>
+</pageflow:Pageflow>

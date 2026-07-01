@@ -1,0 +1,19 @@
+<CONFIG>
+	<CONTEXT alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.task.app">
+		<folder name="Start" description="LearnerAdHocQA Start" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.task.app.start.page" isTaskFolder="false">
+			<Mode type="sync">
+	            <page>
+	            	<row>
+	            		<column>
+	            			<ila500adhocqa___learneradhocqataskstart name="Task Start" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.task.app.start.portlet">
+	                            <layout name="titlebar" value="false"/>
+	                            <layout name="border" value="false"/>            			
+	            			</ila500adhocqa___learneradhocqataskstart>
+	                    </column>
+	                </row>
+	                <hobos/>
+	            </page>
+	        </Mode>
+        </folder>
+    </CONTEXT>
+</CONFIG>

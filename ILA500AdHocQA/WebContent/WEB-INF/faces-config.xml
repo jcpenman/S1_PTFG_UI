@@ -1,0 +1,1117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE faces-config PUBLIC
+    "-//Sun Microsystems, Inc.//DTD JavaServer Faces Config 1.1//EN"
+    "http://java.sun.com/dtd/web-facesconfig_1_1.dtd">
+
+<faces-config>
+	<application>
+		<message-bundle>com.webmethods.caf.AppResources</message-bundle>
+		<locale-config>
+			<default-locale>en_US</default-locale>
+		</locale-config>
+	</application>
+
+
+
+	<managed-bean>
+		<description>applicationbean</description>
+		<display-name>ILA500AdHocQA</display-name>
+		<managed-bean-name>Ila500adhocqa</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.Ila500adhocqa</managed-bean-class>
+		<managed-bean-scope>application</managed-bean-scope>
+	</managed-bean>
+
+
+
+
+
+
+
+
+
+
+
+	<managed-bean>
+		<managed-bean-name>LearnerAdHocQASearchProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqainboxresults.LearnerAdHocQASearchProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<managed-bean>
+		<managed-bean-name>ProviderAdHocQASearchProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqainboxresults.ProviderAdHocQASearchProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<managed-bean>
+		<managed-bean-name>LearnerAdHocQAReworkSearchProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqareworkinboxresults.LearnerAdHocQAReworkSearchProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<managed-bean>
+		<managed-bean-name>ProviderAdHocQAReworkSearchProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqareworkinboxresults.ProviderAdHocQAReworkSearchProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+
+
+
+
+
+
+
+
+
+	<managed-bean>
+		<managed-bean-name>ProviderAdHocQARework</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.taskclient.ProviderAdHocQARework</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<display-name>ProviderAdHocQARework Rule Context</display-name>
+		<managed-bean-name>ProviderAdHocQAReworkRuleContext</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.taskclient.ProviderAdHocQAReworkRuleContext</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+	</managed-bean>
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>ProviderAdHocQAReworkView</display-name>
+		<managed-bean-name>ProviderAdHocQAReworkView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqareworkview.ProviderAdHocQAReworkView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>ProviderAdHocQAReworkView/default</display-name>
+		<managed-bean-name>ProviderAdHocQAReworkViewDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqareworkview.ProviderAdHocQAReworkViewDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>ProviderAdHocQAReworkView/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/ProviderAdHocQAReworkView/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+
+
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>ProviderAdHocQAReworkInboxBar</display-name>
+		<managed-bean-name>ProviderAdHocQAReworkInboxBar</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqareworkinboxbar.ProviderAdHocQAReworkInboxBar</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>ProviderAdHocQAReworkInboxBar/default</display-name>
+		<managed-bean-name>ProviderAdHocQAReworkInboxBarDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqareworkinboxbar.ProviderAdHocQAReworkInboxBarDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>ProviderAdHocQAReworkInboxBar/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/ProviderAdHocQAReworkInboxBar/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>ProviderAdHocQAReworkInboxResults</display-name>
+		<managed-bean-name>ProviderAdHocQAReworkInboxResults</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqareworkinboxresults.ProviderAdHocQAReworkInboxResults</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>ProviderAdHocQAReworkInboxResults/default</display-name>
+		<managed-bean-name>ProviderAdHocQAReworkInboxResultsDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqareworkinboxresults.ProviderAdHocQAReworkInboxResultsDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>ProviderAdHocQAReworkInboxResults/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/ProviderAdHocQAReworkInboxResults/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<managed-bean-name>ProviderAdHocQAReworkSearchProvider2</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqareworkinboxresults.ProviderAdHocQAReworkSearchProvider2</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+
+
+
+
+
+
+
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>ProviderAdHocQAReworkInboxResults/edit</display-name>
+		<managed-bean-name>ProviderAdHocQAReworkInboxResultsEditviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqareworkinboxresults.ProviderAdHocQAReworkInboxResultsEditviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>ProviderAdHocQAReworkInboxResults/*</from-view-id>
+		<navigation-case>
+			<from-outcome>edit</from-outcome>
+			<to-view-id>/ProviderAdHocQAReworkInboxResults/edit.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<managed-bean-name>LearnerAdHocQARework</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.taskclient.LearnerAdHocQARework</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<display-name>LearnerAdHocQARework Rule Context</display-name>
+		<managed-bean-name>LearnerAdHocQAReworkRuleContext</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.taskclient.LearnerAdHocQAReworkRuleContext</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+	</managed-bean>
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>LearnerAdHocQAReworkView</display-name>
+		<managed-bean-name>LearnerAdHocQAReworkView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqareworkview.LearnerAdHocQAReworkView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>LearnerAdHocQAReworkView/default</display-name>
+		<managed-bean-name>LearnerAdHocQAReworkViewDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqareworkview.LearnerAdHocQAReworkViewDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>LearnerAdHocQAReworkView/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/LearnerAdHocQAReworkView/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+
+
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>LearnerAdHocQAReworkInboxBar</display-name>
+		<managed-bean-name>LearnerAdHocQAReworkInboxBar</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqareworkinboxbar.LearnerAdHocQAReworkInboxBar</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>LearnerAdHocQAReworkInboxBar/default</display-name>
+		<managed-bean-name>LearnerAdHocQAReworkInboxBarDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqareworkinboxbar.LearnerAdHocQAReworkInboxBarDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>LearnerAdHocQAReworkInboxBar/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/LearnerAdHocQAReworkInboxBar/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>LearnerAdHocQAReworkInboxResults</display-name>
+		<managed-bean-name>LearnerAdHocQAReworkInboxResults</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqareworkinboxresults.LearnerAdHocQAReworkInboxResults</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>LearnerAdHocQAReworkInboxResults/default</display-name>
+		<managed-bean-name>LearnerAdHocQAReworkInboxResultsDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqareworkinboxresults.LearnerAdHocQAReworkInboxResultsDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>LearnerAdHocQAReworkInboxResults/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/LearnerAdHocQAReworkInboxResults/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<managed-bean-name>LearnerAdHocQAReworkSearchProvider2</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqareworkinboxresults.LearnerAdHocQAReworkSearchProvider2</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+
+
+
+
+
+
+
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>LearnerAdHocQAReworkInboxResults/edit</display-name>
+		<managed-bean-name>LearnerAdHocQAReworkInboxResultsEditviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqareworkinboxresults.LearnerAdHocQAReworkInboxResultsEditviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>LearnerAdHocQAReworkInboxResults/*</from-view-id>
+		<navigation-case>
+			<from-outcome>edit</from-outcome>
+			<to-view-id>/LearnerAdHocQAReworkInboxResults/edit.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<managed-bean-name>ProviderAdHocQA</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.taskclient.ProviderAdHocQA</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<display-name>ProviderAdHocQA Rule Context</display-name>
+		<managed-bean-name>ProviderAdHocQARuleContext</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.taskclient.ProviderAdHocQARuleContext</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+	</managed-bean>
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>ProviderAdHocQAView</display-name>
+		<managed-bean-name>ProviderAdHocQAView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqaview.ProviderAdHocQAView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>ProviderAdHocQAView/default</display-name>
+		<managed-bean-name>ProviderAdHocQAViewDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqaview.ProviderAdHocQAViewDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>ProviderAdHocQAView/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/ProviderAdHocQAView/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+
+
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>ProviderAdHocQAInboxBar</display-name>
+		<managed-bean-name>ProviderAdHocQAInboxBar</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqainboxbar.ProviderAdHocQAInboxBar</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>ProviderAdHocQAInboxBar/default</display-name>
+		<managed-bean-name>ProviderAdHocQAInboxBarDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqainboxbar.ProviderAdHocQAInboxBarDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>ProviderAdHocQAInboxBar/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/ProviderAdHocQAInboxBar/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>ProviderAdHocQAInboxResults</display-name>
+		<managed-bean-name>ProviderAdHocQAInboxResults</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqainboxresults.ProviderAdHocQAInboxResults</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>ProviderAdHocQAInboxResults/default</display-name>
+		<managed-bean-name>ProviderAdHocQAInboxResultsDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqainboxresults.ProviderAdHocQAInboxResultsDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>ProviderAdHocQAInboxResults/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/ProviderAdHocQAInboxResults/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<managed-bean-name>ProviderAdHocQASearchProvider2</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqainboxresults.ProviderAdHocQASearchProvider2</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+
+
+
+
+
+
+
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>ProviderAdHocQAInboxResults/edit</display-name>
+		<managed-bean-name>ProviderAdHocQAInboxResultsEditviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqainboxresults.ProviderAdHocQAInboxResultsEditviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>ProviderAdHocQAInboxResults/*</from-view-id>
+		<navigation-case>
+			<from-outcome>edit</from-outcome>
+			<to-view-id>/ProviderAdHocQAInboxResults/edit.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<managed-bean-name>LearnerAdHocQA</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.taskclient.LearnerAdHocQA</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<display-name>LearnerAdHocQA Rule Context</display-name>
+		<managed-bean-name>LearnerAdHocQARuleContext</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.taskclient.LearnerAdHocQARuleContext</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+	</managed-bean>
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>LearnerAdHocQAView</display-name>
+		<managed-bean-name>LearnerAdHocQAView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqaview.LearnerAdHocQAView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>LearnerAdHocQAView/default</display-name>
+		<managed-bean-name>LearnerAdHocQAViewDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqaview.LearnerAdHocQAViewDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>LearnerAdHocQAView/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/LearnerAdHocQAView/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<managed-bean-name>TaskDisplayProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.faces.data.task.TaskDisplayProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>LearnerAdHocQAInboxBar</display-name>
+		<managed-bean-name>LearnerAdHocQAInboxBar</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqainboxbar.LearnerAdHocQAInboxBar</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>LearnerAdHocQAInboxBar/default</display-name>
+		<managed-bean-name>LearnerAdHocQAInboxBarDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqainboxbar.LearnerAdHocQAInboxBarDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>LearnerAdHocQAInboxBar/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/LearnerAdHocQAInboxBar/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>LearnerAdHocQAInboxResults</display-name>
+		<managed-bean-name>LearnerAdHocQAInboxResults</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqainboxresults.LearnerAdHocQAInboxResults</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>LearnerAdHocQAInboxResults/default</display-name>
+		<managed-bean-name>LearnerAdHocQAInboxResultsDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqainboxresults.LearnerAdHocQAInboxResultsDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>LearnerAdHocQAInboxResults/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/LearnerAdHocQAInboxResults/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<managed-bean-name>LearnerAdHocQASearchProvider2</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqainboxresults.LearnerAdHocQASearchProvider2</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<managed-bean-name>TaskPriorityMapProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.faces.data.object.TableSelectItemGroupProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+	</managed-bean>
+	<managed-bean>
+		<managed-bean-name>TaskDisplayProviderForDialog</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.faces.data.task.TaskDisplayProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<managed-bean-name>TaskTypeNameMapProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.faces.data.object.TableSelectItemGroupProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+	</managed-bean>
+	<managed-bean>
+		<managed-bean-name>SelectedTasksProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.faces.data.object.ListTableContentProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<managed-bean-name>SelectedTaskIDsProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.faces.data.object.ListTableContentProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<managed-bean-name>SelectedTaskInfosProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.faces.data.object.ListTableContentProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<managed-bean-name>TaskContentProviderExtended</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.faces.data.task.impl.TaskContentProviderExtended</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>LearnerAdHocQAInboxResults/edit</display-name>
+		<managed-bean-name>LearnerAdHocQAInboxResultsEditviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqainboxresults.LearnerAdHocQAInboxResultsEditviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>LearnerAdHocQAInboxResults/*</from-view-id>
+		<navigation-case>
+			<from-outcome>edit</from-outcome>
+			<to-view-id>/LearnerAdHocQAInboxResults/edit.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>LearnerAdHocQAReworkTaskStart</display-name>
+		<managed-bean-name>LearnerAdHocQAReworkTaskStart</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqareworktaskstart.LearnerAdHocQAReworkTaskStart</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>LearnerAdHocQAReworkTaskStart/default</display-name>
+		<managed-bean-name>LearnerAdHocQAReworkTaskStartDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqareworktaskstart.LearnerAdHocQAReworkTaskStartDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>LearnerAdHocQAReworkTaskStart/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/LearnerAdHocQAReworkTaskStart/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>LearnerAdHocQATaskStart</display-name>
+		<managed-bean-name>LearnerAdHocQATaskStart</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqataskstart.LearnerAdHocQATaskStart</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>LearnerAdHocQATaskStart/default</display-name>
+		<managed-bean-name>LearnerAdHocQATaskStartDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.learneradhocqataskstart.LearnerAdHocQATaskStartDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>LearnerAdHocQATaskStart/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/LearnerAdHocQATaskStart/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>ProviderAdHocQAReworkTaskStart</display-name>
+		<managed-bean-name>ProviderAdHocQAReworkTaskStart</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqareworktaskstart.ProviderAdHocQAReworkTaskStart</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>ProviderAdHocQAReworkTaskStart/default</display-name>
+		<managed-bean-name>ProviderAdHocQAReworkTaskStartDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqareworktaskstart.ProviderAdHocQAReworkTaskStartDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>ProviderAdHocQAReworkTaskStart/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/ProviderAdHocQAReworkTaskStart/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+
+
+
+
+
+
+
+
+	<managed-bean>
+		<managed-bean-name>GetAppStatusResProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.faces.data.object.BoundPropertiesSelectItemGroupProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+	</managed-bean>
+
+	<managed-bean>
+		<managed-bean-name>GetAppStatResProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.faces.data.object.BoundPropertiesSelectItemGroupProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+	</managed-bean>
+
+	<managed-bean>
+		<managed-bean-name>GetAppStatResultProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.faces.data.object.BoundPropertiesSelectItemGroupProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+	</managed-bean>
+
+	<managed-bean>
+		<managed-bean-name>GetAppStatusResultProvider</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.faces.data.object.BoundPropertiesSelectItemGroupProvider</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+	</managed-bean>
+
+
+
+
+
+
+
+	<managed-bean>
+		<description>portletbean</description>
+		<display-name>ProviderAdHocQATaskStart</display-name>
+		<managed-bean-name>ProviderAdHocQATaskStart</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqataskstart.ProviderAdHocQATaskStart</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<description>pagebean</description>
+		<display-name>ProviderAdHocQATaskStart/default</display-name>
+		<managed-bean-name>ProviderAdHocQATaskStartDefaultviewView</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.provideradhocqataskstart.ProviderAdHocQATaskStartDefaultviewView</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<navigation-rule>
+		<from-view-id>ProviderAdHocQATaskStart/*</from-view-id>
+		<navigation-case>
+			<from-outcome>default</from-outcome>
+			<to-view-id>/ProviderAdHocQATaskStart/default.view</to-view-id>
+		</navigation-case>
+	</navigation-rule>
+	<managed-bean>
+		<managed-bean-name>GetAppStatusPAHQAR</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.getappstatus_wsd.GetAppStatusPAHQAR_WSC</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<managed-bean-name>GetAppStatusPAHQA</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.getappstatus_wsd.GetAppStatusPAHQA_WSC</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<managed-bean-name>GetAppStatusLAHQAR</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.getappstatus_wsd.GetAppStatusLAHQAR_WSC</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+	<managed-bean>
+		<managed-bean-name>GetAppStatusLAHQA</managed-bean-name>
+		<managed-bean-class>com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.getappstatus_wsd.GetAppStatusLAHQA_WSC</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<description>Specifies whether the session bean expires when the pageflow is out of scope</description>
+			<display-name>Expire With Page Flow</display-name>
+			<property-name>expireWithPageFlow</property-name>
+			<property-class>java.lang.Boolean</property-class>
+			<value>true</value>
+		</managed-property>
+	</managed-bean></faces-config>

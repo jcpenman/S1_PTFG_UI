@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pageflow:Pageflow xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:pageflow="http://www.sybase.com/suade/pageflow" id="pf12258744549060" configfile="/ProviderRecord/WebContent/WEB-INF/faces-config.xml">
+  <nodes xsi:type="pageflow:PFPage" name="Providerrecorddata/*" x="122" y="178" id="pf12263101490810" referenceLink="//@navigationRule.0/@fromViewId|" outlinks="pf12263101490811" path="Providerrecorddata/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Providerrecorddata/default.view" x="338" y="178" id="pf12263101490812" referenceLink="//@navigationRule.0/@navigationCase.0/@toViewId|" inlinks="pf12263101490811" path="/Providerrecorddata/default.view"/>
+  <links id="pf12263101490811" target="pf12263101490812" source="pf12263101490810" outcome="default"/>
+</pageflow:Pageflow>

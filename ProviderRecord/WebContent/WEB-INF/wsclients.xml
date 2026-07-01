@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice authenticationMethod="-1" isConnectionURL="http://192.168.186.208:5555/ws/STEPS_PT_UI.Provider_Record.WSD:updateProviderContEmails_WSD?WSDL" isService="STEPS_PT_UI.Provider_Record.WSD:updateProviderContEmails_WSD" name="updateProviderContEmails_WSD" package="com.webmethods.caf.wsclient.steps_pt_ui.provider_record.wsd.updateprovidercontemails_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_pt_ui/provider_record/wsd/updateprovidercontemails_wsd/updateProviderContEmails_WSD.wsdl" wsdlURL="http://192.168.186.208:5555/ws/STEPS_PT_UI.Provider_Record.WSD:updateProviderContEmails_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_pt_ui.provider_record.wsd.updateprovidercontemails_wsd.IupdateProviderContEmails_WSD_PortType">
+<wsclient managedBean="UpdateProviderContEmails" operation="updateProviderContEmails"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\updateprovidercontemails_wsd\IupdateProviderContEmails_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\updateprovidercontemails_wsd\updateProviderContEmails_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\updateprovidercontemails_wsd\updateProviderContEmailsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\updateprovidercontemails_wsd\updateProviderContEmails.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\updateprovidercontemails_wsd\updateProviderContEmails_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.208:5555/ws/StEPS_PartTime_Interfaces.reports.utilities:sendPaymentReports_WSD?WSDL" isService="StEPS_PartTime_Interfaces.reports.utilities:sendPaymentReports_WSD" name="sendPaymentReports_WSD" package="com.webmethods.caf.wsclient.steps_parttime_interfaces.reports.utilities.sendpaymentreports_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_parttime_interfaces/reports/utilities/sendpaymentreports_wsd/sendPaymentReports_WSD.wsdl" wsdlURL="http://192.168.186.208:5555/ws/StEPS_PartTime_Interfaces.reports.utilities:sendPaymentReports_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_parttime_interfaces.reports.utilities.sendpaymentreports_wsd.IsendPaymentReports_WSD_PortType">
+<wsclient managedBean="SendPaymentReports" operation="sendPaymentReports"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_parttime_interfaces\reports\utilities\sendpaymentreports_wsd\IsendPaymentReports_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_parttime_interfaces\reports\utilities\sendpaymentreports_wsd\sendPaymentReports_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_parttime_interfaces\reports\utilities\sendpaymentreports_wsd\sendPaymentReports.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_parttime_interfaces\reports\utilities\sendpaymentreports_wsd\sendPaymentReportsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_parttime_interfaces\reports\utilities\sendpaymentreports_wsd\sendPaymentReports_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.208:5555/ws/STEPS_PT_UI.Provider_Record.WSD:deleteProviderContEmail_WSD?WSDL" isService="STEPS_PT_UI.Provider_Record.WSD:deleteProviderContEmail_WSD" name="deleteProviderContEmail_WSD" package="com.webmethods.caf.wsclient.steps_pt_ui.provider_record.wsd.deleteprovidercontemail_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_pt_ui/provider_record/wsd/deleteprovidercontemail_wsd/deleteProviderContEmail_WSD.wsdl" wsdlURL="http://192.168.186.208:5555/ws/STEPS_PT_UI.Provider_Record.WSD:deleteProviderContEmail_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_pt_ui.provider_record.wsd.deleteprovidercontemail_wsd.IdeleteProviderContEmail_WSD_PortType">
+<wsclient managedBean="DeleteProviderContEmail" operation="deleteProviderContEmail"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\deleteprovidercontemail_wsd\IdeleteProviderContEmail_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\deleteprovidercontemail_wsd\deleteProviderContEmail_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\deleteprovidercontemail_wsd\deleteProviderContEmail.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\deleteprovidercontemail_wsd\deleteProviderContEmailResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\deleteprovidercontemail_wsd\deleteProviderContEmail_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Provider_Record.WSD:getStatusList_WSD" name="getStatusList_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.getstatuslist_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/provider_record/wsd/getstatuslist_wsd/getStatusList_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Provider_Record.WSD:getStatusList_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.getstatuslist_wsd.IgetStatusList_WSD_PortType">
+<wsclient managedBean="GetStatusArray" operation="getStatusArray"/>
+</wsproxy>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://192.168.186.208:5555/ws/STEPS_PT_UI.Provider_Record.WSD:insertProviderContEmail_WSD?WSDL" isService="STEPS_PT_UI.Provider_Record.WSD:insertProviderContEmail_WSD" name="insertProviderContEmail_WSD" package="com.webmethods.caf.wsclient.steps_pt_ui.provider_record.wsd.insertprovidercontemail_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_pt_ui/provider_record/wsd/insertprovidercontemail_wsd/insertProviderContEmail_WSD.wsdl" wsdlURL="http://192.168.186.208:5555/ws/STEPS_PT_UI.Provider_Record.WSD:insertProviderContEmail_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_pt_ui.provider_record.wsd.insertprovidercontemail_wsd.IinsertProviderContEmail_WSD_PortType">
+<wsclient managedBean="InsertProviderContEmail" operation="insertProviderContEmail"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\insertprovidercontemail_wsd\IinsertProviderContEmail_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\insertprovidercontemail_wsd\insertProviderContEmail_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\insertprovidercontemail_wsd\insertProviderContEmail.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\insertprovidercontemail_wsd\insertProviderContEmailResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\insertprovidercontemail_wsd\insertProviderContEmail_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Provider_Record.WSD:getLastReportDates_WSD" name="getLastReportDates_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.getlastreportdates_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/provider_record/wsd/getlastreportdates_wsd/getLastReportDates_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Provider_Record.WSD:getLastReportDates_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.getlastreportdates_wsd.IgetLastReportDates_WSD_PortType">
+<wsclient managedBean="GetLastReportDates" operation="getLastReportDates"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Tasks.WSD:GenerateAdHocQA" name="GenerateAdHocQA" package="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.generateadhocqa" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/tasks/wsd/generateadhocqa/GenerateAdHocQA.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Tasks.WSD:GenerateAdHocQA?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.generateadhocqa.IGenerateAdHocQA_PortType">
+<wsclient managedBean="Fs_triggeradhocqa" operation="FS_triggerAdHocQA"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Provider_Record.WSD:getNextPaymentDate_WSD" name="getNextPaymentDate_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.getnextpaymentdate_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/provider_record/wsd/getnextpaymentdate_wsd/getNextPaymentDate_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Provider_Record.WSD:getNextPaymentDate_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.getnextpaymentdate_wsd.IgetNextPaymentDate_WSD_PortType">
+<wsclient managedBean="GetNextPaymentDate" operation="getNextPaymentDate"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Provider_Record.WSD:getProvider_WSD" name="getProvider_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.getprovider_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/provider_record/wsd/getprovider_wsd/getProvider_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Provider_Record.WSD:getProvider_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.getprovider_wsd.IgetProvider_WSD_PortType">
+<wsclient managedBean="GetProviderRecordData" operation="getProviderRecordData"/>
+</wsproxy>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://192.168.186.208:5555/ws/STEPS_PT_UI.Provider_Record.WSD:getProviderContEmails_WSD?WSDL" isService="STEPS_PT_UI.Provider_Record.WSD:getProviderContEmails_WSD" name="getProviderContEmails_WSD" package="com.webmethods.caf.wsclient.steps_pt_ui.provider_record.wsd.getprovidercontemails_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_pt_ui/provider_record/wsd/getprovidercontemails_wsd/getProviderContEmails_WSD.wsdl" wsdlURL="http://192.168.186.208:5555/ws/STEPS_PT_UI.Provider_Record.WSD:getProviderContEmails_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_pt_ui.provider_record.wsd.getprovidercontemails_wsd.IgetProviderContEmails_WSD_PortType">
+<wsclient managedBean="GetProviderContEmails" operation="getProviderContEmails"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\getprovidercontemails_wsd\IgetProviderContEmails_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\getprovidercontemails_wsd\getProviderContEmails_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\getprovidercontemails_wsd\getProviderContEmails.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\getprovidercontemails_wsd\getProviderContEmailsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\getprovidercontemails_wsd\providerContEmail.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\provider_record\wsd\getprovidercontemails_wsd\getProviderContEmails_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Provider_Record.WSD:updateProviderRecord_WSD" name="updateProviderRecord_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.updateproviderrecord_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/provider_record/wsd/updateproviderrecord_wsd/updateProviderRecord_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Provider_Record.WSD:updateProviderRecord_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.updateproviderrecord_wsd.IupdateProviderRecord_WSD_PortType">
+<wsclient managedBean="UpdateProviderRecord" operation="updateProviderRecord"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Provider_Record.WSD:getTypeList_WSD" name="getTypeList_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.gettypelist_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/provider_record/wsd/gettypelist_wsd/getTypeList_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Provider_Record.WSD:getTypeList_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.gettypelist_wsd.IgetTypeList_WSD_PortType">
+<wsclient managedBean="GetTypeArray" operation="getTypeArray"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Provider_Record.WSD:bankValidation_WSD" name="bankValidation_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.bankvalidation_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/provider_record/wsd/bankvalidation_wsd/bankValidation_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Provider_Record.WSD:bankValidation_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.bankvalidation_wsd.IbankValidation_WSD_PortType">
+<wsclient managedBean="GrangeChecker" operation="grangeChecker"/>
+</wsproxy>
+</webservice>
+</wsclients>

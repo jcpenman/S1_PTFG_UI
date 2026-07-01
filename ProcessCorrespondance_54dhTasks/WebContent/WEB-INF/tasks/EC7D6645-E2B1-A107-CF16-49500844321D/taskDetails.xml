@@ -1,0 +1,17 @@
+<CONFIG>
+	<CONTEXT alias="EC7D6645-E2B1-A107-CF16-49500844321D.task.app">
+		<folder name="Details" description="Learner Correspondence QA Details" alias="EC7D6645-E2B1-A107-CF16-49500844321D.task.app.details.page" isTaskFolder="false">
+            <page>
+            	<row>
+            		<column>
+            			<wm_task_search___taskviews name="Task View" alias="EC7D6645-E2B1-A107-CF16-49500844321D.task.app.details.portlet">
+                            <layout name="titlebar" value="false"/>
+                            <layout name="border" value="false"/>            			
+            			</wm_task_search___taskviews> 
+                    </column>
+                </row>
+                <hobos/>
+            </page>
+        </folder>
+    </CONTEXT>
+</CONFIG>

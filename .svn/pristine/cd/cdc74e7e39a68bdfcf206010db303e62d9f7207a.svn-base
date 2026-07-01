@@ -1,0 +1,371 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='ProviderpaymentsDefaultviewView' />
+  <property name='preferencesBean' value='Providerpayments' />
+  <design-time-attribute name='portlet' value='providerpayments' />
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='providerpaymentsForm' />
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='errorhandling' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell74' />
+        <property name='width' value='90%' />
+        <control component-type='com.webmethods.caf.faces.output.IncludeStylesheet' renderer-type='com.webmethods.caf.faces.output.IncludeStylesheet'>
+          <property name='id' value='includeStylesheet' />
+          <property name='value' value='../../../../../../../../../../wm_cafshared/ui/css/dialog_box.css' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.IncludeScript' renderer-type='com.webmethods.caf.faces.output.IncludeScript'>
+          <property name='id' value='includeScript' />
+          <property name='value' value='../../../../../../../../../../wm_cafshared/ui/js/dialog_box.js' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+      <property name='footerClass' value='portlet-section-footer' />
+      <property name='headerClass' value='portlet-section-subheader' />
+      <property name='id' value='providerpaymentstable' />
+      <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+      <property name='rows' value='10' />
+      <property name='selectedRowClass' value='portlet-section-selected' />
+      <property name='value' value='#{ProviderpaymentsDefaultviewView.getProviderPaymentsDocProvider}' />
+      <property name='var' value='getProviderPaymentsDoc' />
+      <property name='width' value='100%' />
+      <facet name='header'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+        </control>
+      </facet>
+      <facet name='footer'>
+        <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+          <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+            <property name='style' value='text-align:center;' />
+            <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+            </control>
+          </control>
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.table.HiddenColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='id' />
+          <property name='value' value='#{getProviderPaymentsDoc.id}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Run_date' />
+        <property name='sort' value='#{getProviderPaymentsDoc.run_date}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Run_date' />
+          </control>
+        </facet>
+        <control component-type='com.webmethods.caf.faces.table.SelectRowIndividualCheckbox' renderer-type='com.webmethods.caf.faces.table.SelectRowIndividualCheckbox'>
+          <property name='id' value='selectRowIndividualCheckbox' />
+          <property name='multiple' value='false' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.SelectRowOnClick' renderer-type='com.webmethods.caf.faces.table.SelectRowOnClick'>
+          <property name='id' value='selectRowOnClick' />
+          <property name='multiple' value='false' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='runDate' />
+          <property name='value' value='#{getProviderPaymentsDoc.run_date}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Total_amount' />
+        <property name='sort' value='#{getProviderPaymentsDoc.total_amount}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Total_amount' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='totalAmount' />
+          <property name='value' value='#{getProviderPaymentsDoc.total_amount}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Payment_method' />
+        <property name='sort' value='#{getProviderPaymentsDoc.payment_method}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Payment_method' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='paymentMethod' />
+          <property name='value' value='#{getProviderPaymentsDoc.payment_method}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Bacs_run_id' />
+        <property name='sort' value='#{getProviderPaymentsDoc.bacs_run_id}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Bacs_run_id' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='bacsRunId' />
+          <property name='value' value='#{getProviderPaymentsDoc.bacs_run_id}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Payment_status' />
+        <property name='sort' value='#{getProviderPaymentsDoc.payment_status}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Payment_status' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='paymentStatus' />
+          <property name='value' value='#{getProviderPaymentsDoc.payment_status}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Reason' />
+        <property name='sort' value='#{getProviderPaymentsDoc.reason}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Reason' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='reason' />
+          <property name='value' value='#{getProviderPaymentsDoc.reason}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Re_issue_payment' />
+        <property name='sort' value='#{getProviderPaymentsDoc.re_issue_payment}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Re_issue_payment' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='reIssuePayment' />
+          <property name='value' value='#{getProviderPaymentsDoc.re_issue_payment}' />
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='securityrolebp2' />
+      <property name='rendered' value='#{!portletSecurityRoles[&quot;SPTILASR&quot;] &amp;&amp; ProviderpaymentsDefaultviewView.providerpayments.editMode == &apos;true&apos;}' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell' />
+          <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+            <property name='disabled' value='true' />
+            <property name='id' value='editbutton' />
+            <property name='label' value='Edit' />
+            <property name='onclick' value='CAF.model(&apos;#{activePageBean.clientIds[&quot;providerpaymentsmd&quot;]}&apos;).setVisible(true);' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='javascriptpanel' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='id' value='providerpaymentsmd' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText' />
+          <property name='value' value='Edit Payment Record' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{ProviderpaymentsDefaultviewView.updateProviderPaymentsAction}' />
+          <property name='id' value='button' />
+          <property name='value' value='Update' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='providerpaymentsmd' />
+          <property name='id' value='oneWayToggleButton' />
+          <property name='value' value='Cancel' />
+          <property name='way' value='hide' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='rowidhi' />
+        <property name='value' value='#{ProviderpaymentsDefaultviewView.updateProviderPayments.parameters.updateProviderPayments.provider_payment_id_in}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow1' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell1' />
+          <property name='width' value='20%' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText1' />
+            <property name='value' value='Run Date' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell2' />
+          <property name='width' value='2%' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell3' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='runDateEdit' />
+            <property name='style' value='font-weight: bold;' />
+            <property name='value' value='insert text here' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow2' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell4' />
+          <property name='width' value='20%' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText2' />
+            <property name='value' value='Total Amount' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell5' />
+          <property name='width' value='2%' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell6' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='totalAmountEdit' />
+            <property name='style' value='font-weight: bold;' />
+            <property name='value' value='insert text here' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow3' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell7' />
+          <property name='width' value='20%' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText3' />
+            <property name='value' value='Payment Method' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell8' />
+          <property name='width' value='2%' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell9' />
+          <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+            <property name='disabledClass' value='disabled' />
+            <property name='enabledClass' value='enabled' />
+            <property name='id' value='paymentMethodEdit' />
+            <property name='style' value='font-weight: bold;' />
+            <property name='value' value='#{ProviderpaymentsDefaultviewView.updateProviderPayments.parameters.updateProviderPayments.payment_method_id_in}' />
+            <property name='width' value='input20' />
+            <control component-type='javax.faces.SelectItems' renderer-type=''>
+              <property name='value' value='#{ProviderpaymentsDefaultviewView.methodDocProvider}' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow4' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell10' />
+          <property name='width' value='20%' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText4' />
+            <property name='value' value='BACS Run ID' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell11' />
+          <property name='width' value='2%' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell12' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='bacsRunIdEdit' />
+            <property name='style' value='font-weight: bold;' />
+            <property name='value' value='insert text here' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow5' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell13' />
+          <property name='width' value='20%' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText5' />
+            <property name='value' value='Payment Status' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell14' />
+          <property name='width' value='2%' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell15' />
+          <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+            <property name='disabledClass' value='disabled' />
+            <property name='enabledClass' value='enabled' />
+            <property name='id' value='paymentStatusEdit' />
+            <property name='style' value='font-weight: bold;' />
+            <property name='value' value='#{ProviderpaymentsDefaultviewView.updateProviderPayments.parameters.updateProviderPayments.payment_status_id_in}' />
+            <property name='width' value='input20' />
+            <control component-type='javax.faces.SelectItems' renderer-type=''>
+              <property name='value' value='#{ProviderpaymentsDefaultviewView.statusDocProvider}' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow6' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell16' />
+          <property name='width' value='20%' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText6' />
+            <property name='value' value='Reason' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell17' />
+          <property name='width' value='2%' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell18' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='reasonEdit' />
+            <property name='style' value='font-weight: bold;' />
+            <property name='value' value='insert text here' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='securityrolebp1' />
+      <property name='rendered' value='#{!portletSecurityRoles[&quot;SPTILASR&quot;] &amp;&amp; ProviderpaymentsDefaultviewView.providerpayments.editMode == &apos;true&apos;}' />
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='script' />
+        <property name='value' value='CAF.model(&apos;#{activePageBean.clientIds[&quot;providerpaymentstable&quot;]}&apos;).addRowChangeListener(&#13;&#10;  function(id, rowId, type) &#13;&#10;  {&#13;&#10; var runDate = &quot;&quot;;&#13;&#10; var totalAmount = &quot;&quot;;&#13;&#10; var paymentMethod = &quot;&quot;;&#13;&#10; var bacsRunId = &quot;&quot;;&#13;&#10; var paymentStatus = &quot;&quot;;&#13;&#10; var reason = &quot;&quot;;&#13;&#10; var rowid = &quot;&quot;;&#13;&#10; var table = CAF.model(&apos;#{activePageBean.clientIds[&quot;providerpaymentstable&quot;]}&apos;);&#13;&#10;&#13;&#10;    &#9;&#9;if (type==&quot;select&quot; ) &#13;&#10;&#9;&#9;    {&#13;&#10;&#9;&#9;    //Check if any rows have actually been selected as the row click may be to deselect an item&#13;&#10;&#9;&#9;    var size = table.size();&#13;&#10;&#9;&#9;    var counter = 0;&#13;&#10;&#9;&#9;    var selected = &quot;false&quot;;&#13;&#10;&#9;&#9;    while(counter &lt; size)&#13;&#10;&#9;&#9;    {&#13;&#10;&#9;&#9;    if(table.isSelected(counter))&#13;&#10;&#9;&#9;    {&#13;&#10;&#9;&#9;    selected = &quot;true&quot;;&#13;&#10;&#9;&#9;    }&#13;&#10;&#9;&#9;    counter++;&#13;&#10;&#9;&#9;    }&#13;&#10;&#9;&#9;    if(selected==&quot;true&quot;)&#13;&#10;&#9;&#9;    {&#13;&#10;&#9;&#9;    CAF.model(&apos;#{activePageBean.clientIds[&quot;editbutton&quot;]}&apos;).setDisabled (false);  &#13;&#10;&#9;&#9;    }&#13;&#10;&#9;&#9;    if(selected==&quot;false&quot;)&#13;&#10;&#9;&#9;    {&#13;&#10;&#9;&#9;    CAF.model(&apos;#{activePageBean.clientIds[&quot;editbutton&quot;]}&apos;).setDisabled (true);  &#13;&#10;&#9;&#9;    }&#13;&#10;&#9;&#9;    }&#13;&#10;&#9;&#9;    &#13;&#10;&#9;&#9;&#9;&#13;&#10;&#9;&#9;&#9;//Get values from the currently selected row&#13;&#10;&#9;&#9;    var values = CAF.model(rowId).getValues();&#13;&#10;   &#9;&#9;    runDate = values[&quot;runDate&quot;];&#13;&#10;&#9;&#9;&#9;totalAmount = values[&quot;totalAmount&quot;];&#13;&#10;&#9;&#9;&#9;paymentMethod = values[&quot;paymentMethod&quot;];&#13;&#10;&#9;&#9;&#9;bacsRunId = values[&quot;bacsRunId&quot;];&#13;&#10;&#9;&#9;&#9;paymentStatus = values[&quot;paymentStatus&quot;];&#13;&#10;&#9;&#9;&#9;reason = values[&quot;reason&quot;];&#13;&#10;&#9;&#9;&#9;rowid = values[&quot;id&quot;];&#13;&#10;   &#9;&#9;    &#13;&#10;&#9;&#9;    &#13;&#10;&#9;&#9;    //Populate hidden fields with the selected row values&#13;&#10;&#9;&#9;    var A = CAF.model(&apos;#{activePageBean.clientIds[&quot;runDateEdit&quot;]}&apos;);&#13;&#10;&#9;&#9;    A.setValue(runDate);  &#13;&#10;  &#9;&#9;    var B = CAF.model(&apos;#{activePageBean.clientIds[&quot;totalAmountEdit&quot;]}&apos;);&#13;&#10;  &#9;&#9;    B.setValue(totalAmount);  &#13;&#10;   &#9;&#9;   var C = CAF.model(&apos;#{activePageBean.clientIds[&quot;paymentMethodEdit&quot;]}&apos;);&#13;&#10; &#13;&#10;&#9;&#9;    var a = C.list();&#13;&#10;&#9;&#9;    for(i=0; i&lt;a.size(); i++)&#13;&#10;&#9;&#9;&#9;{&#13;&#10;&#9;&#9;&#9;if(a[i].getLabel() == paymentMethod)&#13;&#10;&#9;&#9;&#9;{&#13;&#10;&#9;&#9;&#9;C.setValue(a[i].getValue());&#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#9;&#9;&#9;}&#13;&#10; &#13;&#10; &#9;&#9;&#9;var D = CAF.model(&apos;#{activePageBean.clientIds[&quot;bacsRunIdEdit&quot;]}&apos;);&#13;&#10;&#9;&#9;    D.setValue(bacsRunId);  &#13;&#10;&#9;&#9;    var E = CAF.model(&apos;#{activePageBean.clientIds[&quot;paymentStatusEdit&quot;]}&apos;);&#13;&#10; &#13;&#10;&#9;&#9;    var a2 = E.list();&#13;&#10;&#9;&#9;    for(i=0; i&lt;a2.size(); i++)&#13;&#10;&#9;&#9;&#9;{&#13;&#10;&#9;&#9;&#9;if(a2[i].getLabel() == paymentStatus)&#13;&#10;&#9;&#9;&#9;{&#13;&#10;&#9;&#9;&#9;E.setValue(a2[i].getValue());&#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#9;&#9;&#9;}&#13;&#10; &#13;&#10;&#9;&#9;    var F = CAF.model(&apos;#{activePageBean.clientIds[&quot;reasonEdit&quot;]}&apos;);&#13;&#10;&#9;&#9;    F.setValue(reason);  &#13;&#10;&#9;&#9;    var H = CAF.model(&apos;#{activePageBean.clientIds[&quot;rowidhi&quot;]}&apos;);&#13;&#10;&#9;&#9;    H.setValue(rowid);&#13;&#10;&#9;&#9;    &#13;&#10; }&#13;&#10;);&#13;&#10;' />
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='jsbp' />
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <design-time-attribute name='controlGetterMethod' value='getErrorscript' />
+        <property name='id' value='errorscript' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='script3' />
+        <property name='value' value='Event.waitUntilLoaded(&#13;&#10;function()&#13;&#10;{&#13;&#10;showDialog();&#13;&#10;});' />
+      </control>
+    </control>
+  </control>
+</view>

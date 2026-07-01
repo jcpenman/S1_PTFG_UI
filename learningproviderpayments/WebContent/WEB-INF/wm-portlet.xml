@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<wm-portlet-app version="1.0">
+	<wm-portlet>
+		<portlet-name>providerpayments</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>reference_id</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>EditMode</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference></portlet-preferences></wm-portlet></wm-portlet-app>
+

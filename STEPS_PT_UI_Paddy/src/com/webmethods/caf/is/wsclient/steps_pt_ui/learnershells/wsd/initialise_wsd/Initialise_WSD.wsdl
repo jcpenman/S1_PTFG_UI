@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerShells/WSD/Initialise_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="Initialise_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerShells/WSD/Initialise_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerShells/WSD/Initialise_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerShells/WSD/Initialise_WSD">
+          
+          <xsd:complexType name="Initialise">
+            <xsd:sequence>
+              <xsd:element name="employee_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="InitialiseResponse">
+            <xsd:sequence>
+              <xsd:element name="ShellLetters" nillable="true" type="tns:ArrayOfShellLetters"/>
+              <xsd:element name="shell_path_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="shell_type_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="shell_client_target_dir_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="shell_server_target_dir_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ShellLetters">
+            <xsd:sequence>
+              <xsd:element name="doc_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="doc_name" nillable="true" type="xsd:string"/>
+              <xsd:element name="doc_desc" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfShellLetters">
+<xsd:sequence>
+			<xsd:element name="ArrayOfShellLettersItem" type="tns:ShellLetters" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="Initialise" type="tns:Initialise"/>
+			<xsd:element name="InitialiseResponse" type="tns:InitialiseResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="Initialise_WSD_PortType_InitialiseResponse">
+    <wsdl:part name="parameters" element="tns:InitialiseResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="Initialise_WSD_PortType_Initialise">
+    <wsdl:part name="parameters" element="tns:Initialise">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="Initialise_WSD_PortType">
+    <wsdl:operation name="Initialise">
+      <wsdl:input message="tns:Initialise_WSD_PortType_Initialise">
+    </wsdl:input>
+      <wsdl:output message="tns:Initialise_WSD_PortType_InitialiseResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_LearnerShells_WSD_Initialise_WSD_Binder" type="tns:Initialise_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="Initialise">
+      <soap:operation soapAction="STEPS_PT_UI_LearnerShells_WSD_Initialise_WSD_Binder_Initialise" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Initialise_WSD">
+    <wsdl:port name="STEPS_PT_UI_LearnerShells_WSD_Initialise_WSD_Port" binding="tns:STEPS_PT_UI_LearnerShells_WSD_Initialise_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.LearnerShells.WSD:Initialise_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

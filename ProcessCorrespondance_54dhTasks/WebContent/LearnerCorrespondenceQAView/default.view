@@ -1,0 +1,437 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='LearnerCorrespondenceQAViewDefaultviewView' />
+  <property name='preferencesBean' value='LearnerCorrespondenceQAView' />
+  <design-time-attribute name='taskTypeID' value='EC7D6645-E2B1-A107-CF16-49500844321D' />
+  <design-time-attribute name='taskPortletType' value='taskView' />
+  <design-time-attribute name='portlet' value='LearnerCorrespondenceQAView' />
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='taskViewForm' />
+    <control component-type='com.webmethods.caf.faces.panel.PropertySubmit' renderer-type='com.webmethods.caf.faces.panel.PropertySubmit'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='rendered' value='false' />
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{LearnerCorrespondenceQAViewDefaultviewView.submitTask}' />
+          <property name='disabled' value='#{not LearnerCorrespondenceQAViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='rendered' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.autoAccept || LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.submit&quot;]}' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+          <property name='action' value='#{LearnerCorrespondenceQAViewDefaultviewView.cancelView}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.return&quot;]}' />
+        </control>
+      </facet>
+      <facet name='previous'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.acceptTask}' />
+          <property name='disabled' value='#{not LearnerCorrespondenceQAViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='rendered' value='#{!LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.autoAccept &amp;&amp; !LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.accept&quot;]}' />
+        </control>
+      </facet>
+      <facet name='next'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.unacceptTask}' />
+          <property name='disabled' value='#{not LearnerCorrespondenceQAViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='rendered' value='#{!LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.autoAccept &amp;&amp; LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.release&quot;]}' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{LearnerCorrespondenceQAViewDefaultviewView.completeTask}' />
+        <property name='disabled' value='#{not LearnerCorrespondenceQAViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+        <property name='rendered' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.autoAccept || LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.currentUserAccepted}' />
+        <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.complete&quot;]}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+        <property name='disabled' value='#{not LearnerCorrespondenceQAViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+        <property name='for' value=':assignToForm:assignedPrincipalPicker' />
+        <property name='id' value='toggleAssignedPrincipalPicker' />
+        <property name='rendered' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.adhocRouting}' />
+        <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;toggle.action.assignto&quot;]}' />
+        <property name='way' value='show' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow3' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='align' value='left' />
+        <property name='id' value='staticCell3' />
+        <property name='style' value='font-size: 18px;' />
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText3' />
+          <property name='value' value='Learner Correspondence QA Workflow' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.DisableablePanel' renderer-type='com.webmethods.caf.faces.panel.DisableablePanel'>
+      <property name='disabled' value='#{!LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQAView.editMode||!LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.currentUserAccepted}' />
+      <property name='id' value='TaskViewButtonsPanel' />
+      <property name='style' value='margin-top:5px;' />
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{LearnerCorrespondenceQAViewDefaultviewView.releaseToOthers}' />
+        <property name='id' value='htmlCommandButton4' />
+        <property name='value' value='Release To Others' />
+      </control>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{LearnerCorrespondenceQAViewDefaultviewView.fail}' />
+        <property name='id' value='htmlCommandButton2' />
+        <property name='value' value='Fail' />
+      </control>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{LearnerCorrespondenceQAViewDefaultviewView.cancelView}' />
+        <property name='id' value='htmlCommandButton3' />
+        <property name='value' value='Return To MyInbox' />
+      </control>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{LearnerCorrespondenceQAViewDefaultviewView.pend}' />
+        <property name='id' value='htmlCommandButton' />
+        <property name='value' value='Pend' />
+      </control>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{LearnerCorrespondenceQAViewDefaultviewView.pass}' />
+        <property name='id' value='htmlCommandButton1' />
+        <property name='value' value='Pass' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow' />
+      <property name='rendered' value='#{!LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.currentUserAccepted}' />
+      <property name='style' value='margin-top:5px;' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='staticCell' />
+        <property name='rendered' value='' />
+        <property name='style' value='color: #FF0000; font-size: 14px' />
+        <property name='width' value='100%' />
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText1' />
+          <property name='value' value='This task is already accepted by user  ' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText2' />
+          <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.lastAcceptedBy}' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText' />
+          <property name='value' value='.  All task actions are disabled.' />
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel' />
+      <property name='rendered' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQAView.showDebug}' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='label' value='correspondence' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Il Ref Num' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.correspondence.ilRefNum}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Lp ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.correspondence.lpID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Session Code' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.correspondence.sessionCode}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Batch Type Code' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.correspondence.batchTypeCode}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Document Type' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.correspondence.documentType}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Rel Type' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.correspondence.relType}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='User ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.correspondence.userID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Qa ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.correspondence.qaID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Route To Finance' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.correspondence.routeToFinance}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Received Date' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.correspondence.receivedDate}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='label' value='taskData' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='User ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.userID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Qa ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.qaID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Task Type' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.taskType}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Date Received' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.dateReceived}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Due Date' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.dueDate}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Name' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.name}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Task Status' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.taskStatus}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Route From' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.routeFrom}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Route To' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.routeTo}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='DOB' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.dob}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Postcode' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.postcode}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Route To Finance' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.routeToFinance}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Qa Approved' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.qaApproved}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Reference ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.taskData.referenceID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow1' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell1' />
+        <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+          <property name='action' value='#{LearnerCorrespondenceQAViewDefaultviewView.disableTaskButtons}' />
+          <property name='disabled' value='' />
+          <property name='id' value='DisableButtonsControl' />
+          <property name='refresh' value='taskViewForm:TaskViewButtonsPanel' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow2' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell2' />
+        <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+          <property name='action' value='#{LearnerCorrespondenceQAViewDefaultviewView.enableTaskButtons}' />
+          <property name='disabled' value='' />
+          <property name='id' value='EnableButtonsControl' />
+          <property name='refresh' value='taskViewForm:TaskViewButtonsPanel' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='action' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskData.correspondence.ilRefNum}' />
+      <property name='for' value=':taskViewForm:optionalPanel' />
+      <property name='rendered' value='false' />
+      <property name='value' value='Il Ref Num' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.HideablePanel' renderer-type='com.webmethods.caf.faces.panel.HideablePanel'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='id' value='optionalPanel' />
+      <property name='rendered' value='false' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+        <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.panel.label&quot;]}' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.name.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.name}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.desc.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.description}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.created.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.createdDate}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='escape' value='false' />
+            <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.createdby.label&quot;]}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.createdBy}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.lastmod.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.lastModifiedDate}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='escape' value='false' />
+            <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.lastmodby.label&quot;]}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.lastModifiedBy}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.expires.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.expireDate}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.status.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.taskInfo.status}' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='globalOnly' value='true' />
+    </control>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='assignToForm' />
+    <property name='rendered' value='#{LearnerCorrespondenceQAViewDefaultviewView.learnerCorrespondenceQA.adhocRouting}' />
+    <control component-type='com.webmethods.caf.faces.panel.PrincipalPickerModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='applyButtonAction' value='#{LearnerCorrespondenceQAViewDefaultviewView.assignToPrincipals}' />
+      <property name='groupSearchAllowed' value='false' />
+      <property name='id' value='assignedPrincipalPicker' />
+      <property name='lazy' value='' />
+      <property name='progressDelay' value='' />
+      <property name='refreshOnShow' value='' />
+      <property name='suppressInputs' value='' />
+      <property name='targetValue' value='#{LearnerCorrespondenceQAViewDefaultviewView.principalList}' />
+      <property name='twoPass' value='' />
+    </control>
+  </control>
+</view>

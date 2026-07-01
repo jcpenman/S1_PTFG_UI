@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Shared_Resources.WSD:requestLock_WSD" name="requestLock_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.requestlock_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/shared_resources/wsd/requestlock_wsd/requestLock_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Shared_Resources.WSD:requestLock_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.requestlock_wsd.IrequestLock_WSD_PortType">
+<wsclient managedBean="ReqLock" operation="requestLock"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Shared_Resources.WSD:dropLock_WSD" name="dropLock_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.droplock_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/shared_resources/wsd/droplock_wsd/dropLock_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Shared_Resources.WSD:dropLock_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.droplock_wsd.IdropLock_WSD_PortType">
+<wsclient managedBean="Drop_Lock" operation="dropLock"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Tasks.WSD:GenerateAdHocQA" name="GenerateAdHocQA" package="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.generateadhocqa" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/tasks/wsd/generateadhocqa/GenerateAdHocQA.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Tasks.WSD:GenerateAdHocQA?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.generateadhocqa.IGenerateAdHocQA_PortType">
+<wsclient managedBean="Fs_triggeradhocqa" operation="FS_triggerAdHocQA"/>
+<wsclient managedBean="GenerateAdHocQA" operation="FS_triggerAdHocQA"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Shared_Resources.WSD:dropAllLocks_WSD" name="dropAllLocks_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.dropalllocks_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/shared_resources/wsd/dropalllocks_wsd/dropAllLocks_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Shared_Resources.WSD:dropAllLocks_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.dropalllocks_wsd.IdropAllLocks_WSD_PortType">
+<wsclient managedBean="DropAllLocks" operation="dropAllLocks"/>
+</wsproxy>
+</webservice>
+</wsclients>

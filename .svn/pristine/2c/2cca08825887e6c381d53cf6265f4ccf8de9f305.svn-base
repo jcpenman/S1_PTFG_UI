@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<wm-portlet-app version="1.0">
+	<wm-portlet>
+		<portlet-name>Summary</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>learner_id</name>
+				<display-name>Learner Id</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name>Integration Server URL</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+	<wm-portlet>
+		<portlet-name>LearnerDetails</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>learner_id</name>
+				<display-name>Learner Id</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>editMode</name>
+				<display-name>Edit Mode</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name>Integration Server URL</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>learner_appliciation_id</name>
+				<display-name>Learner Application Id</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>context</name>
+				<display-name>Portlet Context</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+	<wm-portlet>
+		<portlet-name>LearnerApplication</portlet-name>
+		<portlet-preferences>
+
+			<preference>
+				<name>learner_application_id</name>
+				<display-name>Learner Application Id</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+
+
+
+			<preference>
+				<name>editMode</name>
+				<display-name>Edit Mode</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name>Integration Server URL</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>context</name>
+				<display-name>Portlet Context</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>learner_id</name>
+				<display-name>Learner id</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+
+
+
+	<wm-portlet>
+		<portlet-name>LearnerRegistration</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name>Integration Server URL</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>learner_id</name>
+				<display-name>Learner Id</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+	<wm-portlet>
+		<portlet-name>LearnerNavigation</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>portletProvide</name>
+				<display-name>Portlet Provide</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+
+			<preference>
+				<name>LearnerID</name>
+				<display-name>Learner Id</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>LearnerApplicationID</name>
+				<display-name>Learner Application Id</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>task_learner_application_id</name>
+				<display-name>Task Learner Application Id</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasLearnerSummary</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasLearnerApplication</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasLearnerDetails</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasEDM</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasCaseworkerNotes</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasDocumentRegister</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasShellLetters</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>editMode</name>
+				<display-name>Edit Mode</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name>Integration Server URL</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+
+			<preference>
+				<name>showDebug</name>
+				<display-name>Show Debug</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasAudit</name>
+				<display-name>Alias Audit</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+	<wm-portlet>
+		<portlet-name>DisplayPortlet</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>portletReceive</name>
+				<display-name>Portlet Receive</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+
+	<wm-portlet>
+		<portlet-name>LearnerShells</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>learner_id</name>
+				<display-name>Learner Id</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>learner_application_id</name>
+				<display-name>Learner Application Id</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name>Integration Server URL</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+	<wm-portlet>
+		<portlet-name>ProviderNavigation</portlet-name>
+		<portlet-preferences>
+
+			<preference>
+				<name>provider_id</name>
+				<display-name>provider Id</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>portletProvide</name>
+				<display-name>Portlet Provider</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>editMode</name>
+				<display-name>Edit Mode</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name>Integration Server URL</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasProviderDetails</name>
+				<display-name>Alias Provider Details</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasProviderPayment</name>
+				<display-name>Alias Provider Payment</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasProviderEDM</name>
+				<display-name>Alias Provider EDM</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasProviderNotes</name>
+				<display-name>Alias Provider Notes</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasProviderAuditLog</name>
+				<display-name>Alias Provider Audit Log</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AliasProviderDebt</name>
+				<display-name>Alias Provider Debt</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>showDebug</name>
+				<display-name>Show Debug</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+	<wm-portlet>
+		<portlet-name>PreviousApplications</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>learner_id</name>
+				<display-name>Learner Id</display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference></portlet-preferences></wm-portlet></wm-portlet-app>
+

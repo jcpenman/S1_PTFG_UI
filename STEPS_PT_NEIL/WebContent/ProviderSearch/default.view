@@ -1,0 +1,479 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='ProviderSearchDefaultviewView' />
+  <property name='preferencesBean' value='ProviderSearch' />
+  <design-time-attribute name='portlet' value='ProviderSearch' />
+  <design-time-attribute name='convertedFile' value='true' />
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='ProviderSearchForm' />
+    <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+      <property name='id' value='htmlOutputText5' />
+      <property name='style' value='font-size:20px;' />
+      <property name='value' value='Provider Search' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow4' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell9' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell' />
+        <property name='width' value='100%' />
+        <control component-type='com.webmethods.caf.faces.toggle.ToggleTabs' renderer-type='com.webmethods.caf.faces.toggle.ToggleTabs'>
+          <property name='id' value='toggleTabs' />
+          <property name='value' value='taskProviderSearch' />
+          <control component-type='javax.faces.SelectItem' renderer-type=''>
+            <property name='id' value='selectItem' />
+            <property name='itemLabel' value='Simple Search' />
+            <property name='itemValue' value='simpleProviderSearch' />
+          </control>
+          <control component-type='javax.faces.SelectItem' renderer-type=''>
+            <property name='id' value='selectItem1' />
+            <property name='itemLabel' value='Search Including Tasks' />
+            <property name='itemValue' value='taskProviderSearch' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.HideablePanel' renderer-type='com.webmethods.caf.faces.panel.HideablePanel'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='simpleProviderSearch' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow1' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <design-time-attribute name='controlGetterMethod' value='getProviderSimpleSearchClear' />
+          <property name='id' value='ProviderSimpleSearchClear' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+            <property name='label' value='Provider Simple Search' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='label' value='Provider ID' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{ProviderSearchDefaultviewView.simpleProviderSearchQuery.parameters.simpleProviderSearchQuery.providerID}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='label' value='Provider Name' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{ProviderSearchDefaultviewView.simpleProviderSearchQuery.parameters.simpleProviderSearchQuery.providerName}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='label' value='Max Results' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{ProviderSearchDefaultviewView.simpleProviderSearchQuery.parameters.simpleProviderSearchQuery.maxResults}' />
+                <property name='width' value='input4' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{ProviderSearchDefaultviewView.simpleProviderSearchQuery.refresh}' signature='java.lang.String action()' />
+              <property name='value' value='Search' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{ProviderSearchDefaultviewView.clearSimpleSearch}' signature='java.lang.String action()' />
+              <property name='id' value='button' />
+              <property name='value' value='Clear' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='id' value='staticCell2' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+            <property name='footerClass' value='portlet-section-footer' />
+            <property name='headerClass' value='portlet-section-subheader' />
+            <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+            <property name='rows' value='10' />
+            <property name='selectedRowClass' value='portlet-section-selected' />
+            <property name='value' value='#{ProviderSearchDefaultviewView.simpleProviderSearchQuery.result.provider_results}' />
+            <property name='var' value='provider_result' />
+            <property name='width' value='100%' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='style' value='font-weight: bold' />
+                <property name='value' value='SEARCH RESULTS' />
+              </control>
+            </facet>
+            <facet name='footer'>
+              <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+                <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                  <property name='style' value='text-align:center;' />
+                  <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                  </control>
+                </control>
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='label' value='Provider_id' />
+              <property name='sort' value='#{provider_result.provider_id}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='value' value='Provider Reference' />
+                </control>
+              </facet>
+              <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+                <property name='id' value='portletUrlLink' />
+                <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+                <facet name='href'>
+                  <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                    <property name='baseUrl' value='spt.pages.search.psview' />
+                    <property name='id' value='extendedPortletUrl' />
+                    <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                      <property name='id' value='extendedPortletUrl1' />
+                      <property name='portlet' value='spt.pages.search.psview.portlet' />
+                      <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedParameter' renderer-type=''>
+                        <property name='name' value='ReferenceID' />
+                        <property name='value' value='#{provider_result.provider_id}' />
+                      </control>
+                    </control>
+                    <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                      <property name='id' value='extendedPortletUrl4' />
+                      <property name='portlet' value='spt.pages.application.psview.navigation' />
+                      <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedParameter' renderer-type=''>
+                        <property name='name' value='provider_id' />
+                        <property name='value' value='#{provider_result.provider_id}' />
+                      </control>
+                    </control>
+                  </control>
+                </facet>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText' />
+                  <property name='value' value='#{provider_result.provider_id}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='label' value='Provider_name' />
+              <property name='sort' value='#{provider_result.provider_name}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='value' value='Provider name' />
+                </control>
+              </facet>
+              <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+                <property name='id' value='portletUrlLink1' />
+                <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+                <facet name='href'>
+                  <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                    <property name='baseUrl' value='spt.pages.search.psview' />
+                    <property name='id' value='extendedPortletUrl2' />
+                    <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                      <property name='id' value='extendedPortletUrl3' />
+                      <property name='portlet' value='spt.pages.search.psview.portlet' />
+                      <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedParameter' renderer-type=''>
+                        <property name='name' value='ReferenceID' />
+                        <property name='value' value='#{provider_result.provider_id}' />
+                      </control>
+                    </control>
+                    <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                      <property name='id' value='extendedPortletUrl5' />
+                      <property name='portlet' value='spt.pages.application.psview.navigation' />
+                      <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedParameter' renderer-type=''>
+                        <property name='name' value='provider_id' />
+                        <property name='value' value='#{provider_result.provider_id}' />
+                      </control>
+                    </control>
+                  </control>
+                </facet>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText1' />
+                  <property name='value' value='#{provider_result.provider_name}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='label' value='No_tasks' />
+              <property name='sort' value='#{provider_result.no_tasks}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='value' value='No tasks' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{provider_result.no_tasks}' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell6' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+            <property name='id' value='propertyGroup1' />
+            <property name='label' value='Learner Error Report' />
+            <property name='rendered' value='#{ProviderSearchDefaultviewView.simpleProviderSearchQuery.result.error_boolean==&apos;true&apos;}' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine3' />
+              <property name='label' value='ERROR BOOLEAN' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{ProviderSearchDefaultviewView.simpleProviderSearchQuery.result.error_boolean}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine2' />
+              <property name='label' value='ERROR TEXT' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{ProviderSearchDefaultviewView.simpleProviderSearchQuery.result.error_text}' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.HideablePanel' renderer-type='com.webmethods.caf.faces.panel.HideablePanel'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='taskProviderSearch' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow2' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <design-time-attribute name='controlGetterMethod' value='getProviderTaskSearchClear' />
+          <property name='id' value='ProviderTaskSearchClear' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+            <property name='label' value='Provider Task Search' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='label' value='Provider ID' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{ProviderSearchDefaultviewView.taskProviderSearchQuery.parameters.taskProviderSearchQuery.providerID}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='label' value='Provider Name' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{ProviderSearchDefaultviewView.taskProviderSearchQuery.parameters.taskProviderSearchQuery.providerName}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='label' value='Max Results' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{ProviderSearchDefaultviewView.taskProviderSearchQuery.parameters.taskProviderSearchQuery.maxResults}' />
+                <property name='width' value='input4' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{ProviderSearchDefaultviewView.taskProviderSearchQuery.refresh}' signature='java.lang.String action()' />
+              <property name='value' value='Search' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{ProviderSearchDefaultviewView.clearTaskSearch}' signature='java.lang.String action()' />
+              <property name='id' value='button1' />
+              <property name='value' value='Clear' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell4' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.tree.AsyncTree' renderer-type='com.webmethods.caf.faces.tree.AsyncTree'>
+            <property name='footerClass' value='portlet-section-footer' />
+            <property name='headerClass' value='portlet-section-subheader' />
+            <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+            <property name='selectedRowClass' value='portlet-section-selected' />
+            <property name='value' value='#{ProviderSearchDefaultviewView.providerContentProvider}' />
+            <property name='var' value='finalList' />
+            <property name='width' value='100%' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='style' value='font-weight: bold' />
+                <property name='value' value='SEARCH RESULTS' />
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='label' value='Row ID' />
+              <property name='rendered' value='false' />
+              <property name='sort' value='#{finalList.rowID}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='value' value='Row ID' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{finalList.rowID}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='label' value='Parent Row ID' />
+              <property name='rendered' value='false' />
+              <property name='sort' value='#{finalList.parentRowID}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='value' value='Parent Row ID' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{finalList.parentRowID}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='label' value='Node Name' />
+              <property name='rendered' value='false' />
+              <property name='sort' value='#{finalList.nodeName}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='value' value='Node Name' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{finalList.nodeName}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='label' value='Reference_id' />
+              <property name='sort' value='#{finalList.reference_id}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='value' value='Provider Reference' />
+                </control>
+              </facet>
+              <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+                <property name='id' value='portletUrlLink' />
+                <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+                <facet name='href'>
+                  <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                    <property name='baseUrl' value='spt.pages.search.psview' />
+                    <property name='id' value='extendedPortletUrl' />
+                    <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                      <property name='id' value='extendedPortletUrl1' />
+                      <property name='portlet' value='spt.pages.search.psview.portlet' />
+                      <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedParameter' renderer-type=''>
+                        <property name='name' value='ReferenceID' />
+                        <property name='value' value='#{finalList.reference_id}' />
+                      </control>
+                    </control>
+                    <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                      <property name='id' value='extendedPortletUrl4' />
+                      <property name='portlet' value='spt.pages.application.psview.navigation' />
+                      <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedParameter' renderer-type=''>
+                        <property name='name' value='provider_id' />
+                        <property name='value' value='#{finalList.reference_id}' />
+                      </control>
+                    </control>
+                  </control>
+                </facet>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText2' />
+                  <property name='value' value='#{finalList.reference_id}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='label' value='Name' />
+              <property name='sort' value='#{finalList.name}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='value' value='Provider Name' />
+                </control>
+              </facet>
+              <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+                <property name='id' value='portletUrlLink1' />
+                <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+                <facet name='href'>
+                  <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                    <property name='baseUrl' value='spt.pages.search.psview' />
+                    <property name='id' value='extendedPortletUrl2' />
+                    <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                      <property name='id' value='extendedPortletUrl3' />
+                      <property name='portlet' value='spt.pages.search.psview.portlet' />
+                      <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedParameter' renderer-type=''>
+                        <property name='name' value='ReferenceID' />
+                        <property name='value' value='#{finalList.reference_id}' />
+                      </control>
+                    </control>
+                    <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                      <property name='id' value='extendedPortletUrl5' />
+                      <property name='portlet' value='spt.pages.application.psview.navigation' />
+                      <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedParameter' renderer-type=''>
+                        <property name='name' value='provider_id' />
+                        <property name='value' value='#{finalList.reference_id}' />
+                      </control>
+                    </control>
+                  </control>
+                </facet>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText3' />
+                  <property name='value' value='#{finalList.name}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.tree.TreeControl' renderer-type='com.webmethods.caf.faces.tree.TreeControl'>
+              <property name='id' value='treeControl' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText' />
+                  <property name='value' value='Tasks' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText1' />
+                <property name='value' value='#{finalList.nodeName}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='label' value='No_tasks' />
+              <property name='rendered' value='false' />
+              <property name='sort' value='#{finalList.no_tasks}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='value' value='No_tasks' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{finalList.no_tasks}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='align' value='center' />
+              <property name='label' value='Task ID' />
+              <property name='rendered' value='false' />
+              <property name='sort' value='#{finalList.taskID}' />
+              <control component-type='javax.faces.HtmlCommandLink' renderer-type='com.webmethods.caf.faces.Link'>
+                <property name='action' value='#{ProviderSearchDefaultviewView.acceptAndOpenTask}' signature='java.lang.String action()' />
+                <property name='id' value='htmlCommandLink' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText4' />
+                  <property name='rendered' value='#{ProviderSearchDefaultviewView.providerContentProvider.taskID!=null}' />
+                  <property name='value' value='Open Task' />
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell5' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+            <property name='id' value='propertyGroup' />
+            <property name='label' value='Provider Error Report' />
+            <property name='rendered' value='#{ProviderSearchDefaultviewView.taskProviderSearchQuery.result.error_boolean==&apos;true&apos;}' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine1' />
+              <property name='label' value='ERROR BOOLEAN' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{ProviderSearchDefaultviewView.taskProviderSearchQuery.result.error_boolean}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine' />
+              <property name='label' value='ERROR TEXT' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{ProviderSearchDefaultviewView.taskProviderSearchQuery.result.error_text}' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+</view>

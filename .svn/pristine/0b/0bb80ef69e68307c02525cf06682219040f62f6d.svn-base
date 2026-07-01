@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getLearnerApplication_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/getLearnerApplication_WSD" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/getLearnerApplication_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/getLearnerApplication_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/getLearnerApplication_WSD">
+          <xsd:complexType name="getLearnerApplication">
+            <xsd:sequence>
+              <xsd:element name="learner_application_id_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getLearnerApplicationResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="LearnerApplication" nillable="true" type="tns:LearnerApplicationOut"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string" minOccurs="0"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="LearnerApplicationOut">
+            <xsd:sequence>
+              <xsd:element name="date_actioned_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="date_withdrawn_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="non_attendance_out" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="comments_for_award_letter_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="fee_calculated_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="debt_status_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="recover_fees_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="payment_date_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="fee_paid_bacs_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="date_signed_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="endorsed_by_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="date_endorsed_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="stamped_out" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="learner_signature_present_out" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="fee_requested_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="provider_signature_present_out" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="help_amount_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="course_end_date_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="help_with_fees_out" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="current_course_year_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="length_of_course_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="course_start_date_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="course_title_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="date_of_last_calc_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="date_record_created_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="date_app_recd_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="session_year_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="rejection_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="application_status_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="provider_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="course_type_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="course_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="total_annual_income_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="tot_ann_inc_evid_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="no_income_out" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="no_income_evid_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="job_seekers_allowance_out" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="income_support_out" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="inc_sup_evid_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="incapacity_benefit_out" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="inc_ben_evid_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="carers_allowance_out" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="carers_allowance_evid_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="pension_credit_out" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="pension_credit_evid_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="max_child_tax_credit_out" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="max_child_tc_evid_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="jsa_evid_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="benefits_income_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="benefits_income_evid_id_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="credits_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="emp_income_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="emp_income_evid_id_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="self_emp_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="self_emp_evid_id_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="pension_income_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="pension_income_evid_id_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="manual_fee_override_out" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="online_app_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="hold_lp_report_out" nillable="true" type="xsd:boolean"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="getLearnerApplication" type="tns:getLearnerApplication"/>
+			<xsd:element name="getLearnerApplicationResponse" type="tns:getLearnerApplicationResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getLearnerApplication_WSD_PortType_getLearnerApplication">
+    <wsdl:part name="parameters" element="tns:getLearnerApplication">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getLearnerApplication_WSD_PortType_getLearnerApplicationResponse">
+    <wsdl:part name="parameters" element="tns:getLearnerApplicationResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getLearnerApplication_WSD_PortType">
+    <wsdl:operation name="getLearnerApplication">
+      <wsdl:input message="tns:getLearnerApplication_WSD_PortType_getLearnerApplication">
+    </wsdl:input>
+      <wsdl:output message="tns:getLearnerApplication_WSD_PortType_getLearnerApplicationResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_LearnerApplication_WSD_getLearnerApplication_WSD_Binder" type="tns:getLearnerApplication_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getLearnerApplication">
+      <soap:operation soapAction="STEPS_PT_UI_LearnerApplication_WSD_getLearnerApplication_WSD_Binder_getLearnerApplication" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getLearnerApplication_WSD">
+    <wsdl:port name="STEPS_PT_UI_LearnerApplication_WSD_getLearnerApplication_WSD_Port" binding="tns:STEPS_PT_UI_LearnerApplication_WSD_getLearnerApplication_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:getLearnerApplication_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

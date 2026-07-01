@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="insertEDM_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/insertEDM_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/insertEDM_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/insertEDM_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/insertEDM_WSD">
+          <xsd:complexType name="insertEDM">
+            <xsd:sequence>
+              <xsd:element name="learner_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="object_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="session_year_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="document_type_code_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="filename_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="fileExtension" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="insertEDMResponse">
+            <xsd:sequence>
+              <xsd:element name="genericInsUpdDelDoc" nillable="true" type="tns:genericInsUpdDelDoc"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="genericInsUpdDelDoc">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="row_count" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="insertEDM" type="tns:insertEDM"/>
+			<xsd:element name="insertEDMResponse" type="tns:insertEDMResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="insertEDM_WSD_PortType_insertEDM">
+    <wsdl:part name="parameters" element="tns:insertEDM">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="insertEDM_WSD_PortType_insertEDMResponse">
+    <wsdl:part name="parameters" element="tns:insertEDMResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="insertEDM_WSD_PortType">
+    <wsdl:operation name="insertEDM">
+      <wsdl:input message="tns:insertEDM_WSD_PortType_insertEDM">
+    </wsdl:input>
+      <wsdl:output message="tns:insertEDM_WSD_PortType_insertEDMResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_EDM_WSD_insertEDM_WSD_Binder" type="tns:insertEDM_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="insertEDM">
+      <soap:operation soapAction="STEPS_PT_UI_EDM_WSD_insertEDM_WSD_Binder_insertEDM" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="insertEDM_WSD">
+    <wsdl:port name="STEPS_PT_UI_EDM_WSD_insertEDM_WSD_Port" binding="tns:STEPS_PT_UI_EDM_WSD_insertEDM_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.EDM.WSD:insertEDM_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,21 @@
+#Tue Mar 17 18:05:12 GMT 2009
+start.dialog.newtask=New Task
+start.dialog.button.return=Return
+start.dialog.date.pattern=mm/dd/yyyy
+start.dialog.text.name=Name
+start.dialog.button.ok=OK
+javax.portlet.preference.name.returnUrl=Finish URL
+start.dialog.text.priority=Priority
+start.dialog.taskid=Task ID is
+start.dialog.error.date=Please use mm/dd/yyyy format for the date
+start.dialog.toggle.optional=Toggle Optional Task Info
+start.dialog.text.customid=Custom Task ID
+javax.portlet.keywords=task,664E5940-658C-B555-9BE0-18F89FEF5C8D,start
+javax.portlet.short-title=
+start.dialog.text.expiration=Expiration Date
+javax.portlet.title=ProviderCorrespondenceTaskStart
+start.dialog.button.start=Start Task
+javax.portlet.preference.description.returnUrl=
+start.dialog.link.text=Open the task.
+start.dialog.text.desc=Description
+start.dialog.header=The new task has been successfully started

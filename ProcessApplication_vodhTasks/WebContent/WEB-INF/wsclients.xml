@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Tasks.WSD:getAppStatus_WSD" name="getAppStatus_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.getappstatus_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/tasks/wsd/getappstatus_wsd/getAppStatus_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Tasks.WSD:getAppStatus_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.getappstatus_wsd.IgetAppStatus_WSD_PortType">
+<wsclient managedBean="GetAppStatusLAQA" operation="getAppStatus"/>
+<wsclient managedBean="GetAppStatusLA" operation="getAppStatus"/>
+</wsproxy>
+</webservice>
+</wsclients>

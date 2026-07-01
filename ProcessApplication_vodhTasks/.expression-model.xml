@@ -1,0 +1,337 @@
+<expression-model><expression-tree>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields.ilarefnum" type="java.lang.String">
+		<name>ilarefnum</name>
+		<display-name>Ilarefnum</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["ilarefnum.field"]' type="java.lang.String">
+		<name>ilarefnum.field</name>
+		<display-name>Ilarefnum.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["ilarefnum.operator"]' type="java.lang.String">
+		<name>ilarefnum.operator</name>
+		<display-name>Ilarefnum.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields.ilarefnum" type="java.lang.String">
+		<name>ilarefnum</name>
+		<display-name>Ilarefnum</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["ilarefnum.field"]' type="java.lang.String">
+		<name>ilarefnum.field</name>
+		<display-name>Ilarefnum.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["ilarefnum.operator"]' type="java.lang.String">
+		<name>ilarefnum.operator</name>
+		<display-name>Ilarefnum.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields.postcode" type="java.lang.String">
+		<name>postcode</name>
+		<display-name>Postcode</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["postcode.field"]' type="java.lang.String">
+		<name>postcode.field</name>
+		<display-name>Postcode.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["postcode.operator"]' type="java.lang.String">
+		<name>postcode.operator</name>
+		<display-name>Postcode.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields.postcode" type="java.lang.String">
+		<name>postcode</name>
+		<display-name>Postcode</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["postcode.field"]' type="java.lang.String">
+		<name>postcode.field</name>
+		<display-name>Postcode.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["postcode.operator"]' type="java.lang.String">
+		<name>postcode.operator</name>
+		<display-name>Postcode.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields.dob" type="java.lang.String">
+		<name>dob</name>
+		<display-name>Dob</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["dob.field"]' type="java.lang.String">
+		<name>dob.field</name>
+		<display-name>Dob.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["dob.operator"]' type="java.lang.String">
+		<name>dob.operator</name>
+		<display-name>Dob.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields.dob" type="java.lang.String">
+		<name>dob</name>
+		<display-name>Dob</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["dob.field"]' type="java.lang.String">
+		<name>dob.field</name>
+		<display-name>Dob.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["dob.operator"]' type="java.lang.String">
+		<name>dob.operator</name>
+		<display-name>Dob.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields.ilarefnum" type="java.lang.String">
+		<name>ilarefnum</name>
+		<display-name>Ilarefnum</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["ilarefnum.field"]' type="java.lang.String">
+		<name>ilarefnum.field</name>
+		<display-name>Ilarefnum.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["ilarefnum.operator"]' type="java.lang.String">
+		<name>ilarefnum.operator</name>
+		<display-name>Ilarefnum.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.ilarefnum" type="java.lang.String">
+		<name>ilarefnum</name>
+		<display-name>Ilarefnum</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["ilarefnum.field"]' type="java.lang.String">
+		<name>ilarefnum.field</name>
+		<display-name>Ilarefnum.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["ilarefnum.operator"]' type="java.lang.String">
+		<name>ilarefnum.operator</name>
+		<display-name>Ilarefnum.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields.postCode" type="java.lang.String">
+		<name>postCode</name>
+		<display-name>Post Code</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["postCode.field"]' type="java.lang.String">
+		<name>postCode.field</name>
+		<display-name>Post Code.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["postCode.operator"]' type="java.lang.String">
+		<name>postCode.operator</name>
+		<display-name>Post Code.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.postCode" type="java.lang.String">
+		<name>postCode</name>
+		<display-name>Post Code</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["postCode.field"]' type="java.lang.String">
+		<name>postCode.field</name>
+		<display-name>Post Code.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["postCode.operator"]' type="java.lang.String">
+		<name>postCode.operator</name>
+		<display-name>Post Code.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields.dob" type="java.lang.String">
+		<name>dob</name>
+		<display-name>Dob</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["dob.field"]' type="java.lang.String">
+		<name>dob.field</name>
+		<display-name>Dob.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["dob.operator"]' type="java.lang.String">
+		<name>dob.operator</name>
+		<display-name>Dob.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.dob" type="java.lang.String">
+		<name>dob</name>
+		<display-name>Dob</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["dob.field"]' type="java.lang.String">
+		<name>dob.field</name>
+		<display-name>Dob.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["dob.operator"]' type="java.lang.String">
+		<name>dob.operator</name>
+		<display-name>Dob.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields.taskStatus" type="java.lang.String">
+		<name>taskStatus</name>
+		<display-name>Task Status</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["taskStatus.field"]' type="java.lang.String">
+		<name>taskStatus.field</name>
+		<display-name>Task Status.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["taskStatus.operator"]' type="java.lang.String">
+		<name>taskStatus.operator</name>
+		<display-name>Task Status.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields.taskStatus" type="java.lang.String">
+		<name>taskStatus</name>
+		<display-name>Task Status</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskStatus.field"]' type="java.lang.String">
+		<name>taskStatus.field</name>
+		<display-name>Task Status.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskStatus.operator"]' type="java.lang.String">
+		<name>taskStatus.operator</name>
+		<display-name>Task Status.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields.taskType" type="java.lang.String">
+		<name>taskType</name>
+		<display-name>Task Type</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["taskType.field"]' type="java.lang.String">
+		<name>taskType.field</name>
+		<display-name>Task Type.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["taskType.operator"]' type="java.lang.String">
+		<name>taskType.operator</name>
+		<display-name>Task Type.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields.taskType" type="java.lang.String">
+		<name>taskType</name>
+		<display-name>Task Type</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskType.field"]' type="java.lang.String">
+		<name>taskType.field</name>
+		<display-name>Task Type.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskType.operator"]' type="java.lang.String">
+		<name>taskType.operator</name>
+		<display-name>Task Type.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields.taskStatus" type="java.lang.String">
+		<name>taskStatus</name>
+		<display-name>Task Status</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["taskStatus.field"]' type="java.lang.String">
+		<name>taskStatus.field</name>
+		<display-name>Task Status.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["taskStatus.operator"]' type="java.lang.String">
+		<name>taskStatus.operator</name>
+		<display-name>Task Status.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.taskStatus" type="java.lang.String">
+		<name>taskStatus</name>
+		<display-name>Task Status</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskStatus.field"]' type="java.lang.String">
+		<name>taskStatus.field</name>
+		<display-name>Task Status.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskStatus.operator"]' type="java.lang.String">
+		<name>taskStatus.operator</name>
+		<display-name>Task Status.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields.taskType" type="java.lang.String">
+		<name>taskType</name>
+		<display-name>Task Type</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["taskType.field"]' type="java.lang.String">
+		<name>taskType.field</name>
+		<display-name>Task Type.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["taskType.operator"]' type="java.lang.String">
+		<name>taskType.operator</name>
+		<display-name>Task Type.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.taskType" type="java.lang.String">
+		<name>taskType</name>
+		<display-name>Task Type</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskType.field"]' type="java.lang.String">
+		<name>taskType.field</name>
+		<display-name>Task Type.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskType.operator"]' type="java.lang.String">
+		<name>taskType.operator</name>
+		<display-name>Task Type.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields.referenceID" type="java.lang.String">
+		<name>referenceID</name>
+		<display-name>Reference ID</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["referenceID.field"]' type="java.lang.String">
+		<name>referenceID.field</name>
+		<display-name>Reference ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxBarDefaultviewView.activeSearchQuery.refineFields["referenceID.operator"]' type="java.lang.String">
+		<name>referenceID.operator</name>
+		<display-name>Reference ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields.referenceID" type="java.lang.String">
+		<name>referenceID</name>
+		<display-name>Reference ID</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["referenceID.field"]' type="java.lang.String">
+		<name>referenceID.field</name>
+		<display-name>Reference ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationInboxResultsDefaultviewView.activeSearchQuery.refineFields["referenceID.operator"]' type="java.lang.String">
+		<name>referenceID.operator</name>
+		<display-name>Reference ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields.referenceID" type="java.lang.String">
+		<name>referenceID</name>
+		<display-name>Reference ID</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["referenceID.field"]' type="java.lang.String">
+		<name>referenceID.field</name>
+		<display-name>Reference ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxBarDefaultviewView.activeSearchQuery.refineFields["referenceID.operator"]' type="java.lang.String">
+		<name>referenceID.operator</name>
+		<display-name>Reference ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.referenceID" type="java.lang.String">
+		<name>referenceID</name>
+		<display-name>Reference ID</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["referenceID.field"]' type="java.lang.String">
+		<name>referenceID.field</name>
+		<display-name>Reference ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerApplicationQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["referenceID.operator"]' type="java.lang.String">
+		<name>referenceID.operator</name>
+		<display-name>Reference ID.operator</display-name>
+	</expression-node></expression-tree></expression-model>

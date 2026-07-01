@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerRegistration/WSD/getLearnerDetailsReg_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getLearnerDetailsReg_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerRegistration/WSD/getLearnerDetailsReg_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerRegistration/WSD/getLearnerDetailsReg_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerRegistration/WSD/getLearnerDetailsReg_WSD">
+          <xsd:complexType name="getLearnerDetails">
+            <xsd:sequence>
+              <xsd:element name="learner_id_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getLearnerDetailsResponse">
+            <xsd:sequence>
+              <xsd:element name="LearnerDetails" nillable="true" type="tns:LearnerDetailsOut"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="LearnerDetailsOut">
+            <xsd:sequence>
+              <xsd:element name="title_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="other_title_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="forename_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="surname_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="dob_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="gender_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="living_scot_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="living_away_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="housename_no_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="address_line1_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="address_line2_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="address_line3_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="address_line4_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="postcode_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="mailsort_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="tele_no_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="email_addr_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="hold_payments_out" nillable="true" type="xsd:boolean" minOccurs="0"/>
+              <xsd:element name="hold_letters_out" nillable="true" type="xsd:boolean" minOccurs="0"/>
+              <xsd:element name="mail_returned_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="learner_deceased_out" nillable="true" type="xsd:boolean" minOccurs="0"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="getLearnerDetails" type="tns:getLearnerDetails"/>
+			<xsd:element name="getLearnerDetailsResponse" type="tns:getLearnerDetailsResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getLearnerDetailsReg_WSD_PortType_getLearnerDetails">
+    <wsdl:part name="parameters" element="tns:getLearnerDetails">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getLearnerDetailsReg_WSD_PortType_getLearnerDetailsResponse">
+    <wsdl:part name="parameters" element="tns:getLearnerDetailsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getLearnerDetailsReg_WSD_PortType">
+    <wsdl:operation name="getLearnerDetails">
+      <wsdl:input message="tns:getLearnerDetailsReg_WSD_PortType_getLearnerDetails">
+    </wsdl:input>
+      <wsdl:output message="tns:getLearnerDetailsReg_WSD_PortType_getLearnerDetailsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_LearnerRegistration_WSD_getLearnerDetailsReg_WSD_Binder" type="tns:getLearnerDetailsReg_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getLearnerDetails">
+      <soap:operation soapAction="STEPS_PT_UI_LearnerRegistration_WSD_getLearnerDetailsReg_WSD_Binder_getLearnerDetails" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getLearnerDetailsReg_WSD">
+    <wsdl:port name="STEPS_PT_UI_LearnerRegistration_WSD_getLearnerDetailsReg_WSD_Port" binding="tns:STEPS_PT_UI_LearnerRegistration_WSD_getLearnerDetailsReg_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.LearnerRegistration.WSD:getLearnerDetailsReg_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="insertProviderContEmail_WSD" targetNamespace="http://saas208/STEPS_PT_UI.Provider_Record.Flow" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:tns="http://saas208/STEPS_PT_UI.Provider_Record.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas208/STEPS_PT_UI.Provider_Record.Flow" xmlns:tns="http://saas208/STEPS_PT_UI.Provider_Record.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="insertProviderContEmail" type="tns:insertProviderContEmail"/>
+          <xsd:element name="insertProviderContEmailResponse" type="tns:insertProviderContEmailResponse"/>
+          <xsd:complexType name="insertProviderContEmail">
+            <xsd:sequence>
+              <xsd:element name="prov_code" nillable="true" type="xsd:string"/>
+              <xsd:element name="email_address" nillable="true" type="xsd:string"/>
+              <xsd:element name="fee_report" nillable="true" type="xsd:string"/>
+              <xsd:element name="status_report" nillable="true" type="xsd:string"/>
+              <xsd:element name="last_updated_by" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="insertProviderContEmailResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="provId" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="insertProviderContEmail_WSD_PortType_insertProviderContEmailResponse">
+    <wsdl:part name="parameters" element="tns:insertProviderContEmailResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="insertProviderContEmail_WSD_PortType_insertProviderContEmail">
+    <wsdl:part name="parameters" element="tns:insertProviderContEmail">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="insertProviderContEmail_WSD_PortType">
+    <wsdl:operation name="insertProviderContEmail">
+      <wsdl:input message="tns:insertProviderContEmail_WSD_PortType_insertProviderContEmail">
+    </wsdl:input>
+      <wsdl:output message="tns:insertProviderContEmail_WSD_PortType_insertProviderContEmailResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Provider_Record_Flow_insertProviderContEmail_WSD_Binder" type="tns:insertProviderContEmail_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="insertProviderContEmail">
+      <soap:operation soapAction="STEPS_PT_UI_Provider_Record_Flow_insertProviderContEmail_WSD_Binder_insertProviderContEmail" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_PT_UI.Provider_Record.WSD.insertProviderContEmail_WSD">
+    <wsdl:port name="STEPS_PT_UI_Provider_Record_Flow_insertProviderContEmail_WSD_Port" binding="tns:STEPS_PT_UI_Provider_Record_Flow_insertProviderContEmail_WSD_Binder">
+      <soap:address location="http://saas208:5555/ws/STEPS_PT_UI.Provider_Record.WSD.insertProviderContEmail_WSD/STEPS_PT_UI_Provider_Record_Flow_insertProviderContEmail_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

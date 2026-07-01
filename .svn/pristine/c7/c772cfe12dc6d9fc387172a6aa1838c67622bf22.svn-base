@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerApplication.WSD:calculate_WSD" name="calculate_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.calculate_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerapplication/wsd/calculate_wsd/calculate_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:calculate_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.calculate_wsd.Icalculate_WSD_PortType">
+<wsclient annotated="true" managedBean="Calculate" operation="calculate"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerRegistration.WSD:getLAMenuInfoReg_WSD" name="getLAMenuInfoReg_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.getlamenuinforeg_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerregistration/wsd/getlamenuinforeg_wsd/getLAMenuInfoReg_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerRegistration.WSD:getLAMenuInfoReg_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.getlamenuinforeg_wsd.IgetLAMenuInfoReg_WSD_PortType">
+<wsclient annotated="true" managedBean="GetLAMenuInfoReg" operation="getLAMenuInfoReg"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.Shared_Resources.WSD:performLearnerChecks_WSD" name="performLearnerChecks_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.performlearnerchecks_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/shared_resources/wsd/performlearnerchecks_wsd/performLearnerChecks_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.Shared_Resources.WSD:performLearnerChecks_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.performlearnerchecks_wsd.IperformLearnerChecks_WSD_PortType">
+<wsclient annotated="true" managedBean="PerformLearnerChecks" operation="performLearnerChecks"/>
+</wsproxy>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerDetails.WSD:setLearnerDetails_WSD" name="setLearnerDetails_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerdetails.wsd.setlearnerdetails_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerdetails/wsd/setlearnerdetails_wsd/setLearnerDetails_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerDetails.WSD:setLearnerDetails_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerdetails.wsd.setlearnerdetails_wsd.IsetLearnerDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="SetLearnerDetails" operation="setLearnerDetails"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerdetails\wsd\setlearnerdetails_wsd\IsetLearnerDetails_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerdetails\wsd\setlearnerdetails_wsd\setLearnerDetails_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerdetails\wsd\setlearnerdetails_wsd\setLearnerDetails.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerdetails\wsd\setlearnerdetails_wsd\LearnerDetailsIn.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerdetails\wsd\setlearnerdetails_wsd\setLearnerDetailsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerdetails\wsd\setlearnerdetails_wsd\LearnerWarningsIn.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerdetails\wsd\setlearnerdetails_wsd\setLearnerDetails_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerRegistration.WSD:getCurrentSession_WSD" name="getCurrentSession_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.getcurrentsession_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerregistration/wsd/getcurrentsession_wsd/getCurrentSession_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerRegistration.WSD:getCurrentSession_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.getcurrentsession_wsd.IgetCurrentSession_WSD_PortType">
+<wsclient annotated="true" managedBean="GetCurrentSession" operation="getCurrentSession"/>
+</wsproxy>
+</webservice>
+<webservice authenticationMethod="-1" name="addressLookupWrapper_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.addresslookupwrapper_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/shared_resources/wsd/addresslookupwrapper_wsd/addressLookupWrapper_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.Shared_Resources.WSD:addressLookupWrapper_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.addresslookupwrapper_wsd.IaddressLookupWrapper_WSD_PortType">
+<wsclient annotated="true" managedBean="AddressLookupWrapperLR" operation="addressLookupWrapper"/>
+<wsclient annotated="true" managedBean="AddressLookupWrapper" operation="addressLookupWrapper"/>
+</wsproxy>
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.addresslookupwrapper_wsd.ISTEPS_PT_UIShared_ResourcesWSD_addressLookupWrapper_WSD_PortType">
+<wsclient annotated="true" managedBean="AddressLookupWrapperLR" operation="addressLookupWrapper"/>
+<wsclient annotated="true" managedBean="AddressLookupWrapper" operation="addressLookupWrapper"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\shared_resources\wsd\addresslookupwrapper_wsd\IaddressLookupWrapper_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\shared_resources\wsd\addresslookupwrapper_wsd\addressLookupWrapper_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\shared_resources\wsd\addresslookupwrapper_wsd\additionalDetails2.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\shared_resources\wsd\addresslookupwrapper_wsd\address.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\shared_resources\wsd\addresslookupwrapper_wsd\addressLookupWrapper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\shared_resources\wsd\addresslookupwrapper_wsd\commercial.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\shared_resources\wsd\addresslookupwrapper_wsd\addressLookupWrapperResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\shared_resources\wsd\addresslookupwrapper_wsd\premises.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\shared_resources\wsd\addresslookupwrapper_wsd\residential.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\shared_resources\wsd\addresslookupwrapper_wsd\additionalDetails.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\shared_resources\wsd\addresslookupwrapper_wsd\addressLookupWrapper_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerNavigation.WSD:getLearnerName_WSD" name="getLearnerName_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnernavigation.wsd.getlearnername_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnernavigation/wsd/getlearnername_wsd/getLearnerName_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerNavigation.WSD:getLearnerName_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnernavigation.wsd.getlearnername_wsd.IgetLearnerName_WSD_PortType">
+<wsclient annotated="true" managedBean="GetLearnerName" operation="getLearnerName"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnernavigation\wsd\getlearnername_wsd\IgetLearnerName_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnernavigation\wsd\getlearnername_wsd\getLearnerName_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnernavigation\wsd\getlearnername_wsd\getLearnerName.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnernavigation\wsd\getlearnername_wsd\getLearnerNameResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnernavigation\wsd\getlearnername_wsd\getLearnerName_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:setDuplicateAwardLetterFlags_WSD?WSDL" isService="STEPS_PT_UI.LearnerApplication.WSD:setDuplicateAwardLetterFlags_WSD" name="setDuplicateAwardLetterFlags_WSD" package="com.webmethods.caf.wsclient.steps_pt_ui.learnerapplication.wsd.setduplicateawardletterflags_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_pt_ui/learnerapplication/wsd/setduplicateawardletterflags_wsd/setDuplicateAwardLetterFlags_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:setDuplicateAwardLetterFlags_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_pt_ui.learnerapplication.wsd.setduplicateawardletterflags_wsd.IsetDuplicateAwardLetterFlags_WSD_PortType">
+<wsclient annotated="true" managedBean="SetDuplicateAwardLetterFlags" operation="setDuplicateAwardLetterFlags"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\setduplicateawardletterflags_wsd\IsetDuplicateAwardLetterFlags_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\setduplicateawardletterflags_wsd\setDuplicateAwardLetterFlags_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\setduplicateawardletterflags_wsd\setDuplicateAwardLetterFlags.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\setduplicateawardletterflags_wsd\setDuplicateAwardLetterFlagsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\setduplicateawardletterflags_wsd\setDuplicateAwardLetterFlags_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.Tasks.WSD:GenerateAdHocQA" name="GenerateAdHocQA" package="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.generateadhocqa" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/tasks/wsd/generateadhocqa/GenerateAdHocQA.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.Tasks.WSD:GenerateAdHocQA?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.generateadhocqa.IGenerateAdHocQA_PortType">
+<wsclient annotated="true" managedBean="Fs_triggeradhocqaLD" operation="FS_triggerAdHocQA"/>
+<wsclient annotated="true" managedBean="Fs_triggeradhocqaLA" operation="FS_triggerAdHocQA"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\generateadhocqa\IGenerateAdHocQA_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\generateadhocqa\GenerateAdHocQAHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\generateadhocqa\FS_triggerAdHocQAInput.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\generateadhocqa\FS_triggerAdHocQAOutput.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\generateadhocqa\GenerateAdHocQA.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerApplication.WSD:getLearnerApplication_WSD" name="getLearnerApplication_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.getlearnerapplication_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerapplication/wsd/getlearnerapplication_wsd/getLearnerApplication_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:getLearnerApplication_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.getlearnerapplication_wsd.IgetLearnerApplication_WSD_PortType">
+<wsclient annotated="true" managedBean="GetLearnerApplication" operation="getLearnerApplication"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerapplication\wsd\getlearnerapplication_wsd\IgetLearnerApplication_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerapplication\wsd\getlearnerapplication_wsd\getLearnerApplication_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerapplication\wsd\getlearnerapplication_wsd\LearnerApplicationOut.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerapplication\wsd\getlearnerapplication_wsd\getLearnerApplicationResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerapplication\wsd\getlearnerapplication_wsd\getLearnerApplication.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerapplication\wsd\getlearnerapplication_wsd\getLearnerApplication_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerRegistration.WSD:FS_insertFullRecordWrapper_WSD?WSDL" isService="STEPS_PT_UI.LearnerRegistration.WSD:FS_insertFullRecordWrapper_WSD" name="FS_insertFullRecordWrapper_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.fs_insertfullrecordwrapper_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="wss" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerregistration/wsd/fs_insertfullrecordwrapper_wsd/FS_insertFullRecordWrapper_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerRegistration.WSD:FS_insertFullRecordWrapper_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.fs_insertfullrecordwrapper_wsd.STEPS_PT_UILearnerRegistrationWSDFS_insertFullRecordWrapper_WSDStub">
+<wsclient annotated="false" managedBean="insertfullrecordwrapper" operation="fS_insertFullRecordWrapper"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerregistration\wsd\fs_insertfullrecordwrapper_wsd\STEPS_PT_UILearnerRegistrationWSDFS_insertFullRecordWrapper_WSDStub.java</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerDetails.WSD:setHandleWithdrawal_WSD?WSDL" isService="STEPS_PT_UI.LearnerDetails.WSD:setHandleWithdrawal_WSD" name="setHandleWithdrawal_WSD" package="com.webmethods.caf.wsclient.steps_pt_ui.learnerdetails.wsd.sethandlewithdrawal_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_pt_ui/learnerdetails/wsd/sethandlewithdrawal_wsd/setHandleWithdrawal_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerDetails.WSD:setHandleWithdrawal_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_pt_ui.learnerdetails.wsd.sethandlewithdrawal_wsd.IsetHandleWithdrawal_WSD_PortType">
+<wsclient annotated="true" managedBean="SetHandleWithdrawal" operation="setHandleWithdrawal"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerdetails\wsd\sethandlewithdrawal_wsd\IsetHandleWithdrawal_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerdetails\wsd\sethandlewithdrawal_wsd\setHandleWithdrawal_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerdetails\wsd\sethandlewithdrawal_wsd\setHandleWithdrawalResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerdetails\wsd\sethandlewithdrawal_wsd\setHandleWithdrawal.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerdetails\wsd\sethandlewithdrawal_wsd\setHandleWithdrawal_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.ProviderNavigation.WSD:getProviderName_WSD" name="getProviderName_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.providernavigation.wsd.getprovidername_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/providernavigation/wsd/getprovidername_wsd/getProviderName_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.ProviderNavigation.WSD:getProviderName_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.providernavigation.wsd.getprovidername_wsd.IgetProviderName_WSD_PortType">
+<wsclient annotated="true" managedBean="GetProviderName" operation="getProviderName"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerNavigation.WSD:getLatestApplication_WSD" name="getLatestApplication_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnernavigation.wsd.getlatestapplication_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnernavigation/wsd/getlatestapplication_wsd/getLatestApplication_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerNavigation.WSD:getLatestApplication_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnernavigation.wsd.getlatestapplication_wsd.IgetLatestApplication_WSD_PortType">
+<wsclient annotated="true" managedBean="GetLatestApplication" operation="getLatestApplication"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerRegistration.WSD:getLDMenuInfoReg_WSD" name="getLDMenuInfoReg_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.getldmenuinforeg_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerregistration/wsd/getldmenuinforeg_wsd/getLDMenuInfoReg_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerRegistration.WSD:getLDMenuInfoReg_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.getldmenuinforeg_wsd.IgetLDMenuInfoReg_WSD_PortType">
+<wsclient annotated="true" managedBean="GetLDMenuInfoReg" operation="getLDMenuInfo"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerShells.WSD:addShellDocEDM_WSD" name="addShellDocEDM_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnershells.wsd.addshelldocedm_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnershells/wsd/addshelldocedm_wsd/addShellDocEDM_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerShells.WSD:addShellDocEDM_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnershells.wsd.addshelldocedm_wsd.IaddShellDocEDM_WSD_PortType">
+<wsclient annotated="true" managedBean="AddShellDocEDM" operation="addShellDocEDM"/>
+</wsproxy>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.Summary.WSD:getSummary_WSD" name="getSummary_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.summary.wsd.getsummary_wsd" password="{DES}Z7b5FVsgefzp5vMm9VDqRQ==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/summary/wsd/getsummary_wsd/getSummary_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.Summary.WSD:getSummary_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.summary.wsd.getsummary_wsd.ISTEPS_PT_UISummaryWSD_getSummary_WSD_PortType">
+<wsclient annotated="true" managedBean="GetSummary" operation="getSummary"/>
+</wsproxy>
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.summary.wsd.getsummary_wsd.IgetSummary_WSD_PortType">
+<wsclient annotated="true" managedBean="GetSummary" operation="getSummary"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\summary\wsd\getsummary_wsd\IgetSummary_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\summary\wsd\getsummary_wsd\getSummary_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\summary\wsd\getsummary_wsd\getSummary.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\summary\wsd\getsummary_wsd\getSummaryResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\summary\wsd\getsummary_wsd\Summary.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\summary\wsd\getsummary_wsd\getSummary_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerRegistration.WSD:getLearnerDetailsReg_WSD" name="getLearnerDetailsReg_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.getlearnerdetailsreg_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerregistration/wsd/getlearnerdetailsreg_wsd/getLearnerDetailsReg_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerRegistration.WSD:getLearnerDetailsReg_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.getlearnerdetailsreg_wsd.IgetLearnerDetailsReg_WSD_PortType">
+<wsclient annotated="true" managedBean="GetLearnerDetailsReg" operation="getLearnerDetails"/>
+</wsproxy>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerRegistration.WSD:RegisterLearner_WSD" name="RegisterLearner_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.registerlearner_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerregistration/wsd/registerlearner_wsd/RegisterLearner_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerRegistration.WSD:RegisterLearner_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.registerlearner_wsd.IRegisterLearner_WSD_PortType">
+<wsclient annotated="true" managedBean="RegisterLearner" operation="RegisterLearner"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerregistration\wsd\registerlearner_wsd\IRegisterLearner_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerregistration\wsd\registerlearner_wsd\RegisterLearner_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerregistration\wsd\registerlearner_wsd\RegisterLearner.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerregistration\wsd\registerlearner_wsd\LearnerRegistrationDetailsIn.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerregistration\wsd\registerlearner_wsd\RegisterLearnerResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerregistration\wsd\registerlearner_wsd\LearnerRegistrationCourseIn.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerregistration\wsd\registerlearner_wsd\LearnerRegistrationIncomeIn.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerregistration\wsd\registerlearner_wsd\LearnerRegistrationEndorseIn.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerregistration\wsd\registerlearner_wsd\RegisterLearner_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.Shared_Resources.WSD:getAvailableLearnerSessions_WSD" name="getAvailableLearnerSessions_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.getavailablelearnersessions_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/shared_resources/wsd/getavailablelearnersessions_wsd/getAvailableLearnerSessions_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.Shared_Resources.WSD:getAvailableLearnerSessions_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.getavailablelearnersessions_wsd.IgetAvailableLearnerSessions_WSD_PortType">
+<wsclient annotated="true" managedBean="GetAvailableLearnerSessions" operation="getAvailableLearnerSessions"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerShells.WSD:getCourseInfo_WSD" name="getCourseInfo_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnershells.wsd.getcourseinfo_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnershells/wsd/getcourseinfo_wsd/getCourseInfo_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerShells.WSD:getCourseInfo_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnershells.wsd.getcourseinfo_wsd.IgetCourseInfo_WSD_PortType">
+<wsclient annotated="true" managedBean="GetCourseInfo" operation="getCourseInfo"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerShells.WSD:unattachedFiles_WSD" name="unattachedFiles_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnershells.wsd.unattachedfiles_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnershells/wsd/unattachedfiles_wsd/unattachedFiles_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerShells.WSD:unattachedFiles_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnershells.wsd.unattachedfiles_wsd.IunattachedFiles_WSD_PortType">
+<wsclient annotated="true" managedBean="UnattachedFiles" operation="unattachedFiles"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerApplication.WSD:getLAMenuInfo_WSD" name="getLAMenuInfo_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.getlamenuinfo_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerapplication/wsd/getlamenuinfo_wsd/getLAMenuInfo_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:getLAMenuInfo_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.getlamenuinfo_wsd.IgetLAMenuInfo_WSD_PortType">
+<wsclient annotated="true" managedBean="GetLAMenuInfo" operation="getLAMenuInfo"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerApplication.WSD:generateLetter_WSD" name="generateLetter_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.generateletter_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerapplication/wsd/generateletter_wsd/generateLetter_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:generateLetter_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.generateletter_wsd.IgenerateLetter_WSD_PortType">
+<wsclient annotated="true" managedBean="GenerateLetter" operation="generateLetter"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.Summary.WSD:getCaseworkerNotes_WSD" name="getCaseworkerNotes_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.summary.wsd.getcaseworkernotes_wsd" password="{DES}Z7b5FVsgefzp5vMm9VDqRQ==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/summary/wsd/getcaseworkernotes_wsd/getCaseworkerNotes_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.Summary.WSD:getCaseworkerNotes_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.summary.wsd.getcaseworkernotes_wsd.IgetCaseworkerNotes_WSD_PortType">
+<wsclient annotated="true" managedBean="GetCaseworkerNotes" operation="getCaseworkerNotes"/>
+</wsproxy>
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.summary.wsd.getcaseworkernotes_wsd.ISTEPS_PT_UISummaryWSD_getCaseworkerNotes_WSD_PortType">
+<wsclient annotated="true" managedBean="GetCaseworkerNotes" operation="getCaseworkerNotes"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerShells.WSD:getLearnerAddr_WSD" name="getLearnerAddr_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnershells.wsd.getlearneraddr_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnershells/wsd/getlearneraddr_wsd/getLearnerAddr_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerShells.WSD:getLearnerAddr_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnershells.wsd.getlearneraddr_wsd.IgetLearnerAddr_WSD_PortType">
+<wsclient annotated="true" managedBean="GetLearnerAddr" operation="getLearnerAddr"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerDetails.WSD:getLDMenuInfo_WSD" name="getLDMenuInfo_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerdetails.wsd.getldmenuinfo_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerdetails/wsd/getldmenuinfo_wsd/getLDMenuInfo_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerDetails.WSD:getLDMenuInfo_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerdetails.wsd.getldmenuinfo_wsd.IgetLDMenuInfo_WSD_PortType">
+<wsclient annotated="true" managedBean="GetLDMenuInfo" operation="getLDMenuInfo"/>
+</wsproxy>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:getPaymentHistory_WSD?WSDL" isService="STEPS_PT_UI.LearnerApplication.WSD:getPaymentHistory_WSD" name="getPaymentHistory_WSD" package="com.webmethods.caf.wsclient.steps_pt_ui.learnerapplication.wsd.getpaymenthistory_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_pt_ui/learnerapplication/wsd/getpaymenthistory_wsd/getPaymentHistory_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:getPaymentHistory_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_pt_ui.learnerapplication.wsd.getpaymenthistory_wsd.IgetPaymentHistory_WSD_PortType">
+<wsclient annotated="true" managedBean="GetPaymentHistory" operation="getPaymentHistory"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\getpaymenthistory_wsd\IgetPaymentHistory_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\getpaymenthistory_wsd\getPaymentHistory_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\getpaymenthistory_wsd\getPaymentHistoryInput.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\getpaymenthistory_wsd\results.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\getpaymenthistory_wsd\getPaymentHistory_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerApplication.WSD:handleNonAttendance_WSD" name="handleNonAttendance_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.handlenonattendance_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerapplication/wsd/handlenonattendance_wsd/handleNonAttendance_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:handleNonAttendance_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.handlenonattendance_wsd.IhandleNonAttendance_WSD_PortType">
+<wsclient annotated="true" managedBean="HandleNonAttendance" operation="handleNonAttendance"/>
+</wsproxy>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:getDeceasedFlag_WSD?WSDL" isService="STEPS_PT_UI.LearnerApplication.WSD:getDeceasedFlag_WSD" name="getDeceasedFlag_WSD" package="com.webmethods.caf.wsclient.steps_pt_ui.learnerapplication.wsd.getdeceasedflag_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_pt_ui/learnerapplication/wsd/getdeceasedflag_wsd/getDeceasedFlag_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:getDeceasedFlag_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_pt_ui.learnerapplication.wsd.getdeceasedflag_wsd.IgetDeceasedFlag_WSD_PortType">
+<wsclient annotated="true" managedBean="GetDeceasedFlag" operation="getDeceasedFlag"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\getdeceasedflag_wsd\IgetDeceasedFlag_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\getdeceasedflag_wsd\getDeceasedFlag_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\getdeceasedflag_wsd\getDeceasedFlagResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\getdeceasedflag_wsd\getDeceasedFlag.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerapplication\wsd\getdeceasedflag_wsd\getDeceasedFlag_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerRegistration.WSD:getGeneratedReference_WSD" name="getGeneratedReference_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.getgeneratedreference_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerregistration/wsd/getgeneratedreference_wsd/getGeneratedReference_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerRegistration.WSD:getGeneratedReference_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.getgeneratedreference_wsd.IgetGeneratedReference_WSD_PortType">
+<wsclient annotated="true" managedBean="GetGeneratedReference" operation="getGeneratedReference"/>
+</wsproxy>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerDetails.WSD:getDeathofStudentDetails_WSD?WSDL" isService="STEPS_PT_UI.LearnerDetails.WSD:getDeathofStudentDetails_WSD" name="getDeathofStudentDetails_WSD" package="com.webmethods.caf.wsclient.steps_pt_ui.learnerdetails.wsd.getdeathofstudentdetails_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/steps_pt_ui/learnerdetails/wsd/getdeathofstudentdetails_wsd/getDeathofStudentDetails_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerDetails.WSD:getDeathofStudentDetails_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.steps_pt_ui.learnerdetails.wsd.getdeathofstudentdetails_wsd.IgetDeathofStudentDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="GetDeathofStudentDetails" operation="getDeathofStudentDetails"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerdetails\wsd\getdeathofstudentdetails_wsd\IgetDeathofStudentDetails_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerdetails\wsd\getdeathofstudentdetails_wsd\getDeathofStudentDetails_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerdetails\wsd\getdeathofstudentdetails_wsd\getDeathofStudentDetailsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerdetails\wsd\getdeathofstudentdetails_wsd\DeathDetails.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerdetails\wsd\getdeathofstudentdetails_wsd\getDeathofStudentDetails.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\steps_pt_ui\learnerdetails\wsd\getdeathofstudentdetails_wsd\getDeathofStudentDetails_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerRegistration.WSD:LearnerDetsReg_WSD" name="LearnerDetsReg_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.learnerdetsreg_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerregistration/wsd/learnerdetsreg_wsd/LearnerDetsReg_WSD.wsdl" wsdlURL="C:\Users\Paddy\Documents\ILA500\LearnerRegistration\LearnerDetsReg_WSD.wsdl">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerregistration.wsd.learnerdetsreg_wsd.ISTEPS_PT_UILearnerRegistrationWSD_LearnerDetsReg_WSD_PortType">
+<wsclient annotated="true" managedBean="GetLearnerDetailsReg" operation="getLearnerDetails"/>
+<wsclient annotated="true" managedBean="GetLDMenuInfoReg" operation="getLDMenuInfo"/>
+</wsproxy>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://localhost:5555" name="getApplications_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnernavigation.wsd.getapplications_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnernavigation/wsd/getapplications_wsd/getApplications_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerNavigation.WSD:getApplications_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnernavigation.wsd.getapplications_wsd.IgetApplications_WSD_PortType">
+<wsclient annotated="true" managedBean="GetApplications" operation="getApplications"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnernavigation\wsd\getapplications_wsd\IgetApplications_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnernavigation\wsd\getapplications_wsd\getApplications_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnernavigation\wsd\getapplications_wsd\Application.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnernavigation\wsd\getapplications_wsd\getApplications.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnernavigation\wsd\getapplications_wsd\getApplicationsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnernavigation\wsd\getapplications_wsd\getApplications_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerDetails.WSD:checkLearner_WSD" name="checkLearner_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerdetails.wsd.checklearner_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerdetails/wsd/checklearner_wsd/checkLearner_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerDetails.WSD:checkLearner_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerdetails.wsd.checklearner_wsd.IcheckLearner_WSD_PortType">
+<wsclient annotated="true" managedBean="CheckLearner" operation="checkLearner"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.Shared_Resources.WSD:showPreviousApplications_WSD" name="showPreviousApplications_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.showpreviousapplications_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/shared_resources/wsd/showpreviousapplications_wsd/showPreviousApplications_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.Shared_Resources.WSD:showPreviousApplications_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.showpreviousapplications_wsd.IshowPreviousApplications_WSD_PortType">
+<wsclient annotated="true" managedBean="ShowPreviousApplications" operation="showPreviousApplications"/>
+</wsproxy>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerDetails.WSD:getLearnerDetails_WSD" name="getLearnerDetails_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerdetails.wsd.getlearnerdetails_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerdetails/wsd/getlearnerdetails_wsd/getLearnerDetails_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerDetails.WSD:getLearnerDetails_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerdetails.wsd.getlearnerdetails_wsd.IgetLearnerDetails_WSD_PortType">
+<wsclient annotated="true" managedBean="GetLearnerDetails" operation="getLearnerDetails"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerdetails\wsd\getlearnerdetails_wsd\IgetLearnerDetails_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerdetails\wsd\getlearnerdetails_wsd\getLearnerDetails_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerdetails\wsd\getlearnerdetails_wsd\LearnerDetailsOut.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerdetails\wsd\getlearnerdetails_wsd\getLearnerDetailsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerdetails\wsd\getlearnerdetails_wsd\getLearnerDetails.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerdetails\wsd\getlearnerdetails_wsd\getLearnerDetails_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerApplication.WSD:setLearnerApplication_WSD" name="setLearnerApplication_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.setlearnerapplication_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerapplication/wsd/setlearnerapplication_wsd/setLearnerApplication_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:setLearnerApplication_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.setlearnerapplication_wsd.IsetLearnerApplication_WSD_PortType">
+<wsclient annotated="true" managedBean="SetLearnerApplication" operation="setLearnerApplication"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerapplication\wsd\setlearnerapplication_wsd\IsetLearnerApplication_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerapplication\wsd\setlearnerapplication_wsd\setLearnerApplication_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerapplication\wsd\setlearnerapplication_wsd\setLearnerApplication.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerapplication\wsd\setlearnerapplication_wsd\LearnerApplicationIn.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerapplication\wsd\setlearnerapplication_wsd\setLearnerApplicationResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\learnerapplication\wsd\setlearnerapplication_wsd\setLearnerApplication_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerApplication.WSD:handleWithdrawal_WSD" name="handleWithdrawal_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.handlewithdrawal_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerapplication/wsd/handlewithdrawal_wsd/handleWithdrawal_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:handleWithdrawal_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.handlewithdrawal_wsd.IhandleWithdrawal_WSD_PortType">
+<wsclient annotated="true" managedBean="HandleWithdrawal" operation="handleWithdrawal"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerApplication.WSD:handleManualRecovery_WSD" name="handleManualRecovery_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.handlemanualrecovery_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnerapplication/wsd/handlemanualrecovery_wsd/handleManualRecovery_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:handleManualRecovery_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnerapplication.wsd.handlemanualrecovery_wsd.IhandleManualRecovery_WSD_PortType">
+<wsclient annotated="true" managedBean="HandleManualRecovery" operation="handleManualRecovery"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerShells.WSD:Initialise_WSD" name="Initialise_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnershells.wsd.initialise_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnershells/wsd/initialise_wsd/Initialise_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerShells.WSD:Initialise_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnershells.wsd.initialise_wsd.Initialise_WSD_PortType">
+<wsclient annotated="true" managedBean="Initialise" operation="Initialise"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.Shared_Resources.WSD:getSession" name="getSession" package="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.getsession" password="{DES}Z7b5FVsgefzp5vMm9VDqRQ==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/shared_resources/wsd/getsession/getSession.wsdl" wsdlURL="C:\Users\Paddy\Documents\Shared Services\getSession.wsdl">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.getsession.ISTEPS_PT_UIShared_ResourcesWSD_getSession_PortType">
+<wsclient annotated="true" managedBean="GetSession" operation="getSession"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://172.26.33.43:5555" isService="STEPS_PT_UI.LearnerShells.WSD:deleteFile_WSD" name="deleteFile_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.learnershells.wsd.deletefile_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/learnershells/wsd/deletefile_wsd/deleteFile_WSD.wsdl" wsdlURL="http://172.26.33.43:5555/ws/STEPS_PT_UI.LearnerShells.WSD:deleteFile_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.learnershells.wsd.deletefile_wsd.IdeleteFile_WSD_PortType">
+<wsclient annotated="true" managedBean="DeleteFile" operation="deleteFile"/>
+</wsproxy>
+</webservice>
+</wsclients>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/DocumentRegister/WSD/setDocumentEntry_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="setDocumentEntry_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/DocumentRegister/WSD/setDocumentEntry_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/DocumentRegister/WSD/setDocumentEntry_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/DocumentRegister/WSD/setDocumentEntry_WSD">
+          <xsd:complexType name="setDocumentEntry">
+            <xsd:sequence>
+              <xsd:element name="learner_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="doc_reg_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="document_type_code_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="received_date_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="session_year_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="returned_date_in" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="last_updated_by_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="setDocumentEntryResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="row_count" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="setDocumentEntry" type="tns:setDocumentEntry"/>
+			<xsd:element name="setDocumentEntryResponse" type="tns:setDocumentEntryResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="setDocumentEntry_WSD_PortType_setDocumentEntryResponse">
+    <wsdl:part name="parameters" element="tns:setDocumentEntryResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="setDocumentEntry_WSD_PortType_setDocumentEntry">
+    <wsdl:part name="parameters" element="tns:setDocumentEntry">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="setDocumentEntry_WSD_PortType">
+    <wsdl:operation name="setDocumentEntry">
+      <wsdl:input message="tns:setDocumentEntry_WSD_PortType_setDocumentEntry">
+    </wsdl:input>
+      <wsdl:output message="tns:setDocumentEntry_WSD_PortType_setDocumentEntryResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_DocumentRegister_WSD_setDocumentEntry_WSD_Binder" type="tns:setDocumentEntry_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="setDocumentEntry">
+      <soap:operation soapAction="STEPS_PT_UI_DocumentRegister_WSD_setDocumentEntry_WSD_Binder_setDocumentEntry" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="setDocumentEntry_WSD">
+    <wsdl:port name="STEPS_PT_UI_DocumentRegister_WSD_setDocumentEntry_WSD_Port" binding="tns:STEPS_PT_UI_DocumentRegister_WSD_setDocumentEntry_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.DocumentRegister.WSD:setDocumentEntry_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

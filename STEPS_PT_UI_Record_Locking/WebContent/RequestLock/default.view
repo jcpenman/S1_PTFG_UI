@@ -1,0 +1,322 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='RequestLockDefaultviewView' />
+  <property name='preferencesBean' value='RequestLock' />
+  <design-time-attribute name='portlet' value='RequestLock' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='rendered' value='false' />
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='recordLockForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='refreshMessagesPanel' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='UnlockedMessageSRow' />
+        <property name='rendered' value='#{!RequestLockDefaultviewView.requestLock.editMode &amp;&amp; !RequestLockDefaultviewView.requestLock.suppressMessages}' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='UnlockedMessageSC' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='UnlockedMessage' />
+            <property name='style' value='color: #FF0000; font-size: 14px' />
+            <property name='value' value='This record is locked and in use by ' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText4' />
+            <property name='style' value='color: #FF0000; font-size: 14px' />
+            <property name='value' value='#{RequestLockDefaultviewView.reqLock.result.lockInfo.owner}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='UnlockedMessageSR' />
+        <property name='rendered' value='#{RequestLockDefaultviewView.requestLock.editMode &amp;&amp; !RequestLockDefaultviewView.requestLock.suppressMessages}' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='UnlockedMessageSC1' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='UnlockedMessage1' />
+            <property name='style' value='color: #00FF00; font-size: 14px' />
+            <property name='value' value='This record is locked by you.' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow15' />
+        <property name='rendered' value='#{RequestLockDefaultviewView.requestLock.taskViewAlias !=null &amp;&amp; RequestLockDefaultviewView.requestLock.taskViewAlias !=&apos;&apos; &amp;&amp;  !RequestLockDefaultviewView.requestLock.editMode}' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell14' />
+          <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+            <design-time-attribute name='controlGetterMethod' value='getDisableTaskButtonsScriptBlock' />
+            <property name='id' value='DisableTaskButtonsScriptBlock' />
+            <property name='value' value='#{RequestLockDefaultviewView.disableButtonsScript}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText22' />
+            <property name='rendered' value='#{RequestLockDefaultviewView.requestLock.taskViewAlias !=null &amp;&amp; RequestLockDefaultviewView.requestLock.taskViewAlias !=&apos;&apos; &amp;&amp;  !RequestLockDefaultviewView.requestLock.editMode &amp;&amp; RequestLockDefaultviewView.requestLock.showDebug}' />
+            <property name='value' value='TaskViewDisable Rendered' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow17' />
+        <property name='rendered' value='#{RequestLockDefaultviewView.requestLock.taskViewAlias !=null &amp;&amp; RequestLockDefaultviewView.requestLock.taskViewAlias !=&apos;&apos; &amp;&amp;  RequestLockDefaultviewView.requestLock.editMode}' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell16' />
+          <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+            <design-time-attribute name='controlGetterMethod' value='getEnableTaskButtonsScriptBlock' />
+            <property name='id' value='EnableTaskButtonsScriptBlock' />
+            <property name='value' value='#{RequestLockDefaultviewView.enableButtonsScript}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText23' />
+            <property name='rendered' value='#{RequestLockDefaultviewView.requestLock.taskViewAlias !=null &amp;&amp; RequestLockDefaultviewView.requestLock.taskViewAlias !=&apos;&apos; &amp;&amp;  RequestLockDefaultviewView.requestLock.editMode &amp;&amp; RequestLockDefaultviewView.requestLock.showDebug}' />
+            <property name='value' value='TaskViewEnable Rendered' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel1' />
+      <property name='rendered' value='false' />
+      <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+        <property name='for' value='showDebugHideablePanel' />
+        <property name='id' value='oneWayToggleButton' />
+        <property name='value' value='Show Debug' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.HideablePanel' renderer-type='com.webmethods.caf.faces.panel.HideablePanel'>
+        <property name='id' value='showDebugHideablePanel' />
+        <property name='visible' value='false' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='id' value='staticRow1' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell1' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText3' />
+                  <property name='style' value='margin-right:10px;' />
+                  <property name='value' value='ReferenceID' />
+                </control>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <converter converter-id='javax.faces.Boolean'>
+                  </converter>
+                  <property name='id' value='htmlInputText' />
+                  <property name='value' value='#{RequestLockDefaultviewView.requestLock.referenceID}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow6' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell6' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText12' />
+                  <property name='style' value='margin-right:10px;' />
+                  <property name='value' value='ReferenceIDType' />
+                </control>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <converter converter-id='javax.faces.Boolean'>
+                  </converter>
+                  <property name='id' value='htmlOutputText13' />
+                  <property name='value' value='#{RequestLockDefaultviewView.requestLock.referenceIDType}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow3' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell3' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText' />
+                  <property name='style' value='margin-right:10px;' />
+                  <property name='value' value='Execute Lock' />
+                </control>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <converter converter-id='javax.faces.Boolean'>
+                  </converter>
+                  <property name='id' value='htmlOutputText26' />
+                  <property name='value' value='#{RequestLockDefaultviewView.requestLock.executeLock}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow2' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell2' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText1' />
+                  <property name='style' value='margin-right:10px;' />
+                  <property name='value' value='Edit Mode' />
+                </control>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText27' />
+                  <property name='value' value='#{RequestLockDefaultviewView.requestLock.editMode}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow5' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell5' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText2' />
+                  <property name='style' value='margin-right:10px;' />
+                  <property name='value' value='Suppress Messages' />
+                </control>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <converter converter-id='javax.faces.Boolean'>
+                  </converter>
+                  <property name='id' value='htmlOutputText28' />
+                  <property name='value' value='#{RequestLockDefaultviewView.requestLock.suppressMessages}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow14' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell13' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText18' />
+                  <property name='style' value='margin-right:10px;' />
+                  <property name='value' value='TaskView Alias' />
+                </control>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <converter converter-id='javax.faces.Boolean'>
+                  </converter>
+                  <property name='id' value='htmlOutputText19' />
+                  <property name='value' value='#{RequestLockDefaultviewView.requestLock.taskViewAlias}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow16' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell15' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText20' />
+                  <property name='style' value='margin-right:10px;' />
+                  <property name='value' value='Disable Task Buttons Script' />
+                </control>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <converter converter-id='javax.faces.Boolean'>
+                  </converter>
+                  <property name='id' value='htmlOutputText21' />
+                  <property name='value' value='#{RequestLockDefaultviewView.disableButtonsScript}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow18' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell17' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText24' />
+                  <property name='style' value='margin-right:10px;' />
+                  <property name='value' value='Enable Task Buttons Script' />
+                </control>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <converter converter-id='javax.faces.Boolean'>
+                  </converter>
+                  <property name='id' value='htmlOutputText25' />
+                  <property name='value' value='#{RequestLockDefaultviewView.enableButtonsScript}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow4' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <design-time-attribute name='rolledUp' value='false' />
+                <property name='id' value='staticCell19' />
+                <property name='width' value='100%' />
+                <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+                  <property name='id' value='propertyGroup4' />
+                  <property name='label' value='Request Lock_WSC' />
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+                    <property name='id' value='propertyGroup5' />
+                    <property name='label' value='Input Parameters' />
+                    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+                      <property name='id' value='propertyGroup6' />
+                      <property name='label' value='Request Lock Input' />
+                      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                        <property name='id' value='propertyLine4' />
+                        <property name='label' value='Reference_id_in' />
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                          <property name='id' value='htmlOutputText35' />
+                          <property name='value' value='#{RequestLockDefaultviewView.reqLock.parameters.requestLockInput.reference_id_in}' />
+                        </control>
+                      </control>
+                      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                        <property name='id' value='propertyLine5' />
+                        <property name='label' value='Employee_in' />
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                          <property name='id' value='htmlOutputText36' />
+                          <property name='value' value='#{RequestLockDefaultviewView.reqLock.parameters.requestLockInput.employee_in}' />
+                        </control>
+                      </control>
+                      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                        <property name='id' value='propertyLine6' />
+                        <property name='label' value='Reference_id_type_in' />
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                          <property name='id' value='htmlOutputText37' />
+                          <property name='value' value='#{RequestLockDefaultviewView.reqLock.parameters.requestLockInput.reference_id_type_in}' />
+                        </control>
+                      </control>
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+                    <property name='id' value='propertyGroup7' />
+                    <property name='label' value='Output Results' />
+                    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+                      <property name='id' value='propertyGroup8' />
+                      <property name='label' value='Lock Info' />
+                      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                        <property name='id' value='propertyLine7' />
+                        <property name='label' value='Locked_by_requester' />
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                          <property name='id' value='htmlOutputText38' />
+                          <property name='value' value='#{RequestLockDefaultviewView.reqLock.result.lockInfo.locked_by_requester}' />
+                        </control>
+                      </control>
+                      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                        <property name='id' value='propertyLine8' />
+                        <property name='label' value='Owner' />
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                          <property name='id' value='htmlOutputText39' />
+                          <property name='value' value='#{RequestLockDefaultviewView.reqLock.result.lockInfo.owner}' />
+                        </control>
+                      </control>
+                    </control>
+                    <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                      <property name='id' value='propertyLine9' />
+                      <property name='label' value='Error_text' />
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                        <property name='id' value='htmlOutputText40' />
+                        <property name='value' value='#{RequestLockDefaultviewView.reqLock.result.error_text}' />
+                      </control>
+                    </control>
+                    <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                      <property name='id' value='propertyLine10' />
+                      <property name='label' value='Error_boolean' />
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                        <property name='id' value='htmlOutputText41' />
+                        <property name='value' value='#{RequestLockDefaultviewView.reqLock.result.error_boolean}' />
+                      </control>
+                    </control>
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

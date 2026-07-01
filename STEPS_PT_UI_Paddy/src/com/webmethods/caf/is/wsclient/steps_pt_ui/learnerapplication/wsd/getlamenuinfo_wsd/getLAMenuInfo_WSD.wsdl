@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/getLAMenuInfo_WSD" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getLAMenuInfo_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/getLAMenuInfo_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/getLAMenuInfo_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/getLAMenuInfo_WSD">
+          
+          <xsd:complexType name="getLAMenuInfo">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getLAMenuInfoResponse">
+            <xsd:sequence>
+              <xsd:element name="StatusDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="RejectDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="LearningProviderDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="CourseTypeDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="CourseLevelDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="DebtStatusDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="IncomeEvidDD" nillable="true" type="tns:ArrayOfGenericDD"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="GenericDD">
+            <xsd:sequence>
+              <xsd:element name="value" nillable="true" type="xsd:string"/>
+              <xsd:element name="label" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfGenericDD">
+<xsd:sequence>
+			<xsd:element name="ArrayOfGenericDDItem" type="tns:GenericDD" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getLAMenuInfo" type="tns:getLAMenuInfo"/>
+			<xsd:element name="getLAMenuInfoResponse" type="tns:getLAMenuInfoResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getLAMenuInfo_WSD_PortType_getLAMenuInfo">
+    <wsdl:part name="parameters" element="tns:getLAMenuInfo">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getLAMenuInfo_WSD_PortType_getLAMenuInfoResponse">
+    <wsdl:part name="parameters" element="tns:getLAMenuInfoResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getLAMenuInfo_WSD_PortType">
+    <wsdl:operation name="getLAMenuInfo">
+      <wsdl:input message="tns:getLAMenuInfo_WSD_PortType_getLAMenuInfo">
+    </wsdl:input>
+      <wsdl:output message="tns:getLAMenuInfo_WSD_PortType_getLAMenuInfoResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_LearnerApplication_WSD_getLAMenuInfo_WSD_Binder" type="tns:getLAMenuInfo_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getLAMenuInfo">
+      <soap:operation soapAction="STEPS_PT_UI_LearnerApplication_WSD_getLAMenuInfo_WSD_Binder_getLAMenuInfo" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getLAMenuInfo_WSD">
+    <wsdl:port name="STEPS_PT_UI_LearnerApplication_WSD_getLAMenuInfo_WSD_Port" binding="tns:STEPS_PT_UI_LearnerApplication_WSD_getLAMenuInfo_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:getLAMenuInfo_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

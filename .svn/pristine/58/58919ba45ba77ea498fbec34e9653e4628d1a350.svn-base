@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Provider_Payments.WSD:updateProviderPayments_WSD" name="updateProviderPayments_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_payments.wsd.updateproviderpayments_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/provider_payments/wsd/updateproviderpayments_wsd/updateProviderPayments_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Provider_Payments.WSD:updateProviderPayments_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_payments.wsd.updateproviderpayments_wsd.IupdateProviderPayments_WSD_PortType">
+<wsclient managedBean="UpdateProviderPayments" operation="updateProviderPayments"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Provider_Payments.WSD:getMethodList_WSD" name="getMethodList_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_payments.wsd.getmethodlist_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/provider_payments/wsd/getmethodlist_wsd/getMethodList_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Provider_Payments.WSD:getMethodList_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_payments.wsd.getmethodlist_wsd.IgetMethodList_WSD_PortType">
+<wsclient managedBean="GetMethodList" operation="getMethodList"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Provider_Payments.WSD:getProviderPayments_WSD" name="getProviderPayments_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_payments.wsd.getproviderpayments_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/provider_payments/wsd/getproviderpayments_wsd/getProviderPayments_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Provider_Payments.WSD:getProviderPayments_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_payments.wsd.getproviderpayments_wsd.IgetProviderPayments_WSD_PortType">
+<wsclient managedBean="GetProviderPayments" operation="getProviderPayments"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Provider_Payments.WSD:getStatusList_WSD" name="getStatusList_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_payments.wsd.getstatuslist_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/provider_payments/wsd/getstatuslist_wsd/getStatusList_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Provider_Payments.WSD:getStatusList_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_payments.wsd.getstatuslist_wsd.IgetStatusList_WSD_PortType">
+<wsclient managedBean="GetStatusList" operation="getStatusList"/>
+</wsproxy>
+</webservice>
+</wsclients>

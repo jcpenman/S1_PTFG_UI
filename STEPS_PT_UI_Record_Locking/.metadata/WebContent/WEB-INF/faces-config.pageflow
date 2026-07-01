@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pageflow:Pageflow xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:pageflow="http://www.sybase.com/suade/pageflow" id="pf12366016545560" configfile="/STEPS_PT_UI_Record_Locking/WebContent/WEB-INF/faces-config.xml">
+  <nodes xsi:type="pageflow:PFPage" name="RequestLock/*" x="122" y="178" id="pf12374645325690" referenceLink="//@navigationRule.0/@fromViewId|" outlinks="pf12374645325691" path="RequestLock/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="RequestLock/default.view" x="338" y="178" id="pf12374645325692" referenceLink="//@navigationRule.0/@navigationCase.0/@toViewId|" inlinks="pf12374645325691" path="/RequestLock/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="EditRequest/*" x="122" y="946" id="pf12374645325693" referenceLink="//@navigationRule.1/@fromViewId|" outlinks="pf12374645325694" path="EditRequest/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="EditRequest/default.view" x="338" y="946" id="pf12374645325695" referenceLink="//@navigationRule.1/@navigationCase.0/@toViewId|" inlinks="pf12374645325694" path="/EditRequest/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ReferenceSource/*" x="122" y="562" id="pf12374645325696" referenceLink="//@navigationRule.2/@fromViewId|" path="ReferenceSource/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ReferenceSource/default.view" x="122" y="1330" id="pf12374645325698" referenceLink="//@navigationRule.2/@navigationCase.0/@toViewId|" path="/ReferenceSource/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LockReceiver/*" x="122" y="1714" id="pf12374645325699" referenceLink="//@navigationRule.3/@fromViewId|" path="LockReceiver/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LockReceiver/default.view" x="122" y="2482" id="pf123746453256911" referenceLink="//@navigationRule.3/@navigationCase.0/@toViewId|" path="/LockReceiver/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="EditRequestWithAdHocQA/*" x="122" y="2098" id="pf123746453256912" referenceLink="//@navigationRule.2/@fromViewId|" outlinks="pf123746453256913" path="EditRequestWithAdHocQA/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="EditRequestWithAdHocQA/default.view" x="338" y="2098" id="pf123746453256914" referenceLink="//@navigationRule.2/@navigationCase.0/@toViewId|" inlinks="pf123746453256913" path="/EditRequestWithAdHocQA/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="EditLockSetter/*" x="122" y="3634" id="pf123746453256915" referenceLink="//@navigationRule.5/@fromViewId|" path="EditLockSetter/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="EditLockSetter/default.view" x="122" y="4402" id="pf123746453256917" referenceLink="//@navigationRule.5/@navigationCase.0/@toViewId|" path="/EditLockSetter/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="BooleanSetter/*" x="122" y="2866" id="pf123746453256918" referenceLink="//@navigationRule.3/@fromViewId|" outlinks="pf123746453256919" path="BooleanSetter/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="BooleanSetter/default.view" x="338" y="2866" id="pf123746453256920" referenceLink="//@navigationRule.3/@navigationCase.0/@toViewId|" inlinks="pf123746453256919" path="/BooleanSetter/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="DropLock/*" x="122" y="3250" id="pf12385955758610" referenceLink="//@navigationRule.5/@fromViewId|" outlinks="pf12385955758611" path="DropLock/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="DropLock/default.view" x="338" y="3250" id="pf12385955758612" referenceLink="//@navigationRule.5/@navigationCase.0/@toViewId|" inlinks="pf12385955758611" path="/DropLock/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="DelayedLogout/*" x="122" y="4018" id="pf12385955758613" referenceLink="//@navigationRule.4/@fromViewId|" outlinks="pf12385955758614" path="DelayedLogout/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="DelayedLogout/default.view" x="338" y="4018" id="pf12385955758615" referenceLink="//@navigationRule.4/@navigationCase.0/@toViewId|" inlinks="pf12385955758614" path="/DelayedLogout/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ReferenceTypeSetter/*" x="122" y="4786" id="pf12720325529470" referenceLink="//@navigationRule.6/@fromViewId|" outlinks="pf12720325529471" path="ReferenceTypeSetter/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ReferenceTypeSetter/default.view" x="338" y="4786" id="pf12720325529472" referenceLink="//@navigationRule.6/@navigationCase.0/@toViewId|" inlinks="pf12720325529471" path="/ReferenceTypeSetter/default.view"/>
+  <links id="pf12374645325691" target="pf12374645325692" source="pf12374645325690" outcome="default"/>
+  <links id="pf12374645325694" target="pf12374645325695" source="pf12374645325693" outcome="default"/>
+  <links id="pf123746453256913" target="pf123746453256914" source="pf123746453256912" outcome="default"/>
+  <links id="pf123746453256919" target="pf123746453256920" source="pf123746453256918" outcome="default"/>
+  <links id="pf12385955758611" target="pf12385955758612" source="pf12385955758610" outcome="default"/>
+  <links id="pf12385955758614" target="pf12385955758615" source="pf12385955758613" outcome="default"/>
+  <links id="pf12720325529471" target="pf12720325529472" source="pf12720325529470" outcome="default"/>
+</pageflow:Pageflow>

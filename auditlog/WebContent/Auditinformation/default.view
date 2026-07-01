@@ -1,0 +1,331 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='AuditinformationDefaultviewView' />
+  <property name='preferencesBean' value='Auditinformation' />
+  <design-time-attribute name='portlet' value='auditinformation' />
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='auditForm' />
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='errorhandling' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell74' />
+        <property name='width' value='90%' />
+        <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+          <property name='id' value='script2' />
+          <property name='value' value='function aeiou()&#13;&#10;{&#13;&#10;return false;&#13;&#10;}' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+          <property name='id' value='script1' />
+          <property name='value' value='document.body.addEventListener(&apos;oncontextmenu&apos;,aeiou);' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.IncludeStylesheet' renderer-type='com.webmethods.caf.faces.output.IncludeStylesheet'>
+          <property name='id' value='includeStylesheet' />
+          <property name='value' value='../../../../../../../../../../wm_cafshared/ui/css/dialog_box.css' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.IncludeScript' renderer-type='com.webmethods.caf.faces.output.IncludeScript'>
+          <property name='id' value='includeScript' />
+          <property name='value' value='../../../../../../../../../../wm_cafshared/ui/js/dialog_box.js' />
+        </control>
+        <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+          <property name='value' value='#{AuditinformationDefaultviewView.auditinformation.ref_id}' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow1' />
+      <property name='style' value='height: 40px;' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell13' />
+        <property name='width' value='40px' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell8' />
+        <property name='width' value='122px' />
+        <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+          <design-time-attribute name='controlGetterMethod' value='getHi1' />
+          <property name='id' value='hi1' />
+          <property name='value' value='#{AuditinformationDefaultviewView.getAuditList.parameters.getAuditData.sort_1}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell9' />
+        <property name='width' value='122px' />
+        <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+          <design-time-attribute name='controlGetterMethod' value='getHi2' />
+          <property name='id' value='hi2' />
+          <property name='value' value='#{AuditinformationDefaultviewView.getAuditList.parameters.getAuditData.sort_2}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell10' />
+        <property name='width' value='122px' />
+        <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+          <design-time-attribute name='controlGetterMethod' value='getHi3' />
+          <property name='id' value='hi3' />
+          <property name='value' value='#{AuditinformationDefaultviewView.getAuditList.parameters.getAuditData.sort_3}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell11' />
+        <property name='width' value='122px' />
+        <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+          <design-time-attribute name='controlGetterMethod' value='getHi4' />
+          <property name='id' value='hi4' />
+          <property name='value' value='#{AuditinformationDefaultviewView.getAuditList.parameters.getAuditData.sort_4}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell16' />
+        <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+          <design-time-attribute name='controlGetterMethod' value='getSort_string' />
+          <property name='id' value='sort_string' />
+          <property name='value' value='#{AuditinformationDefaultviewView.getAuditList.parameters.getAuditData.sort_string}' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow2' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell3' />
+        <property name='width' value='15%' />
+        <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+          <property name='id' value='blockPanel' />
+          <property name='style' value='width: 80%;&#13;&#10;border: medium solid #C0C0C0;&#13;&#10;' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow11' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='height' value='20px' />
+              <property name='id' value='staticCell4' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='height' value='20px' />
+              <property name='id' value='staticCell' />
+              <property name='style' value='width : 100%;' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='header' />
+                <property name='style' value='font-size: 12px;&#13;&#10;font-weight: bold;&#13;&#10;width: 100%;' />
+                <property name='value' value='Sort Order' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.Tooltip' renderer-type='com.webmethods.caf.faces.panel.Tooltip'>
+                <property name='for' value='header' />
+                <property name='id' value='tooltip' />
+                <property name='style' value='background-color: #FFFF00;' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText' />
+                  <property name='value' value='Choose the sort order you require. Primary sort at top, secondary sort next button down , and so on. Click on each button repeatedly to cycle through available values. Each subsequent button has 1 fewer options than the last. The final button is not editable and carries the single remaining value after the other 3 sort values have been selected.' />
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow9' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='height' value='20px' />
+              <property name='id' value='staticCell1' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow3' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell15' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+                <property name='id' value='sort1' />
+                <property name='onclick' value='var sort1 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort1text&quot;]}&apos;);&#13;&#10;var sort1val = sort1.getValue();&#13;&#10;var sort2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort2text&quot;]}&apos;);&#13;&#10;var sort2val = sort2.getValue();&#13;&#10;var sort3 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort3text&quot;]}&apos;);&#13;&#10;var sort3val = sort3.getValue();&#13;&#10;var sort4 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort4text&quot;]}&apos;);&#13;&#10;var sort4val = sort4.getValue();&#13;&#10;var changedto;&#13;&#10;&#13;&#10;if(sort1val == &quot;Table Name&quot;)&#13;&#10;{&#13;&#10;sort1.setValue(&quot;Audit Event&quot;);&#13;&#10;changedto = &quot;Audit Event&quot;;&#13;&#10;}&#13;&#10;if(sort1val == &quot;Audit Event&quot;)&#13;&#10;{&#13;&#10;sort1.setValue(&quot;User&quot;);&#13;&#10;changedto = &quot;User&quot;;&#13;&#10;}&#13;&#10;if(sort1val == &quot;User&quot;)&#13;&#10;{&#13;&#10;sort1.setValue(&quot;Audit Date&quot;);&#13;&#10;changedto = &quot;Audit Date&quot;;&#13;&#10;}&#13;&#10;if(sort1val == &quot;Audit Date&quot;)&#13;&#10;{&#13;&#10;sort1.setValue(&quot;Table Name&quot;);&#13;&#10;changedto = &quot;Table Name&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;if(sort2val == changedto)&#13;&#10;{&#13;&#10;sort2.setValue(sort1val);&#13;&#10;}&#13;&#10;if(sort3val == changedto)&#13;&#10;{&#13;&#10;sort3.setValue(sort1val);&#13;&#10;}&#13;&#10;if(sort4val == changedto)&#13;&#10;{&#13;&#10;sort4.setValue(sort1val);&#13;&#10;}&#13;&#10;' />
+                <property name='style' value='height: 20px;&#13;&#10;width: 100px;&#13;&#10;&#13;&#10;' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <design-time-attribute name='controlGetterMethod' value='getSort1text' />
+                  <property name='id' value='sort1text' />
+                  <property name='value' value='Table Name' />
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow4' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell17' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+                <property name='id' value='sort2' />
+                <property name='onclick' value='var sort1 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort1text&quot;]}&apos;);&#13;&#10;var sort1val = sort1.getValue();&#13;&#10;var sort2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort2text&quot;]}&apos;);&#13;&#10;var sort2val = sort2.getValue();&#13;&#10;var sort3 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort3text&quot;]}&apos;);&#13;&#10;var sort3val = sort3.getValue();&#13;&#10;var sort4 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort4text&quot;]}&apos;);&#13;&#10;var sort4val = sort4.getValue();&#13;&#10;var changedto;&#13;&#10;&#13;&#10;if(sort2val == &quot;Table Name&quot; &amp;&amp; sort1val != &quot;Audit Event&quot;)&#13;&#10;{&#13;&#10;sort2.setValue(&quot;Audit Event&quot;);&#13;&#10;changedto = &quot;Audit Event&quot;;&#13;&#10;}&#13;&#10;else if (sort2val == &quot;Table Name&quot; &amp;&amp; sort1val != &quot;User&quot;)&#13;&#10;{&#13;&#10;sort2.setValue(&quot;User&quot;);&#13;&#10;changedto = &quot;User&quot;;&#13;&#10;}&#13;&#10;else if (sort2val == &quot;Table Name&quot; &amp;&amp; sort1val != &quot;Audit Date&quot;)&#13;&#10;{&#13;&#10;sort2.setValue(&quot;Audit Date&quot;);&#13;&#10;changedto = &quot;Audit Date&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(sort2val == &quot;Audit Event&quot; &amp;&amp; sort1val != &quot;User&quot;)&#13;&#10;{&#13;&#10;sort2.setValue(&quot;User&quot;);&#13;&#10;changedto = &quot;User&quot;;&#13;&#10;}&#13;&#10;else if (sort2val == &quot;Audit Event&quot; &amp;&amp; sort1val != &quot;Audit Date&quot;)&#13;&#10;{&#13;&#10;sort2.setValue(&quot;Audit Date&quot;);&#13;&#10;changedto = &quot;Audit Date&quot;;&#13;&#10;}&#13;&#10;else if (sort2val == &quot;Audit Event&quot; &amp;&amp; sort1val != &quot;Table Name&quot;)&#13;&#10;{&#13;&#10;sort2.setValue(&quot;Table Name&quot;);&#13;&#10;changedto = &quot;Table Name&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(sort2val == &quot;User&quot; &amp;&amp; sort1val != &quot;Audit Date&quot;)&#13;&#10;{&#13;&#10;sort2.setValue(&quot;Audit Date&quot;);&#13;&#10;changedto = &quot;Audit Date&quot;;&#13;&#10;}&#13;&#10;else if (sort2val == &quot;User&quot; &amp;&amp; sort1val != &quot;Table Name&quot;)&#13;&#10;{&#13;&#10;sort2.setValue(&quot;Table Name&quot;);&#13;&#10;changedto = &quot;Table Name&quot;;&#13;&#10;}&#13;&#10;else if (sort2val == &quot;User&quot; &amp;&amp; sort1val != &quot;Audit Event&quot;)&#13;&#10;{&#13;&#10;sort2.setValue(&quot;Audit Event&quot;);&#13;&#10;changedto = &quot;Audit Event&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(sort2val == &quot;Audit Date&quot; &amp;&amp; sort1val != &quot;Table Name&quot;)&#13;&#10;{&#13;&#10;sort2.setValue(&quot;Table Name&quot;);&#13;&#10;changedto = &quot;Table Name&quot;;&#13;&#10;}&#13;&#10;else if (sort2val == &quot;Audit Date&quot; &amp;&amp; sort1val != &quot;Audit Event&quot;)&#13;&#10;{&#13;&#10;sort2.setValue(&quot;Audit Event&quot;);&#13;&#10;changedto = &quot;Audit Event&quot;;&#13;&#10;}&#13;&#10;else if (sort2val == &quot;Audit Date&quot; &amp;&amp; sort1val != &quot;User&quot;)&#13;&#10;{&#13;&#10;sort2.setValue(&quot;User&quot;);&#13;&#10;changedto = &quot;User&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(sort3val == changedto)&#13;&#10;{&#13;&#10;sort3.setValue(sort2val);&#13;&#10;}&#13;&#10;if(sort4val == changedto)&#13;&#10;{&#13;&#10;sort4.setValue(sort2val);&#13;&#10;}&#13;&#10;' />
+                <property name='style' value='height: 20px;&#13;&#10;width: 100px;&#13;&#10;&#13;&#10;' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <design-time-attribute name='controlGetterMethod' value='getSort2text' />
+                  <property name='id' value='sort2text' />
+                  <property name='value' value='Audit Event' />
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow5' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell18' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+                <property name='id' value='sort3' />
+                <property name='onclick' value='var sort1 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort1text&quot;]}&apos;);&#13;&#10;var sort1val = sort1.getValue();&#13;&#10;var sort2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort2text&quot;]}&apos;);&#13;&#10;var sort2val = sort2.getValue();&#13;&#10;var sort3 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort3text&quot;]}&apos;);&#13;&#10;var sort3val = sort3.getValue();&#13;&#10;var sort4 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort4text&quot;]}&apos;);&#13;&#10;var sort4val = sort4.getValue();&#13;&#10;var changedto;&#13;&#10;&#13;&#10;if(sort3val == &quot;Table Name&quot; &amp;&amp; sort1val != &quot;Audit Event&quot; &amp;&amp; sort2val != &quot;Audit Event&quot;)&#13;&#10;{&#13;&#10;sort3.setValue(&quot;Audit Event&quot;);&#13;&#10;changedto = &quot;Audit Event&quot;;&#13;&#10;}&#13;&#10;else if (sort3val == &quot;Table Name&quot; &amp;&amp; sort1val != &quot;User&quot; &amp;&amp; sort2val != &quot;User&quot;)&#13;&#10;{&#13;&#10;sort3.setValue(&quot;User&quot;);&#13;&#10;changedto = &quot;User&quot;;&#13;&#10;}&#13;&#10;else if (sort3val == &quot;Table Name&quot; &amp;&amp; sort1val != &quot;Audit Date&quot; &amp;&amp; sort2val != &quot;Audit Date&quot;)&#13;&#10;{&#13;&#10;sort3.setValue(&quot;Audit Date&quot;);&#13;&#10;changedto = &quot;Audit Date&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(sort3val == &quot;Audit Event&quot; &amp;&amp; sort1val != &quot;User&quot; &amp;&amp; sort2val != &quot;User&quot;)&#13;&#10;{&#13;&#10;sort3.setValue(&quot;User&quot;);&#13;&#10;changedto = &quot;User&quot;;&#13;&#10;}&#13;&#10;else if (sort3val == &quot;Audit Event&quot; &amp;&amp; sort1val != &quot;Audit Date&quot; &amp;&amp; sort2val != &quot;Audit Date&quot;)&#13;&#10;{&#13;&#10;sort3.setValue(&quot;Audit Date&quot;);&#13;&#10;changedto = &quot;Audit Date&quot;;&#13;&#10;}&#13;&#10;else if (sort3val == &quot;Audit Event&quot; &amp;&amp; sort1val != &quot;Table Name&quot; &amp;&amp; sort2val != &quot;Table Name&quot;)&#13;&#10;{&#13;&#10;sort3.setValue(&quot;Table Name&quot;);&#13;&#10;changedto = &quot;Table Name&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(sort3val == &quot;User&quot; &amp;&amp; sort1val != &quot;Audit Date&quot; &amp;&amp; sort2val != &quot;Audit Date&quot;)&#13;&#10;{&#13;&#10;sort3.setValue(&quot;Audit Date&quot;);&#13;&#10;changedto = &quot;Audit Date&quot;;&#13;&#10;}&#13;&#10;else if (sort3val == &quot;User&quot; &amp;&amp; sort1val != &quot;Table Name&quot; &amp;&amp; sort2val != &quot;Table Name&quot;)&#13;&#10;{&#13;&#10;sort3.setValue(&quot;Table Name&quot;);&#13;&#10;changedto = &quot;Table Name&quot;;&#13;&#10;}&#13;&#10;else if (sort3val == &quot;User&quot; &amp;&amp; sort1val != &quot;Audit Event&quot; &amp;&amp; sort2val != &quot;Audit Event&quot;)&#13;&#10;{&#13;&#10;sort3.setValue(&quot;Audit Event&quot;);&#13;&#10;changedto = &quot;Audit Event&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(sort3val == &quot;Audit Date&quot; &amp;&amp; sort1val != &quot;Table Name&quot; &amp;&amp; sort2val != &quot;Table Name&quot;)&#13;&#10;{&#13;&#10;sort3.setValue(&quot;Table Name&quot;);&#13;&#10;changedto = &quot;Table Name&quot;;&#13;&#10;}&#13;&#10;else if (sort3val == &quot;Audit Date&quot; &amp;&amp; sort1val != &quot;Audit Event&quot; &amp;&amp; sort2val != &quot;Audit Event&quot;)&#13;&#10;{&#13;&#10;sort3.setValue(&quot;Audit Event&quot;);&#13;&#10;changedto = &quot;Audit Event&quot;;&#13;&#10;}&#13;&#10;else if (sort3val == &quot;Audit Date&quot; &amp;&amp; sort1val != &quot;User&quot; &amp;&amp; sort2val != &quot;User&quot;)&#13;&#10;{&#13;&#10;sort3.setValue(&quot;User&quot;);&#13;&#10;changedto = &quot;User&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(sort1val != &quot;Table Name&quot; &amp;&amp; sort2val != &quot;Table Name&quot; &amp;&amp; changedto != &quot;Table Name&quot;)&#13;&#10;{&#13;&#10;sort4.setValue(&quot;Table Name&quot;);&#13;&#10;}&#13;&#10;if(sort1val != &quot;Audit Event&quot; &amp;&amp; sort2val != &quot;Audit Event&quot; &amp;&amp; changedto != &quot;Audit Event&quot;)&#13;&#10;{&#13;&#10;sort4.setValue(&quot;Audit Event&quot;);&#13;&#10;}&#13;&#10;if(sort1val != &quot;User&quot; &amp;&amp; sort2val != &quot;User&quot; &amp;&amp; changedto != &quot;User&quot;)&#13;&#10;{&#13;&#10;sort4.setValue(&quot;User&quot;);&#13;&#10;}&#13;&#10;if(sort1val != &quot;Audit Date&quot; &amp;&amp; sort2val != &quot;Audit Date&quot; &amp;&amp; changedto != &quot;Audit Date&quot;)&#13;&#10;{&#13;&#10;sort4.setValue(&quot;Audit Date&quot;);&#13;&#10;}&#13;&#10;' />
+                <property name='style' value='height: 20px;&#13;&#10;width: 100px;&#13;&#10;&#13;&#10;' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <design-time-attribute name='controlGetterMethod' value='getSort3text' />
+                  <property name='id' value='sort3text' />
+                  <property name='value' value='User' />
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow6' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell19' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+                <property name='disabled' value='true' />
+                <property name='id' value='sort4' />
+                <property name='style' value='height: 20px;&#13;&#10;width: 100px;&#13;&#10;&#13;&#10;' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <design-time-attribute name='controlGetterMethod' value='getSort4text' />
+                  <property name='id' value='sort4text' />
+                  <property name='value' value='Audit Date' />
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow7' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='height' value='20px' />
+              <property name='id' value='staticCell20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow8' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell21' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                <property name='action' value='#{AuditinformationDefaultviewView.refreshTreeAction}' />
+                <property name='id' value='button' />
+                <property name='onclick' value='var sort1 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort1text&quot;]}&apos;);&#13;&#10;var sort1val = sort1.getValue();&#13;&#10;var sort2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort2text&quot;]}&apos;);&#13;&#10;var sort2val = sort2.getValue();&#13;&#10;var sort3 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort3text&quot;]}&apos;);&#13;&#10;var sort3val = sort3.getValue();&#13;&#10;var sort4 = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort4text&quot;]}&apos;);&#13;&#10;var sort4val = sort4.getValue();&#13;&#10;&#13;&#10;var sort1init;&#13;&#10;var sort2init;&#13;&#10;var sort3init;&#13;&#10;var sort4init;&#13;&#10;&#13;&#10;if(sort1val == &quot;Table Name&quot;)&#13;&#10;{&#13;&#10;sort1init = &quot;table_name&quot;;&#13;&#10;}&#13;&#10;else if (sort1val == &quot;Audit Event&quot;)&#13;&#10;{&#13;&#10;sort1init = &quot;action&quot;;&#13;&#10;}&#13;&#10;else if (sort1val == &quot;User&quot;)&#13;&#10;{&#13;&#10;sort1init = &quot;username&quot;;&#13;&#10;}&#13;&#10;else&#13;&#10;{&#13;&#10;sort1init = &quot;aud_date&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;if(sort2val == &quot;Table Name&quot;)&#13;&#10;{&#13;&#10;sort2init = &quot;table_name&quot;;&#13;&#10;}&#13;&#10;else if (sort2val == &quot;Audit Event&quot;)&#13;&#10;{&#13;&#10;sort2init = &quot;action&quot;;&#13;&#10;}&#13;&#10;else if (sort2val == &quot;User&quot;)&#13;&#10;{&#13;&#10;sort2init = &quot;username&quot;;&#13;&#10;}&#13;&#10;else&#13;&#10;{&#13;&#10;sort2init = &quot;aud_date&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(sort3val == &quot;Table Name&quot;)&#13;&#10;{&#13;&#10;sort3init = &quot;table_name&quot;;&#13;&#10;}&#13;&#10;else if (sort3val == &quot;Audit Event&quot;)&#13;&#10;{&#13;&#10;sort3init = &quot;action&quot;;&#13;&#10;}&#13;&#10;else if (sort3val == &quot;User&quot;)&#13;&#10;{&#13;&#10;sort3init = &quot;username&quot;;&#13;&#10;}&#13;&#10;else&#13;&#10;{&#13;&#10;sort3init = &quot;aud_date&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(sort4val == &quot;Table Name&quot;)&#13;&#10;{&#13;&#10;sort4init = &quot;table_name&quot;;&#13;&#10;}&#13;&#10;else if (sort4val == &quot;Audit Event&quot;)&#13;&#10;{&#13;&#10;sort4init = &quot;action&quot;;&#13;&#10;}&#13;&#10;else if (sort4val == &quot;User&quot;)&#13;&#10;{&#13;&#10;sort4init = &quot;username&quot;;&#13;&#10;}&#13;&#10;else&#13;&#10;{&#13;&#10;sort4init = &quot;aud_date&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;var sort_string = CAF.model(&apos;#{activePageBean.clientIds[&quot;sort_string&quot;]}&apos;);&#13;&#10;sort_string.setValue(&quot;ORDER BY &quot;+sort1init+&quot;, &quot;+sort2init+&quot;, &quot;+sort3init+&quot;, &quot;+sort4init);&#13;&#10;&#13;&#10;var hi1 = CAF.model(&apos;#{activePageBean.clientIds[&quot;hi1&quot;]}&apos;);&#13;&#10;var hi2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;hi2&quot;]}&apos;);&#13;&#10;var hi3 = CAF.model(&apos;#{activePageBean.clientIds[&quot;hi3&quot;]}&apos;);&#13;&#10;var hi4 = CAF.model(&apos;#{activePageBean.clientIds[&quot;hi4&quot;]}&apos;);&#13;&#10;hi1.setValue(sort1init);&#13;&#10;hi2.setValue(sort2init);&#13;&#10;hi3.setValue(sort3init);&#13;&#10;hi4.setValue(sort4init);' />
+                <property name='refresh' value='auditForm:auditblockpanel,auditForm:errorScriptDialogBlockPanel' />
+                <property name='style' value='height: 20px;&#13;&#10;width: 100px;&#13;&#10;&#13;&#10;' />
+                <property name='value' value='Apply' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow10' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='height' value='20px' />
+              <property name='id' value='staticCell2' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell14' />
+        <property name='width' value='80%' />
+        <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+          <property name='id' value='auditblockpanel' />
+          <control component-type='com.webmethods.caf.faces.tree.AsyncTree' renderer-type='com.webmethods.caf.faces.tree.AsyncTree'>
+            <property name='footerClass' value='portlet-section-footer' />
+            <property name='headerClass' value='portlet-section-subheader' />
+            <property name='id' value='auditDataTree' />
+            <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+            <property name='selectedRowClass' value='portlet-section-selected' />
+            <property name='value' value='#{AuditinformationDefaultviewView.auditDataListProvider}' />
+            <property name='var' value='auditDataList' />
+            <property name='width' value='100%' />
+            <facet name='footer'>
+              <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+                <property name='id' value='prevNext' />
+                <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                  <property name='id' value='blockPanel' />
+                  <property name='style' value='text-align:center;' />
+                  <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                    <property name='id' value='dataTotal' />
+                  </control>
+                </control>
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.tree.TreeControl' renderer-type='com.webmethods.caf.faces.tree.TreeControl'>
+              <property name='id' value='treeControl' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText1' />
+                <property name='value' value='#{auditDataList.sort_group_header}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.HiddenColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='value' value='#{auditDataList.parentRowId}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.HiddenColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='value' value='#{auditDataList.sort_group_header}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='label' value='Column_name' />
+              <property name='sort' value='#{auditDataList.column_name}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='value' value='Column_name' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='value' value='#{auditDataList.column_name}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='label' value='Original_data' />
+              <property name='sort' value='#{auditDataList.original_data}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='value' value='Original_data' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='value' value='#{auditDataList.original_data}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='label' value='New_data' />
+              <property name='sort' value='#{auditDataList.new_data}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='value' value='New_data' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='value' value='#{auditDataList.new_data}' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='errorScriptDialogBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <design-time-attribute name='controlGetterMethod' value='getErrorscript' />
+        <property name='id' value='errorscript' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='script' />
+        <property name='value' value='Event.waitUntilLoaded(&#13;&#10;function()&#13;&#10;{&#13;&#10;&#9;saas_Steps_showDialog();&#13;&#10;});' />
+      </control>
+    </control>
+  </control>
+</view>

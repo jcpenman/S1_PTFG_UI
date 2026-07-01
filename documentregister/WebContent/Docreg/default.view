@@ -1,0 +1,462 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='DocregDefaultviewView' />
+  <property name='preferencesBean' value='Docreg' />
+  <design-time-attribute name='portlet' value='docreg' />
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='docregForm' />
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='errorhandling' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell74' />
+        <property name='width' value='90%' />
+        <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+          <property name='id' value='script2' />
+          <property name='value' value='function aeiou()&#13;&#10;{&#13;&#10;return false;&#13;&#10;}' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+          <property name='id' value='script1' />
+          <property name='value' value='document.body.addEventListener(&apos;oncontextmenu&apos;,aeiou);' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.IncludeStylesheet' renderer-type='com.webmethods.caf.faces.output.IncludeStylesheet'>
+          <property name='id' value='includeStylesheet' />
+          <property name='value' value='../../../../../../../../../../wm_cafshared/ui/css/dialog_box.css' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.IncludeScript' renderer-type='com.webmethods.caf.faces.output.IncludeScript'>
+          <property name='id' value='includeScript' />
+          <property name='value' value='../../../../../../../../../../wm_cafshared/ui/js/dialog_box.js' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+      <property name='footerClass' value='portlet-section-footer' />
+      <property name='headerClass' value='portlet-section-subheader' />
+      <property name='id' value='docregtable' />
+      <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+      <property name='rows' value='10' />
+      <property name='selectedRowClass' value='portlet-section-selected' />
+      <property name='value' value='#{DocregDefaultviewView.getDocumentRegisterProvider}' />
+      <property name='var' value='getDocumentRegister' />
+      <property name='width' value='100%' />
+      <facet name='header'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+        </control>
+      </facet>
+      <facet name='footer'>
+        <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+          <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+            <property name='style' value='text-align:center;' />
+            <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+            </control>
+          </control>
+        </control>
+      </facet>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='id' value='column' />
+        <control component-type='com.webmethods.caf.faces.table.SelectRowIndividualCheckbox' renderer-type='com.webmethods.caf.faces.table.SelectRowIndividualCheckbox'>
+          <property name='id' value='selectRowIndividualCheckbox' />
+          <property name='multiple' value='false' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Session_year' />
+        <property name='sort' value='#{getDocumentRegister.session_year}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Session Year' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='sessionYear' />
+          <property name='value' value='#{getDocumentRegister.session_year}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Document' />
+        <property name='sort' value='#{getDocumentRegister.document}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Document' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='document' />
+          <property name='value' value='#{getDocumentRegister.document}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Received_date' />
+        <property name='sort' value='#{getDocumentRegister.received_date}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Received Date' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='receivedDate' />
+          <property name='value' value='#{getDocumentRegister.received_date}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Returned_date' />
+        <property name='sort' value='#{getDocumentRegister.returned_date}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Returned Date' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='returnedDate' />
+          <property name='value' value='#{getDocumentRegister.returned_date}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Last_updated_by' />
+        <property name='sort' value='#{getDocumentRegister.last_updated_by}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Last Updated By' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='lastUpdatedBy' />
+          <property name='value' value='#{getDocumentRegister.last_updated_by}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Last_updated_on' />
+        <property name='sort' value='#{getDocumentRegister.last_updated_on}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Last Updated On' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='lastUpdatedOn' />
+          <property name='value' value='#{getDocumentRegister.last_updated_on}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.HiddenColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='docRegId' />
+          <property name='value' value='#{getDocumentRegister.doc_reg_id}' />
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='securityrolebp2' />
+      <property name='rendered' value='#{!portletSecurityRoles[&quot;SPTFinSR&quot;] &amp;&amp; DocregDefaultviewView.docreg.editMode == &apos;true&apos;}' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow1' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell2' />
+          <property name='width' value='48%' />
+          <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+            <property name='id' value='addnewbutton' />
+            <property name='label' value='Add New Record' />
+            <property name='onclick' value='var returneddatenew = CAF.model(&apos;#{activePageBean.clientIds[&quot;returneddatenew&quot;]}&apos;);&#13;&#10;var newdate = new Date();&#13;&#10;returneddatenew.setValue(newdate);&#13;&#10;&#13;&#10;CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionyearnew&quot;]}&apos;).setValue(&quot;&quot;);&#13;&#10;CAF.model(&apos;#{activePageBean.clientIds[&quot;documentnew&quot;]}&apos;).setValue(&quot;&quot;);&#13;&#10;CAF.model(&apos;#{activePageBean.clientIds[&quot;receiveddatenew&quot;]}&apos;).setValue(&quot;&quot;);&#13;&#10;CAF.model(&apos;#{activePageBean.clientIds[&quot;addmd&quot;]}&apos;).setVisible(true);&#13;&#10;' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell' />
+          <property name='width' value='48%' />
+          <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+            <property name='disabled' value='true' />
+            <property name='id' value='editbutton' />
+            <property name='label' value='Edit' />
+            <property name='onclick' value='//Function to return month number from month string.&#13;&#10;//Used to create JavaScript date object to pass to datepicker.&#13;&#10;//Note Javascript date object setMonth is 0 based.&#13;&#10;&#13;&#10;function getmonthvalue(month)&#13;&#10;{&#13;&#10;if(month==&quot;JAN&quot;||month==&quot;Jan&quot;)&#13;&#10;return 0;&#13;&#10;if(month==&quot;FEB&quot;||month==&quot;Feb&quot;)&#13;&#10;return 1;&#13;&#10;if(month==&quot;MAR&quot;||month==&quot;Mar&quot;)&#13;&#10;return 2;&#13;&#10;if(month==&quot;APR&quot;||month==&quot;Apr&quot;)&#13;&#10;return 3;&#13;&#10;if(month==&quot;MAY&quot;||month==&quot;May&quot;)&#13;&#10;return 4;&#13;&#10;if(month==&quot;JUN&quot;||month==&quot;Jun&quot;)&#13;&#10;return 5;&#13;&#10;if(month==&quot;JUL&quot;||month==&quot;Jul&quot;)&#13;&#10;return 6;&#13;&#10;if(month==&quot;AUG&quot;||month==&quot;Aug&quot;)&#13;&#10;return 7;&#13;&#10;if(month==&quot;SEP&quot;||month==&quot;Sep&quot;)&#13;&#10;return 8;&#13;&#10;if(month==&quot;OCT&quot;||month==&quot;Oct&quot;)&#13;&#10;return 9;&#13;&#10;if(month==&quot;NOV&quot;||month==&quot;Nov&quot;)&#13;&#10;return 10;&#13;&#10;if(month==&quot;DEC&quot;||month==&quot;Dec&quot;)&#13;&#10;return 11;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;var docregidhi = CAF.model(&apos;#{activePageBean.clientIds[&quot;docregidhi&quot;]}&apos;).getValue();&#13;&#10;var sessionyearhi = CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionyearhi&quot;]}&apos;).getValue();&#13;&#10;var documenthi = CAF.model(&apos;#{activePageBean.clientIds[&quot;documenthi&quot;]}&apos;).getValue();&#13;&#10;var receiveddatehi = CAF.model(&apos;#{activePageBean.clientIds[&quot;receiveddatehi&quot;]}&apos;).getValue();&#13;&#10;var returneddatehi = CAF.model(&apos;#{activePageBean.clientIds[&quot;returneddatehi&quot;]}&apos;).getValue();&#13;&#10;&#13;&#10;&#13;&#10;//Populate the hidden input fields with the data from the selected line item.&#13;&#10;//Processing is carried out to convert String dates to a Javascript date object for input to the&#13;&#10;//date picker object.&#13;&#10;var docregidedit = CAF.model(&apos;#{activePageBean.clientIds[&quot;docregidedit&quot;]}&apos;);&#13;&#10;var sessionyearedit = CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionyearedit&quot;]}&apos;);&#13;&#10;var documentedit = CAF.model(&apos;#{activePageBean.clientIds[&quot;documentedit&quot;]}&apos;);&#13;&#10;var receiveddateedit = CAF.model(&apos;#{activePageBean.clientIds[&quot;receiveddateedit&quot;]}&apos;);&#13;&#10;var returneddateedit = CAF.model(&apos;#{activePageBean.clientIds[&quot;returneddateedit&quot;]}&apos;);&#13;&#10;if(returneddatehi != &quot;&quot;)&#13;&#10;{&#13;&#10;var receiveddatetokens = receiveddatehi.split(&quot; &quot;);&#13;&#10;var day = receiveddatetokens[0];&#13;&#10;var month = getmonthvalue(receiveddatetokens[1]);&#13;&#10;var year = receiveddatetokens[2];&#13;&#10;var receiveddateobject = new Date();&#13;&#10;receiveddateobject.setDate(day);&#13;&#10;receiveddateobject.setMonth(month);&#13;&#10;receiveddateobject.setFullYear(year);&#13;&#10;}&#13;&#10;//If the returned date is blank - do nothing (date picker by default is blank)&#13;&#10;if(returneddatehi != &quot;&quot;)&#13;&#10;{&#13;&#10;var returneddatetokens = returneddatehi.split(&quot; &quot;);&#13;&#10;var day = returneddatetokens[0];&#13;&#10;var month = getmonthvalue(returneddatetokens[1]);&#13;&#10;var year = returneddatetokens[2];&#13;&#10;var returneddateobject = new Date();&#13;&#10;returneddateobject.setDate(day);&#13;&#10;returneddateobject.setMonth(month);&#13;&#10;returneddateobject.setFullYear(year);&#13;&#10;returneddateedit.setValue(returneddateobject);&#13;&#10;}&#13;&#10;&#13;&#10;docregidedit.setValue(docregidhi);&#13;&#10;sessionyearedit.setValue(sessionyearhi);&#13;&#10;documentedit.setValue(documenthi);&#13;&#10;receiveddateedit.setValue(receiveddateobject);&#13;&#10;&#13;&#10;&#13;&#10;CAF.model(&apos;#{activePageBean.clientIds[&quot;editmd&quot;]}&apos;).setVisible(true);&#13;&#10;' />
+          </control>
+        </control>
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='docregidhi' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='sessionyearhi' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='documenthi' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='receiveddatehi' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='returneddatehi' />
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='javascriptpanel' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='editmd' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText' />
+          <property name='value' value='Edit Document Register Record' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+          <property name='id' value='updatebutton' />
+          <property name='label' value='Update' />
+          <property name='onclick' value='//Function to return month number from month string.&#13;&#10;//Used to create JavaScript date object to pass to datepicker.&#13;&#10;//Note Javascript date object setMonth is 0 based.&#13;&#10;function getmonthvalue(month)&#13;&#10;{&#13;&#10;if(month==&quot;JAN&quot;||month==&quot;Jan&quot;)&#13;&#10;return 0;&#13;&#10;if(month==&quot;FEB&quot;||month==&quot;Feb&quot;)&#13;&#10;return 1;&#13;&#10;if(month==&quot;MAR&quot;||month==&quot;Mar&quot;)&#13;&#10;return 2;&#13;&#10;if(month==&quot;APR&quot;||month==&quot;Apr&quot;)&#13;&#10;return 3;&#13;&#10;if(month==&quot;MAY&quot;||month==&quot;May&quot;)&#13;&#10;return 4;&#13;&#10;if(month==&quot;JUN&quot;||month==&quot;Jun&quot;)&#13;&#10;return 5;&#13;&#10;if(month==&quot;JUL&quot;||month==&quot;Jul&quot;)&#13;&#10;return 6;&#13;&#10;if(month==&quot;AUG&quot;||month==&quot;Aug&quot;)&#13;&#10;return 7;&#13;&#10;if(month==&quot;SEP&quot;||month==&quot;Sep&quot;)&#13;&#10;return 8;&#13;&#10;if(month==&quot;OCT&quot;||month==&quot;Oct&quot;)&#13;&#10;return 9;&#13;&#10;if(month==&quot;NOV&quot;||month==&quot;Nov&quot;)&#13;&#10;return 10;&#13;&#10;if(month==&quot;DEC&quot;||month==&quot;Dec&quot;)&#13;&#10;return 11;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;//Get the date strings for submission to the server&#13;&#10;var rcvddateentered;&#13;&#10;var rtrnddateentered;&#13;&#10;var validationpassed = &quot;true&quot;;&#13;&#10;var rcvd = new Date();&#13;&#10;var rtrnd = new Date();&#13;&#10;//Create date object for validation&#13;&#10;var today = new Date();&#13;&#10;&#13;&#10;var sessionyearedit = CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionyearedit&quot;]}&apos;);&#13;&#10;var sessionyeareditval = sessionyearedit.getValue();&#13;&#10;var documentedit = CAF.model(&apos;#{activePageBean.clientIds[&quot;documentedit&quot;]}&apos;);&#13;&#10;var documenteditval = documentedit.getValue();&#13;&#10;&#13;&#10;&#13;&#10;var datereceivededited = CAF.model(&apos;#{activePageBean.clientIds[&quot;receiveddateedit&quot;]}&apos;);&#13;&#10;var datereceivededitedvalue = datereceivededited.getValue();&#13;&#10;if(datereceivededitedvalue != null)&#13;&#10;{&#13;&#10;var datereceivededitedtokens = datereceivededitedvalue.toString().split(&quot; &quot;);&#13;&#10;var newday = datereceivededitedtokens[2];&#13;&#10;var newmonthint = getmonthvalue(datereceivededitedtokens[1]);&#13;&#10;var newmonthstring = datereceivededitedtokens[1];&#13;&#10;var newyear = datereceivededitedtokens[3];// Defect PTFG 8&#13;&#10;var datereceivedconverted = CAF.model(&apos;#{activePageBean.clientIds[&quot;receiveddateeditconverted&quot;]}&apos;);&#13;&#10;//Date submitted to server must be dd/MMM/yyyy NOT dd/mm/yyyy as is required for the creation of a new date object&#13;&#10;//it MUST be the string version&#13;&#10;datereceivedconverted.setValue(newday+&quot;/&quot;+newmonthstring+&quot;/&quot;+newyear);&#13;&#10;rcvddateentered =&quot;true&quot;;&#13;&#10;//Create date object for validation&#13;&#10;rcvd.setDate(newday);&#13;&#10;rcvd.setMonth(newmonthint);&#13;&#10;rcvd.setFullYear(newyear);&#13;&#10;}&#13;&#10;else&#13;&#10;{&#13;&#10;rcvddateentered = &quot;false&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;var datereturnededited = CAF.model(&apos;#{activePageBean.clientIds[&quot;returneddateedit&quot;]}&apos;);&#13;&#10;var datereturnededitedvalue = datereturnededited.getValue();&#13;&#10;if(datereturnededitedvalue != null)&#13;&#10;{&#13;&#10;var datereturnededitedtokens = datereturnededitedvalue.toString().split(&quot; &quot;);&#13;&#10;var newday = datereturnededitedtokens[2];&#13;&#10;var newmonthint = getmonthvalue(datereturnededitedtokens[1]);&#13;&#10;var newmonthstring = datereturnededitedtokens[1];&#13;&#10;var newyear = datereturnededitedtokens[3]; // Defect PTFG 8&#13;&#10;var datereturnedconverted = CAF.model(&apos;#{activePageBean.clientIds[&quot;returneddateeditconverted&quot;]}&apos;);&#13;&#10;//Date submitted to server must be dd/MMM/yyyy NOT dd/mm/yyyy as is required for the creation of a new date object&#13;&#10;//it MUST be the string version&#13;&#10;datereturnedconverted.setValue(newday+&quot;/&quot;+newmonthstring+&quot;/&quot;+newyear);&#13;&#10;rtrnddateentered = &quot;true&quot;;&#13;&#10;//Create date object for validation&#13;&#10;rtrnd.setDate(newday);&#13;&#10;rtrnd.setMonth(newmonthint);&#13;&#10;rtrnd.setFullYear(newyear);&#13;&#10;}&#13;&#10;else&#13;&#10;{&#13;&#10;rtrnddateentered = &quot;false&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;var sessionisnumber = &quot;true&quot;;&#13;&#10;var i = 0;&#13;&#10;while(i&lt;sessionyeareditval.length)&#13;&#10;{&#13;&#10;&#9;var character = sessionyeareditval.substr(i,1);&#13;&#10;&#9;if(character != &quot;0&quot; &amp;&amp; character != &quot;1&quot; &amp;&amp; character != &quot;2&quot; &amp;&amp; character != &quot;3&quot; &amp;&amp; character != &quot;4&quot; &amp;&amp; character != &quot;5&quot; &amp;&amp; character != &quot;6&quot; &amp;&amp; character != &quot;7&quot; &amp;&amp; character != &quot;8&quot; &amp;&amp; character != &quot;9&quot;)&#13;&#10;&#9;{&#13;&#10;&#9;sessionisnumber = &quot;false&quot;;&#13;&#10;&#9;}&#13;&#10;&#9;i++;&#13;&#10;}&#13;&#10;&#13;&#10;if(sessionisnumber == &quot;false&quot;)&#13;&#10;{&#13;&#10;alert(&quot;Session contains a non numeric character&quot;);&#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;//Validation for blank entries&#13;&#10;//Both cannot be blank&#13;&#10;if(rcvddateentered == &quot;false&quot; &amp;&amp; rtrnddateentered == &quot;false&quot;)&#13;&#10;{&#13;&#10;alert(&quot;Date Error :  Both dates cannot be blank. You must enter at least the Received Date for this item.&quot;); &#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;//Received date cannot be blank if returned date is completed&#13;&#10;if(rcvddateentered == &quot;false&quot; &amp;&amp; rtrnddateentered != &quot;false&quot;)&#13;&#10;{&#13;&#10;alert(&quot;Date Error :  Received Date cannot be blank if Returned date is completed.&quot;); &#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(rcvddateentered == &quot;true&quot; &amp;&amp; rtrnddateentered == &quot;true&quot;)&#13;&#10;{&#13;&#10;//Perform comparison validation&#13;&#10;//Received date cannot be greater than returned date.&#13;&#10;if(rcvd &gt; rtrnd)&#13;&#10;{&#13;&#10;alert(&quot;Date Error : Received date cannot be later than returned date&quot;);&#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;}&#13;&#10;&#13;&#10;//If received date entered perform validation&#13;&#10;//Rcvd date cannot be greater than today&#13;&#10;if(rcvddateentered == &quot;true&quot;)&#13;&#10;{&#13;&#10;if(rcvd &gt; today)&#13;&#10;{&#13;&#10;alert(&quot;Date Error : Received date cannot be later than today&quot;);&#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;}&#13;&#10;&#13;&#10;//If returned date entered perform validation&#13;&#10;//Rtrnd date cannot be greater than today&#13;&#10;if(rtrnddateentered == &quot;true&quot;)&#13;&#10;{&#13;&#10;if(rtrnd &gt; today)&#13;&#10;{&#13;&#10;alert(&quot;Date Error : Returned date cannot be later than today&quot;);&#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;//Session cannot be blank&#13;&#10;if(sessionyeareditval.length == 0)&#13;&#10;{&#13;&#10;alert(&quot;Error : Session cannot be blank&quot;);&#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;//Document description cannot be blank&#13;&#10;if(documenteditval.length == 0)&#13;&#10;{&#13;&#10;alert(&quot;Error : Document description cannot be blank&quot;);&#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(validationpassed == &quot;true&quot;)&#13;&#10;{&#13;&#10;//Clear the selected line item&#13;&#10;  var table = CAF.model(&apos;#{activePageBean.clientIds[&quot;docregtable&quot;]}&apos;);&#13;&#10;  table.selectNone();&#13;&#10;CAF.model(&apos;#{activePageBean.clientIds[&quot;editdr&quot;]}&apos;).go();&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='docregForm:editmd' />
+          <property name='id' value='oneWayToggleButton' />
+          <property name='value' value='Cancel' />
+          <property name='way' value='hide' />
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow2' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell3' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell4' />
+          <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+            <property name='id' value='docregidedit' />
+            <property name='value' value='#{DocregDefaultviewView.setDocumentEntry.parameters.setDocumentEntry.doc_reg_id_in}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow3' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell5' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText5' />
+            <property name='value' value='Session' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell6' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='sessionyearedit' />
+            <property name='maxlength' value='4' />
+            <property name='value' value='#{DocregDefaultviewView.setDocumentEntry.parameters.setDocumentEntry.session_year_in}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow4' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell7' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText6' />
+            <property name='value' value='Document Description' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell8' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <validator validator-id='javax.faces.Length'>
+              <property name='maximum' value='100' />
+            </validator>
+            <property name='id' value='documentedit' />
+            <property name='maxlength' value='16' />
+            <property name='value' value='#{DocregDefaultviewView.setDocumentEntry.parameters.setDocumentEntry.document_type_code_in}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow5' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell9' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText3' />
+            <property name='value' value='Received Date' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell10' />
+          <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+            <property name='id' value='receiveddateedit' />
+            <property name='pattern' value='dd/MM/yyyy' />
+            <property name='showTime' value='false' />
+            <property name='showTimezone' value='false' />
+          </control>
+          <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+            <property name='id' value='receiveddateeditconverted' />
+            <property name='value' value='#{DocregDefaultviewView.setDocumentEntry.parameters.setDocumentEntry.received_date_in}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow6' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell11' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText4' />
+            <property name='value' value='Returned Date' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell12' />
+          <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+            <property name='id' value='returneddateedit' />
+            <property name='pattern' value='dd/MM/yyyy' />
+            <property name='showTime' value='false' />
+            <property name='showTimezone' value='false' />
+          </control>
+          <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+            <property name='id' value='returneddateeditconverted' />
+            <property name='value' value='#{DocregDefaultviewView.setDocumentEntry.parameters.setDocumentEntry.returned_date_in}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+        <property name='action' value='#{DocregDefaultviewView.editDocumentRegister}' />
+        <property name='id' value='editdr' />
+        <property name='refresh' value='docregForm:javascriptBlockPanel,docregForm:docregtable,docregForm:editmd' />
+        <property name='toggle' value='docregForm:editmd' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='addmd' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText1' />
+          <property name='value' value='Add New Document Register Record' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+          <property name='id' value='button1' />
+          <property name='label' value='Add' />
+          <property name='onclick' value='//Function to return month number from month string.&#13;&#10;//Used to create JavaScript date object to pass to datepicker.&#13;&#10;//Note Javascript date object setMonth is 0 based.&#13;&#10;function getmonthvalue(month)&#13;&#10;{&#13;&#10;if(month==&quot;JAN&quot;||month==&quot;Jan&quot;)&#13;&#10;return 0;&#13;&#10;if(month==&quot;FEB&quot;||month==&quot;Feb&quot;)&#13;&#10;return 1;&#13;&#10;if(month==&quot;MAR&quot;||month==&quot;Mar&quot;)&#13;&#10;return 2;&#13;&#10;if(month==&quot;APR&quot;||month==&quot;Apr&quot;)&#13;&#10;return 3;&#13;&#10;if(month==&quot;MAY&quot;||month==&quot;May&quot;)&#13;&#10;return 4;&#13;&#10;if(month==&quot;JUN&quot;||month==&quot;Jun&quot;)&#13;&#10;return 5;&#13;&#10;if(month==&quot;JUL&quot;||month==&quot;Jul&quot;)&#13;&#10;return 6;&#13;&#10;if(month==&quot;AUG&quot;||month==&quot;Aug&quot;)&#13;&#10;return 7;&#13;&#10;if(month==&quot;SEP&quot;||month==&quot;Sep&quot;)&#13;&#10;return 8;&#13;&#10;if(month==&quot;OCT&quot;||month==&quot;Oct&quot;)&#13;&#10;return 9;&#13;&#10;if(month==&quot;NOV&quot;||month==&quot;Nov&quot;)&#13;&#10;return 10;&#13;&#10;if(month==&quot;DEC&quot;||month==&quot;Dec&quot;)&#13;&#10;return 11;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;//Get the date strings for submission to the server&#13;&#10;var rcvddateentered;&#13;&#10;var rtrnddateentered;&#13;&#10;var validationpassed = &quot;true&quot;;&#13;&#10;var rcvd = new Date();&#13;&#10;var rtrnd = new Date();&#13;&#10;//Create date object for validation&#13;&#10;var today = new Date();&#13;&#10;&#13;&#10;var datereceivededited = CAF.model(&apos;#{activePageBean.clientIds[&quot;receiveddatenew&quot;]}&apos;);&#13;&#10;var datereceivededitedvalue = datereceivededited.getValue();&#13;&#10;var datereturnededited = CAF.model(&apos;#{activePageBean.clientIds[&quot;returneddatenew&quot;]}&apos;);&#13;&#10;var datereturnededitedvalue = datereturnededited.getValue();&#13;&#10;if(datereceivededitedvalue != null)&#13;&#10;{&#13;&#10;var datereceivededitedtokens = datereceivededitedvalue.toString().split(&quot; &quot;);&#13;&#10;var newday = datereceivededitedtokens[2];&#13;&#10;var newmonthint = getmonthvalue(datereceivededitedtokens[1]);&#13;&#10;var newmonthstring = datereceivededitedtokens[1];&#13;&#10;var newyear = datereceivededitedtokens[3];// Defect PTFG 8&#13;&#10;var datereceivedconverted = CAF.model(&apos;#{activePageBean.clientIds[&quot;receiveddatenewedited&quot;]}&apos;);&#13;&#10;//Date submitted to server must be dd/MMM/yyyy NOT dd/mm/yyyy as is required for the creation of a new date object&#13;&#10;//it MUST be the string version&#13;&#10;datereceivedconverted.setValue(newday+&quot;/&quot;+newmonthstring+&quot;/&quot;+newyear);&#13;&#10;rcvddateentered = &quot;true&quot;;&#13;&#10;//Create date object for validation&#13;&#10;rcvd.setDate(newday);&#13;&#10;rcvd.setMonth(newmonthint);&#13;&#10;rcvd.setFullYear(newyear);&#13;&#10;}&#13;&#10;else&#13;&#10;{&#13;&#10;rcvddateentered = &quot;false&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(datereturnededitedvalue != null)&#13;&#10;{&#13;&#10;var datereturnededitedtokens = datereturnededitedvalue.toString().split(&quot; &quot;);&#13;&#10;var newday = datereturnededitedtokens[2];&#13;&#10;var newmonthint = getmonthvalue(datereturnededitedtokens[1]);&#13;&#10;var newmonthstring = datereturnededitedtokens[1];&#13;&#10;var newyear = datereturnededitedtokens[3];// Defect PTFG 8&#13;&#10;var datereturnedconverted = CAF.model(&apos;#{activePageBean.clientIds[&quot;returneddatenewedited&quot;]}&apos;);&#13;&#10;//Date submitted to server must be dd/MMM/yyyy NOT dd/mm/yyyy as is required for the creation of a new date object&#13;&#10;//it MUST be the string version&#13;&#10;datereturnedconverted.setValue(newday+&quot;/&quot;+newmonthstring+&quot;/&quot;+newyear);&#13;&#10;rtrnddateentered = &quot;true&quot;;&#13;&#10;//Create date object for validation&#13;&#10;rtrnd.setDate(newday);&#13;&#10;rtrnd.setMonth(newmonthint);&#13;&#10;rtrnd.setFullYear(newyear);&#13;&#10;}&#13;&#10;else&#13;&#10;{&#13;&#10;rtrnddateentered = &quot;false&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;//Session Year Cannot Be Blank&#13;&#10;var sessionyear = CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionyearnew&quot;]}&apos;);&#13;&#10;var sessionyearvalue = sessionyear.getValue();&#13;&#10;if(sessionyearvalue == &quot;&quot;)&#13;&#10;{&#13;&#10;alert(&quot;Session year cannot be blank&quot;);&#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;&#13;&#10;}&#13;&#10;//Document Cannot Be Blank&#13;&#10;var document = CAF.model(&apos;#{activePageBean.clientIds[&quot;documentnew&quot;]}&apos;);&#13;&#10;var documentvalue = document.getValue();&#13;&#10;if(documentvalue == &quot;&quot;)&#13;&#10;{&#13;&#10;alert(&quot;Document cannot be blank&quot;);&#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;var sessionisnumber = &quot;true&quot;;&#13;&#10;var i = 0;&#13;&#10;while(i&lt;sessionyearvalue.length)&#13;&#10;{&#13;&#10;&#9;var character = sessionyearvalue.substr(i,1);&#13;&#10;&#9;if(character != &quot;0&quot; &amp;&amp; character != &quot;1&quot; &amp;&amp; character != &quot;2&quot; &amp;&amp; character != &quot;3&quot; &amp;&amp; character != &quot;4&quot; &amp;&amp; character != &quot;5&quot; &amp;&amp; character != &quot;6&quot; &amp;&amp; character != &quot;7&quot; &amp;&amp; character != &quot;8&quot; &amp;&amp; character != &quot;9&quot;)&#13;&#10;&#9;{&#13;&#10;&#9;sessionisnumber = &quot;false&quot;;&#13;&#10;&#9;}&#13;&#10;&#9;i++;&#13;&#10;}&#13;&#10;&#13;&#10;if(sessionisnumber == &quot;false&quot;)&#13;&#10;{&#13;&#10;alert(&quot;Session contains a non numeric character&quot;);&#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;//Validation for blank entries&#13;&#10;//Both cannot be blank&#13;&#10;if(rcvddateentered == &quot;false&quot; &amp;&amp; rtrnddateentered == &quot;false&quot;)&#13;&#10;{&#13;&#10;alert(&quot;Date Error :  Both dates cannot be blank. You must enter at least the Received Date for this item.&quot;); &#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;//Received date cannot be blank if returned date is completed&#13;&#10;if(rcvddateentered == &quot;false&quot; &amp;&amp; rtrnddateentered != &quot;false&quot;)&#13;&#10;{&#13;&#10;alert(&quot;Date Error :  Received Date cannot be blank if Returned date is completed.&quot;); &#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if(rcvddateentered == &quot;true&quot; &amp;&amp; rtrnddateentered == &quot;true&quot;)&#13;&#10;{&#13;&#10;//Perform comparison validation&#13;&#10;//Received date cannot be greater than returned date.&#13;&#10;if(rcvd &gt; rtrnd)&#13;&#10;{&#13;&#10;alert(&quot;Date Error : Received date cannot be later than returned date&quot;);&#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;}&#13;&#10;&#13;&#10;//If received date entered perform validation&#13;&#10;//Rcvd date cannot be greater than today&#13;&#10;if(rcvddateentered == &quot;true&quot;)&#13;&#10;{&#13;&#10;if(rcvd &gt; today)&#13;&#10;{&#13;&#10;alert(&quot;Date Error : Received date cannot be later than today&quot;);&#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;}&#13;&#10;&#13;&#10;//If returned date entered perform validation&#13;&#10;//Rtrnd date cannot be greater than today&#13;&#10;if(rtrnddateentered == &quot;true&quot;)&#13;&#10;{&#13;&#10;if(rtrnd &gt; today)&#13;&#10;{&#13;&#10;alert(&quot;Date Error : Returned date cannot be later than today&quot;);&#13;&#10;validationpassed = &quot;false&quot;;&#13;&#10;}&#13;&#10;}&#13;&#10;&#13;&#10;if(validationpassed == &quot;true&quot;)&#13;&#10;{&#13;&#10;CAF.model(&apos;#{activePageBean.clientIds[&quot;adddr&quot;]}&apos;).go();&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='docregForm:addmd' />
+          <property name='id' value='oneWayToggleButton1' />
+          <property name='value' value='Cancel' />
+          <property name='way' value='hide' />
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow7' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell13' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText7' />
+            <property name='value' value='Session' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell14' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='sessionyearnew' />
+            <property name='maxlength' value='4' />
+            <property name='value' value='#{DocregDefaultviewView.newDocumentEntry.parameters.newDocumentEntry.session_year_in}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow8' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell15' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText8' />
+            <property name='value' value='Document Description' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell16' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <validator validator-id='javax.faces.Length'>
+              <property name='maximum' value='100' />
+            </validator>
+            <property name='id' value='documentnew' />
+            <property name='maxlength' value='16' />
+            <property name='value' value='#{DocregDefaultviewView.newDocumentEntry.parameters.newDocumentEntry.document_type_code_in}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow9' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell17' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText9' />
+            <property name='value' value='Received Date' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell18' />
+          <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+            <property name='id' value='receiveddatenew' />
+            <property name='pattern' value='dd/MM/yyyy' />
+            <property name='showTime' value='false' />
+            <property name='showTimezone' value='false' />
+          </control>
+          <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+            <design-time-attribute name='controlGetterMethod' value='getReceiveddatenewedited' />
+            <property name='id' value='receiveddatenewedited' />
+            <property name='value' value='#{DocregDefaultviewView.newDocumentEntry.parameters.newDocumentEntry.received_date_in}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow10' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell19' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText10' />
+            <property name='value' value='Returned Date' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell20' />
+          <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+            <property name='id' value='returneddatenew' />
+            <property name='pattern' value='dd/MM/yyyy' />
+            <property name='showTime' value='false' />
+            <property name='showTimezone' value='false' />
+          </control>
+          <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+            <property name='id' value='returneddatenewedited' />
+            <property name='value' value='#{DocregDefaultviewView.newDocumentEntry.parameters.newDocumentEntry.returned_date_in}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+        <property name='action' value='#{DocregDefaultviewView.addDocumentRegister}' />
+        <property name='id' value='adddr' />
+        <property name='refresh' value='docregForm:javascriptBlockPanel, docregForm:addmd, docregForm:docregtable' />
+        <property name='toggle' value='docregForm:addmd' />
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='securityrolebp1' />
+      <property name='rendered' value='#{!portletSecurityRoles[&quot;SPTFinSR&quot;] &amp;&amp; DocregDefaultviewView.docreg.editMode == &apos;true&apos;}' />
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='rowChangeListenerScript' />
+        <property name='value' value='CAF.model(&apos;#{activePageBean.clientIds[&quot;docregtable&quot;]}&apos;).addRowChangeListener(&#13;&#10;&#9;function(id, rowId, type) &#13;&#10;&#9;{&#13;&#10;&#9;&#9;var doc_reg_id = &quot;&quot;;&#13;&#10;&#9;&#9;var session_year = &quot;&quot;;&#13;&#10;&#9;&#9;var document = &quot;&quot;;&#13;&#10;&#9;&#9;var received_date = &quot;&quot;;&#13;&#10;&#9;&#9;var returned_date = &quot;&quot;;&#13;&#10;&#9;&#9;var table = CAF.model(&apos;#{activePageBean.clientIds[&quot;docregtable&quot;]}&apos;);&#13;&#10;&#13;&#10;&#9;&#9;if (type==&quot;select&quot; ) &#13;&#10;&#9;&#9;{&#13;&#10;&#9;&#9;&#9;//Check if any rows have actually been selected as the row click may be to deselect an item&#13;&#10;&#9;&#9;&#9;var size = table.size();&#13;&#10;&#9;&#9;&#9;var counter = 0;&#13;&#10;&#9;&#9;&#9;var selected = &quot;false&quot;;&#13;&#10;&#9;&#9;&#9;while(counter &lt; size)&#13;&#10;&#9;&#9;&#9;{&#13;&#10;&#9;&#9;&#9;if(table.isSelected(counter))&#13;&#10;&#9;&#9;&#9;{&#13;&#10;&#9;&#9;&#9;&#9;selected = &quot;true&quot;;&#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#9;&#9;&#9;counter++;&#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#9;&#9;&#9;if(selected==&quot;true&quot;)&#13;&#10;&#9;&#9;&#9;{&#13;&#10;&#9;&#9;&#9;&#9;CAF.model(&apos;#{activePageBean.clientIds[&quot;editbutton&quot;]}&apos;).setDisabled (false);  &#13;&#10;&#9;&#9;&#9;&#9;CAF.model(&apos;#{activePageBean.clientIds[&quot;addnewbutton&quot;]}&apos;).setDisabled (true); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#9;&#9;&#9;if(selected==&quot;false&quot;)&#13;&#10;&#9;&#9;&#9;{&#13;&#10;&#9;&#9;&#9;&#9;CAF.model(&apos;#{activePageBean.clientIds[&quot;editbutton&quot;]}&apos;).setDisabled (true);  &#13;&#10;&#9;&#9;&#9;&#9;CAF.model(&apos;#{activePageBean.clientIds[&quot;addnewbutton&quot;]}&apos;).setDisabled (false); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#9;&#9;}&#13;&#10;&#13;&#10;&#13;&#10;&#9;&#9;//Get values from the currently selected row&#13;&#10;&#9;&#9;var values = CAF.model(rowId).getValues();&#13;&#10;&#9;&#9;doc_reg_id = values[&quot;docRegId&quot;];&#13;&#10;&#9;&#9;session_year = values[&quot;sessionYear&quot;];&#13;&#10;&#9;&#9;document = values[&quot;document&quot;];&#13;&#10;&#9;&#9;received_date = values[&quot;receivedDate&quot;];&#13;&#10;&#9;&#9;returned_date = values[&quot;returnedDate&quot;];&#13;&#10;&#13;&#10;&#13;&#10;&#9;&#9;//Populate hidden fields with the selected row values&#13;&#10;&#9;&#9;var docregidhi = CAF.model(&apos;#{activePageBean.clientIds[&quot;docregidhi&quot;]}&apos;);&#13;&#10;&#9;&#9;docregidhi.setValue(doc_reg_id);  &#13;&#10;&#9;&#9;var sessionyearhi = CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionyearhi&quot;]}&apos;);&#13;&#10;&#9;&#9;sessionyearhi.setValue(session_year);  &#13;&#10;&#9;&#9;var documenthi = CAF.model(&apos;#{activePageBean.clientIds[&quot;documenthi&quot;]}&apos;);&#13;&#10;&#9;&#9;documenthi.setValue(document);&#13;&#10;&#9;&#9;var receiveddatehi = CAF.model(&apos;#{activePageBean.clientIds[&quot;receiveddatehi&quot;]}&apos;);&#13;&#10;&#9;&#9;receiveddatehi.setValue(received_date);&#13;&#10;&#9;&#9;var returneddatehi = CAF.model(&apos;#{activePageBean.clientIds[&quot;returneddatehi&quot;]}&apos;);&#13;&#10;&#9;&#9;returneddatehi.setValue(returned_date);  &#13;&#10;&#9;}&#13;&#10;);&#13;&#10;' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='htmlInputText' />
+        <property name='value' value='#{DocregDefaultviewView.docreg.reference_id}' />
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='javascriptBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <design-time-attribute name='controlGetterMethod' value='getErrorscript' />
+        <property name='id' value='errorscript' />
+        <property name='value' value='console.log(&quot;******************ERROR MSG&quot;);' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='showDialogScript' />
+        <property name='value' value='Event.waitUntilLoaded(&#13;&#10;&#9;function()&#13;&#10;&#9;{&#13;&#10;&#9;&#9;saas_Steps_showDialog();&#13;&#10;&#9;}&#13;&#10;);&#13;&#10;' />
+      </control>
+    </control>
+  </control>
+</view>

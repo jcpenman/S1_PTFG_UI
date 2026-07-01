@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Search.WSD:TaskProviderSearchQuery" name="TaskProviderSearchQuery" package="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.taskprovidersearchquery" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/search/wsd/taskprovidersearchquery/TaskProviderSearchQuery.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.Search.WSD:TaskProviderSearchQuery?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.taskprovidersearchquery.ISTEPS_PT_UISearchWSD_TaskProviderSearchQuery_PortType"/>
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.taskprovidersearchquery.ITaskProviderSearchQuery_PortType">
+<wsclient managedBean="TaskProviderSearchQuery" operation="TaskProviderSearchQuery"/>
+</wsproxy>
+</webservice>
+<webservice authenticationMethod="-1" name="getAvailableCTSessionsDD_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.maintainct.wsd.getavailablectsessionsdd_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/maintainct/wsd/getavailablectsessionsdd_wsd/getAvailableCTSessionsDD_WSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.MaintainCT.WSD:getAvailableCTSessionsDD_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.maintainct.wsd.getavailablectsessionsdd_wsd.IgetAvailableCTSessionsDD_WSD_PortType">
+<wsclient managedBean="GetAvailableCTSessionsDD" operation="getAvailableCTSessionsDD"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\getavailablectsessionsdd_wsd\IgetAvailableCTSessionsDD_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\getavailablectsessionsdd_wsd\getAvailableCTSessionsDD_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\getavailablectsessionsdd_wsd\getAvailableCTSessionsDDResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\getavailablectsessionsdd_wsd\getAvailableCTSessionsDD.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\getavailablectsessionsdd_wsd\getAvailableCTSessionsDD_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Search.WSD:SimpleProviderSearchQuery_WSD" name="SimpleProviderSearchQuery_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.simpleprovidersearchquery_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/search/wsd/simpleprovidersearchquery_wsd/SimpleProviderSearchQuery_WSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.Search.WSD:SimpleProviderSearchQuery_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.simpleprovidersearchquery_wsd.ISimpleProviderSearchQuery_WSD_PortType">
+<wsclient managedBean="SimpleProviderSearchQuery" operation="SimpleProviderSearchQuery"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Search.WSD:TaskProviderSearchQuery_WSD" name="TaskProviderSearchQuery_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.taskprovidersearchquery_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/search/wsd/taskprovidersearchquery_wsd/TaskProviderSearchQuery_WSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.Search.WSD:TaskProviderSearchQuery_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.taskprovidersearchquery_wsd.ITaskProviderSearchQuery_WSD_PortType">
+<wsclient managedBean="TaskProviderSearchQuery" operation="TaskProviderSearchQuery"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Search.WSD:TaskLearnerSearchQuery_WSD" name="TaskLearnerSearchQuery_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.tasklearnersearchquery_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/search/wsd/tasklearnersearchquery_wsd/TaskLearnerSearchQuery_WSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.Search.WSD:TaskLearnerSearchQuery_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.tasklearnersearchquery_wsd.ITaskLearnerSearchQuery_WSD_PortType">
+<wsclient managedBean="TaskLearnerSearchQuery" operation="TaskLearnerSearchQuery"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.MaintainCL.WSD:getCourseLevels_WSD" name="getCourseLevels_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.maintaincl.wsd.getcourselevels_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/maintaincl/wsd/getcourselevels_wsd/getCourseLevels_WSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.MaintainCL.WSD:getCourseLevels_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.maintaincl.wsd.getcourselevels_wsd.IgetCourseLevels_WSD_PortType">
+<wsclient managedBean="GetCourseLevels" operation="getCourseLevels"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.MaintainQA.WSD:setQAUser_WSD" name="setQAUser_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.maintainqa.wsd.setqauser_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/maintainqa/wsd/setqauser_wsd/setQAUser_WSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.MaintainQA.WSD:setQAUser_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.maintainqa.wsd.setqauser_wsd.IsetQAUser_WSD_PortType">
+<wsclient managedBean="SetQAUser" operation="setQAUser"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.MaintainQA.WSD:MQA_WSD_RPC" name="MQA_WSD_RPC" package="com.webmethods.caf.is.wsclient.steps_pt_ui.maintainqa.wsd.mqa_wsd_rpc" password="{DES}nhQA+dkChfo=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="U205407" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/maintainqa/wsd/mqa_wsd_rpc/MQA_WSD_RPC.wsdl" wsdlURL="C:\Users\Neil\Desktop\MQA_WSD_RPC.wsdl">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.maintainqa.wsd.mqa_wsd_rpc.ISTEPS_PT_UIMaintainQAWSD_MQA_WSD_RPC_PortType">
+<wsclient managedBean="GetQAUser" operation="getQAUser"/>
+</wsproxy>
+</webservice>
+<webservice authenticationMethod="-1" name="setCourseTypes_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.maintainct.wsd.setcoursetypes_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/maintainct/wsd/setcoursetypes_wsd/setCourseTypes_WSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.MaintainCT.WSD:setCourseTypes_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.maintainct.wsd.setcoursetypes_wsd.IsetCourseTypes_WSD_PortType">
+<wsclient managedBean="SetCourseType" operation="setCourseType"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\setcoursetypes_wsd\IsetCourseTypes_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\setcoursetypes_wsd\setCourseTypes_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\setcoursetypes_wsd\setCourseTypeResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\setcoursetypes_wsd\setCourseType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\setcoursetypes_wsd\setCourseTypes_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Test.WSD:RPCLiteralTestWSD" name="RPCLiteralTestWSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.test.wsd.rpcliteraltestwsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/test/wsd/rpcliteraltestwsd/RPCLiteralTestWSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.Test.WSD:RPCLiteralTestWSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.test.wsd.rpcliteraltestwsd.ISTEPS_PT_UITestWSD_RPCLiteralTestWSD_PortType">
+<wsclient managedBean="RpcliteraltestWSC" operation="RPCLiteralTest"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Search.WSD:SimpleLearnerSearchQuery_WSD" name="SimpleLearnerSearchQuery_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.simplelearnersearchquery_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/search/wsd/simplelearnersearchquery_wsd/SimpleLearnerSearchQuery_WSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.Search.WSD:SimpleLearnerSearchQuery_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.simplelearnersearchquery_wsd.ISimpleLearnerSearchQuery_WSD_PortType">
+<wsclient managedBean="SimpleLearnerSearchQuery" operation="SimpleLearnerSearchQuery"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Search.WSD:SimpleProviderSearchQuery" name="SimpleProviderSearchQuery" package="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.simpleprovidersearchquery" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/search/wsd/simpleprovidersearchquery/SimpleProviderSearchQuery.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.Search.WSD:SimpleProviderSearchQuery?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.simpleprovidersearchquery.ISTEPS_PT_UISearchWSD_SimpleProviderSearchQuery_PortType">
+<wsclient managedBean="SimpleProviderSearchQuery" operation="SimpleProviderSearchQuery"/>
+</wsproxy>
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.simpleprovidersearchquery.ISimpleProviderSearchQuery_PortType"/>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://localhost:5555" name="getCourseTypes_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.maintainct.wsd.getcoursetypes_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/maintainct/wsd/getcoursetypes_wsd/getCourseTypes_WSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.MaintainCT.WSD:getCourseTypes_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.maintainct.wsd.getcoursetypes_wsd.IgetCourseTypes_WSD_PortType">
+<wsclient managedBean="GetCourseTypes" operation="getCourseTypes"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\getcoursetypes_wsd\IgetCourseTypes_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\getcoursetypes_wsd\getCourseTypes_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\getcoursetypes_wsd\CourseType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\getcoursetypes_wsd\getCourseTypes.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\getcoursetypes_wsd\getCourseTypesResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\maintainct\wsd\getcoursetypes_wsd\getCourseTypes_WSD.map</generatedfile>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.MaintainQA.WSD:getQAUsers_WSD" name="getQAUsers_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.maintainqa.wsd.getqausers_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/maintainqa/wsd/getqausers_wsd/getQAUsers_WSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.MaintainQA.WSD:getQAUsers_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.maintainqa.wsd.getqausers_wsd.IgetQAUsers_WSD_PortType">
+<wsclient managedBean="GetQAUsers" operation="getQAUsers"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.MaintainCL.WSD:setCourseLevel_WSD" name="setCourseLevel_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.maintaincl.wsd.setcourselevel_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/maintaincl/wsd/setcourselevel_wsd/setCourseLevel_WSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.MaintainCL.WSD:setCourseLevel_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.maintaincl.wsd.setcourselevel_wsd.IsetCourseLevel_WSD_PortType">
+<wsclient managedBean="SetCourseLevel" operation="setCourseLevel"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Search.WSD:TaskLearnerSearchQuery" name="TaskLearnerSearchQuery" package="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.tasklearnersearchquery" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/search/wsd/tasklearnersearchquery/TaskLearnerSearchQuery.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.Search.WSD:TaskLearnerSearchQuery?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.tasklearnersearchquery.ITaskLearnerSearchQuery_PortType"/>
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.tasklearnersearchquery.ISTEPS_PT_UISearchWSD_TaskLearnerSearchQuery_PortType">
+<wsclient managedBean="TaskLearnerSearchQuery" operation="TaskLearnerSearchQuery"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Test.WSD:RPCEncodedTest" name="RPCEncodedTest" package="com.webmethods.caf.is.wsclient.steps_pt_ui.test.wsd.rpcencodedtest" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/test/wsd/rpcencodedtest/RPCEncodedTest.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.Test.WSD:RPCEncodedTest?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.test.wsd.rpcencodedtest.ISTEPS_PT_UITestWSD_RPCEncodedTest_PortType">
+<wsclient managedBean="Rpcencodedtest" operation="RPCEncodedTest"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Test.WSD:RPCEncodedTestWSD" name="RPCEncodedTestWSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.test.wsd.rpcencodedtestwsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/test/wsd/rpcencodedtestwsd/RPCEncodedTestWSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.Test.WSD:RPCEncodedTestWSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.test.wsd.rpcencodedtestwsd.ISTEPS_PT_UITestWSD_RPCEncodedTestWSD_PortType">
+<wsclient managedBean="RpcencodedtestWSC" operation="RPCEncodedTest"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Test.WSD:DocumentTest" name="DocumentTest" package="com.webmethods.caf.is.wsclient.steps_pt_ui.test.wsd.documenttest" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/test/wsd/documenttest/DocumentTest.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.Test.WSD:DocumentTest?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.test.wsd.documenttest.ISTEPS_PT_UITestWSD_DocumentTest_PortType">
+<wsclient managedBean="DocumentTest" operation="DocumentTest"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Shared_Resources.WSD:requestLockDummy" name="requestLockDummy" package="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.requestlockdummy" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/shared_resources/wsd/requestlockdummy/requestLockDummy.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.Shared_Resources.WSD:requestLockDummy?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.shared_resources.wsd.requestlockdummy.ISTEPS_PT_UIShared_ResourcesWSD_requestLockDummy_PortType">
+<wsclient managedBean="RequestLockDummy" operation="requestLockDummy"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Search.WSD:SimpleLearnerSearchQuery" name="SimpleLearnerSearchQuery" package="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.simplelearnersearchquery" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/search/wsd/simplelearnersearchquery/SimpleLearnerSearchQuery.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.Search.WSD:SimpleLearnerSearchQuery?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.simplelearnersearchquery.ISimpleLearnerSearchQuery_PortType"/>
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.search.wsd.simplelearnersearchquery.ISTEPS_PT_UISearchWSD_SimpleLearnerSearchQuery_PortType">
+<wsclient managedBean="SimpleLearnerSearchQuery" operation="SimpleLearnerSearchQuery"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.MaintainCL.WSD:insertCourseLevel_WSD" name="insertCourseLevel_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.maintaincl.wsd.insertcourselevel_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/maintaincl/wsd/insertcourselevel_wsd/insertCourseLevel_WSD.wsdl" wsdlURL="http://localhost:5555/ws/STEPS_PT_UI.MaintainCL.WSD:insertCourseLevel_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.maintaincl.wsd.insertcourselevel_wsd.IinsertCourseLevel_WSD_PortType">
+<wsclient managedBean="InsertCourseLevel" operation="insertCourseLevel"/>
+</wsproxy>
+</webservice>
+</wsclients>

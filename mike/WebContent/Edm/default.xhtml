@@ -1,0 +1,1112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+	xmlns:caf_f="http://webmethods.com/jsf/caf/core"
+	xmlns:caf_h="http://webmethods.com/jsf/caf/html"
+	xmlns:h="http://xmlns.jcp.org/jsf/html"
+	xmlns:f="http://xmlns.jcp.org/jsf/core">
+<ui:composition>
+	
+	<caf_f:view pageManagedBean="EdmDefaultviewView" preferencesBean="Edm">
+		<caf_f:design-time-attribute name="portlet" value="edm"></caf_f:design-time-attribute>
+		<caf_f:design-time-attribute name="convertedFile" value="true"></caf_f:design-time-attribute>
+		<caf_h:form defaultFocus="_first" id="edmForm">
+			<caf_h:panelBlock id="blockPanel">
+				<caf_h:panelStaticRow id="errorhandling">
+					<caf_h:panelStaticCell width="90%" id="staticCell74">
+						<caf_h:scriptBlock id="script2"
+							value="function aeiou()&#10;{&#10;return false;&#10;}"></caf_h:scriptBlock>
+						<caf_h:scriptBlock rendered="false" id="script3"
+							value="document.body.attachEvent('oncontextmenu',aeiou);"></caf_h:scriptBlock>
+						<caf_h:includeStylesheet id="includeStylesheet"
+							value="../../../../../../../../../../wm_cafshared/ui/css/dialog_box.css"></caf_h:includeStylesheet>
+						<caf_h:includeScript id="includeScript"
+							value="../../../../../../../../../../wm_cafshared/ui/js/dialog_box.js"></caf_h:includeScript>
+					</caf_h:panelStaticCell>
+				</caf_h:panelStaticRow>
+				<h:inputHidden id="htmlInputText"
+					value="#{EdmDefaultviewView.edm.reference_id}"></h:inputHidden>
+				<caf_h:scriptBlock id="customclientscript"
+					value="#{EdmDefaultviewView.customClientScriptText}"></caf_h:scriptBlock>
+				<caf_h:dataAsyncTable
+					rowClasses="portlet-section-body,portlet-section-alternate"
+					id="edmtable"
+					value="#{EdmDefaultviewView.edmImageDocumentProvider}"
+					var="edmImageDocument" rows="15"
+					headerClass="portlet-section-subheader"
+					footerClass="portlet-section-footer"
+					selectedRowClass="portlet-section-selected" width="100%">
+					<caf_f:design-time-attribute name="rolledUp" value="false"></caf_f:design-time-attribute>
+					<f:facet name="caption"></f:facet>
+					<f:facet name="header"></f:facet>
+					<f:facet name="footer">
+						<caf_h:dataPrevNext id="prevNext">
+							<caf_h:panelBlock style="text-align:center;" id="blockPanel">
+								<caf_h:dataTotal id="dataTotal"></caf_h:dataTotal>
+							</caf_h:panelBlock>
+						</caf_h:dataPrevNext>
+					</f:facet>
+					<f:facet name="empty"></f:facet>
+					<caf_h:column id="column">
+						<f:facet name="header"></f:facet>
+						<f:facet name="footer"></f:facet>
+						<caf_h:dataSelectRowCheckbox multiple="false"
+							id="selectRowIndividualCheckbox"></caf_h:dataSelectRowCheckbox>
+					</caf_h:column>
+					<caf_h:column label="Scan_date"
+						sort="#{edmImageDocument.scan_date}" id="column1">
+						<f:facet name="header">
+							<caf_h:outputText id="htmlOutputText1" value="Scan Date"></caf_h:outputText>
+						</f:facet>
+						<f:facet name="footer"></f:facet>
+						<caf_h:outputText id="htmlOutputText"
+							value="#{edmImageDocument.scan_date}"></caf_h:outputText>
+					</caf_h:column>
+					<caf_h:column label="Document_type_code"
+						sort="#{edmImageDocument.document_type_code}" id="column2">
+						<f:facet name="header">
+							<caf_h:outputText id="htmlOutputText2" value="Document Type"></caf_h:outputText>
+						</f:facet>
+						<f:facet name="footer"></f:facet>
+						<caf_h:outputText id="Document_type_code"
+							value="#{edmImageDocument.document_type_code}"></caf_h:outputText>
+					</caf_h:column>
+					<caf_h:column label="Doc_id" sort="#{edmImageDocument.doc_id}"
+						id="column3">
+						<f:facet name="header">
+							<caf_h:outputText id="htmlOutputText3" value="Document Name"></caf_h:outputText>
+						</f:facet>
+						<f:facet name="footer"></f:facet>
+						<caf_h:outputText id="Doc_id" value="#{edmImageDocument.doc_id}"></caf_h:outputText>
+					</caf_h:column>
+					<caf_h:column label="Attachment_type_code"
+						sort="#{edmImageDocument.attachment_type_code}" id="column4">
+						<f:facet name="header">
+							<caf_h:outputText id="htmlOutputText4" value="File Type"></caf_h:outputText>
+						</f:facet>
+						<f:facet name="footer"></f:facet>
+						<caf_h:outputText id="Attachment_type_code"
+							value="#{edmImageDocument.attachment_type_code}"></caf_h:outputText>
+					</caf_h:column>
+					<caf_h:column label="Session_year"
+						sort="#{edmImageDocument.session_year}" id="column5">
+						<f:facet name="header">
+							<caf_h:outputText id="htmlOutputText5" value="Session"></caf_h:outputText>
+						</f:facet>
+						<f:facet name="footer"></f:facet>
+						<caf_h:outputText id="Session_year"
+							value="#{edmImageDocument.session_year}"></caf_h:outputText>
+					</caf_h:column>
+					<caf_h:column label="Viewed_doc"
+						sort="#{edmImageDocument.viewed_doc}" id="column6">
+						<f:facet name="header">
+							<caf_h:outputText id="htmlOutputText6" value="Viewed"></caf_h:outputText>
+						</f:facet>
+						<f:facet name="footer"></f:facet>
+						<caf_h:outputText id="Viewed_doc"
+							value="#{edmImageDocument.viewed_doc}"></caf_h:outputText>
+					</caf_h:column>
+					<caf_h:column label="Rescan_req"
+						sort="#{edmImageDocument.rescan_req}" id="column7">
+						<f:facet name="header">
+							<caf_h:outputText id="htmlOutputText7" value="Rescan Requested"></caf_h:outputText>
+						</f:facet>
+						<f:facet name="footer"></f:facet>
+						<caf_h:outputText id="Rescan_req"
+							value="#{edmImageDocument.rescan_req}"></caf_h:outputText>
+					</caf_h:column>
+					<caf_h:column label="Req_original"
+						sort="#{edmImageDocument.req_original}" id="column8">
+						<f:facet name="header">
+							<caf_h:outputText id="htmlOutputText8" value="Original Requested"></caf_h:outputText>
+						</f:facet>
+						<f:facet name="footer"></f:facet>
+						<caf_h:outputText id="Req_original"
+							value="#{edmImageDocument.req_original}"></caf_h:outputText>
+					</caf_h:column>
+					<caf_h:column label="Annot" sort="#{edmImageDocument.annot}"
+						id="column9">
+						<f:facet name="header">
+							<caf_h:outputText id="htmlOutputText10" value="Annot"></caf_h:outputText>
+						</f:facet>
+						<f:facet name="footer"></f:facet>
+						<caf_h:outputText id="htmlOutputText9"
+							value="#{edmImageDocument.annot}"></caf_h:outputText>
+					</caf_h:column>
+					<caf_h:columnHidden id="hiddenColumn">
+						<f:facet name="header"></f:facet>
+						<caf_h:outputText id="Object_id"
+							value="#{edmImageDocument.object_id}">
+							<caf_f:design-time-attribute name="rolledUp" value="false"></caf_f:design-time-attribute>
+						</caf_h:outputText>
+					</caf_h:columnHidden>
+					<caf_h:columnHidden id="hiddenColumn1">
+						<f:facet name="header"></f:facet>
+						<caf_h:outputText id="Batch_id"
+							value="#{edmImageDocument.batch_id}"></caf_h:outputText>
+					</caf_h:columnHidden>
+					<caf_h:columnHidden id="hiddenColumn2">
+						<f:facet name="header"></f:facet>
+						<caf_h:outputText id="Envelope_id"
+							value="#{edmImageDocument.envelope_id}"></caf_h:outputText>
+					</caf_h:columnHidden>
+					<caf_h:columnHidden id="hiddenColumn3">
+						<f:facet name="header"></f:facet>
+						<caf_h:outputText id="Document_type_count"
+							value="#{edmImageDocument.document_type_count}"></caf_h:outputText>
+					</caf_h:columnHidden>
+					<caf_h:columnHidden id="hiddenColumn4">
+						<f:facet name="header"></f:facet>
+						<caf_h:outputText id="Doc_code"
+							value="#{edmImageDocument.doc_code}"></caf_h:outputText>
+					</caf_h:columnHidden>
+					<caf_h:columnHidden id="hiddenColumn5">
+						<f:facet name="header"></f:facet>
+						<caf_h:outputText id="htmlOutputText11"
+							value="#{edmImageDocument.unique_id}"></caf_h:outputText>
+					</caf_h:columnHidden>
+				</caf_h:dataAsyncTable>
+				<caf_h:panelStaticRow id="staticRow12">
+					<caf_h:panelStaticCell id="staticCell">
+						<caf_h:outputButton disabled="true" id="viewdocumentbutton"
+							onclick="var selected = CAF.model('#{activePageBean.clientIds['selectedrequestrescan']}');&#10;var selectedval = selected.getValue();&#10;&#10;if(selectedval=='Y')&#10;{&#10;CAF.Dialog.alert('File not viewable until rescan is completed.');&#10;}&#10;else&#10;{&#10;CAF.model('#{activePageBean.clientIds['viewdocumenthiddencommand']}').go();&#10;}&#10;&#10;&#10;"
+							label="View This Document"></caf_h:outputButton>
+					</caf_h:panelStaticCell>
+				</caf_h:panelStaticRow>
+				<caf_h:panelStaticRow id="staticRow22">
+					<caf_f:design-time-attribute name="rolledUp" value="false"></caf_f:design-time-attribute>
+					<caf_h:panelStaticCell id="staticCell20">
+						<h:inputHidden id="selectedrowid"
+							value="#{EdmDefaultviewView.selectedRowId}"></h:inputHidden>
+						<h:inputHidden id="selectedobjectid"
+							value="#{EdmDefaultviewView.updateEDM.parameters.updateEDM.object_id_in}"></h:inputHidden>
+						<h:inputHidden id="selectedattachmenttypecode"
+							value="#{EdmDefaultviewView.selectedAttachmentTypeCode}"></h:inputHidden>
+						<h:inputHidden id="selecteddocumenttypecode"
+							value="#{EdmDefaultviewView.selectedDocumentTypeCode}"></h:inputHidden>
+						<h:inputHidden id="selectedsessionyear"
+							value="#{EdmDefaultviewView.selectedSessionYear}"></h:inputHidden>
+						<h:inputHidden id="selectedrequestrescan"
+							value="#{EdmDefaultviewView.selectedRequestRescan}"></h:inputHidden>
+						<h:inputHidden id="selectedrequestoriginal"
+							value="#{EdmDefaultviewView.selectedRequestOriginal}"></h:inputHidden>
+						<h:inputHidden id="selectedobjectidfordatastring"
+							value="#{EdmDefaultviewView.selectedObjectId}"></h:inputHidden>
+						<h:inputHidden id="selectedviewed"
+							value="#{EdmDefaultviewView.selectedViewed}"></h:inputHidden>
+						<h:inputHidden id="selecteddocid"
+							value="#{EdmDefaultviewView.selectedDocumentName}"></h:inputHidden>
+						<h:inputHidden id="selectedbatchid"
+							value="#{EdmDefaultviewView.selectedBatchId}"></h:inputHidden>
+						<h:inputHidden id="selectedenvelopeid"
+							value="#{EdmDefaultviewView.selectedEnvelopeId}"></h:inputHidden>
+						<h:inputHidden id="selecteddocumenttypecount"
+							value="#{EdmDefaultviewView.selectedDocumentTypeCount}"></h:inputHidden>
+						<h:inputHidden id="selecteddoccode"
+							value="#{EdmDefaultviewView.selectedDocCode}"></h:inputHidden>
+					</caf_h:panelStaticCell>
+					<caf_h:panelStaticCell id="staticCell3">
+						<caf_h:commandHidden action="#{EdmDefaultviewView.loadFileAction}"
+							id="viewdocumenthiddencommand"></caf_h:commandHidden>
+						<caf_h:asyncCommandHidden refresh="edmForm:editRecord"
+							action="#{EdmDefaultviewView.docTypeAction}"
+							id="getdoctypehiddencommand"></caf_h:asyncCommandHidden>
+					</caf_h:panelStaticCell>
+				</caf_h:panelStaticRow>
+				<caf_h:panelBlock id="securityrolebp2">
+					<caf_h:panelStaticRow id="staticRow637">
+						<caf_h:panelStaticCell id="staticCell1158">
+							<caf_h:oneWayToggleButton for="edmForm:attachNewFileModalDialog"
+								id="attachnewbutton" value="Attach A New File To EDM" way="show"></caf_h:oneWayToggleButton>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow">
+						<caf_h:panelStaticCell id="staticCell32">
+							<caf_h:outputButton disabled="false" id="editbutton"
+								onclick='CAF.model("#{activePageBean.clientIds["editRecord"]}").show();&#10;&#10;&#10;&#10;'
+								label="Edit" width="button3"></caf_h:outputButton>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell4">
+							<caf_h:outputButton disabled="true" id="associatebutton"
+								onclick="var selected = CAF.model('#{activePageBean.clientIds['selectedrequestrescan']}');&#10;var selectedval = selected.getValue();&#10;&#10;if(selectedval=='Y')&#10;{&#10;CAF.Dialog.alert('File not viewable until rescan is completed.');&#10;}&#10;else&#10;{&#10;CAF.model('#{activePageBean.clientIds['associateLearnerIdSearchModalDialog']}').toggle();&#10;var checkbox = CAF.model('#{activePageBean.clientIds['associatecheckbox']}');&#10;var button = CAF.model('#{activePageBean.clientIds['associatecontinuebutton']}');&#10;checkbox.setValue('');&#10;button.setDisabled('true');&#10;var param1 = CAF.model('#{activePageBean.clientIds['providersearchtext1input']}');&#10;param1.setValue('');&#10;var param2 = CAF.model('#{activePageBean.clientIds['learnersearchtext1input']}');&#10;param2.setValue('');&#10;var param3 = CAF.model('#{activePageBean.clientIds['learnersearchtext2input']}');&#10;param3.setValue('');&#10;var param4 = CAF.model('#{activePageBean.clientIds['searchtext1hi']}');&#10;param4.setValue('');&#10;var param5 = CAF.model('#{activePageBean.clientIds['searchtext2hi']}');&#10;param5.setValue('');&#10;var swapbox = CAF.model('#{activePageBean.clientIds['resultswapbox']}');&#10;swapbox.setValue('');&#10;var swapbox2 = CAF.model('#{activePageBean.clientIds['resultswapbox2']}');&#10;swapbox2.setValue('');&#10;var checkbox = CAF.model('#{activePageBean.clientIds['alllearnersselect']}');&#10;checkbox.setValue('');&#10;var flag = CAF.model('#{activePageBean.clientIds['learnerOrProviderListTypeFlag']}');&#10;flag.setValue('');&#10;var confirm = CAF.model('#{activePageBean.clientIds['confirmtext2']}');&#10;confirm.setValue('');&#10;}&#10;&#10;&#10;&#10;"
+								label="Associate"></caf_h:outputButton>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell1">
+							<caf_h:outputButton disabled="true" id="requestrescanbutton"
+								onclick="var reqrescan = CAF.model('#{activePageBean.clientIds['selectedrequestrescan']}');&#10;var reqrescanval = reqrescan.getValue();&#10;var reqorig = CAF.model('#{activePageBean.clientIds['selectedrequestoriginal']}');&#10;var reqorigval = reqorig.getValue();&#10;&#10;CAF.model('#{activePageBean.clientIds['requestRescanReason']}').setValue('');&#10;&#10;if(reqrescanval=='Y')&#10;{&#10;CAF.Dialog.alert('A request for rescan has already been made for this record.');&#10;}&#10;else if(reqorigval=='Y')&#10;{&#10;CAF.Dialog.alert('A request for an original has been made for this record. You cannot make a request for rescan until the original has been received');&#10;}&#10;else&#10;{&#10;CAF.model('#{activePageBean.clientIds['confirmReScan']}').toggle();&#10;}&#10;&#10;&#10;&#10;&#10;&#10;"
+								label="Request Rescan"></caf_h:outputButton>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell2">
+							<caf_h:outputButton disabled="true" id="requestoriginalbutton"
+								onclick="var reqorig = CAF.model('#{activePageBean.clientIds['selectedrequestoriginal']}');&#10;var reqorigval = reqorig.getValue();&#10;var reqrescan = CAF.model('#{activePageBean.clientIds['selectedrequestrescan']}');&#10;var reqrescanval = reqrescan.getValue();&#10;&#10;CAF.model('#{activePageBean.clientIds['requestOriginalReason']}').setValue('');&#10;&#10;if(reqorigval=='Y')&#10;{&#10;CAF.Dialog.alert('A request for the original document has already been made for this record.');&#10;}&#10;else if(reqrescanval=='Y')&#10;{&#10;CAF.Dialog.alert('A request for a rescan has been made for this record. You cannot make a request for the original until the rescan is complete');&#10;}&#10;else&#10;{&#10;CAF.model('#{activePageBean.clientIds['confirmRequestOriginal']}').toggle();&#10;}&#10;&#10;&#10;&#10;"
+								label="Request Original"></caf_h:outputButton>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+				</caf_h:panelBlock>
+				<caf_h:modalDialog progressFlashOnComplete="false" id="editRecord">
+					<caf_f:design-time-attribute name="rolledUp" value="true"></caf_f:design-time-attribute>
+					<f:facet name="title">
+						<caf_h:outputText id="htmlOutputText11"
+							value="Edit Attached Image Detail"></caf_h:outputText>
+					</f:facet>
+					<f:facet name="submit">
+						<caf_h:outputButton id="editedmrecordbutton"
+							onclick="var session = CAF.model('#{activePageBean.clientIds['editSessionYear']}');&#10;var sessionval = session.getValue();&#10;var sessionisnumber = 'true';&#10;var validationok = 'true';&#10;&#10;var i = 0;&#10;while(i&lt;sessionval.length)&#10;{&#10;	var character = sessionval.substr(i,1);&#10;	if(character != '0' &amp;&amp; character != '1' &amp;&amp; character != '2' &amp;&amp; character != '3' &amp;&amp; character != '4' &amp;&amp; character != '5' &amp;&amp; character != '6' &amp;&amp; character != '7' &amp;&amp; character != '8' &amp;&amp; character != '9')&#10;	{&#10;	sessionisnumber = 'false';&#10;	}&#10;	i++;&#10;}&#10;&#10;if(sessionisnumber == 'false')&#10;{&#10;alert('Session contains a non numeric character');&#10;validationok = 'false';&#10;}&#10;if(sessionval.length == 0)&#10;{&#10;alert('Session cannot be blank');&#10;validationok = 'false';&#10;}&#10;&#10;if(validationok == 'true')&#10;{&#10;CAF.model('#{activePageBean.clientIds['edithc']}').go();&#10;}"
+							label="Update"></caf_h:outputButton>
+					</f:facet>
+					<f:facet name="cancel">
+						<caf_h:outputButton id="oneWayToggleButton"
+							onclick="CAF.model('#{activePageBean.clientIds['editRecord']}').hide();"
+							label="Cancel"></caf_h:outputButton>
+					</f:facet>
+					<f:facet name="other"></f:facet>
+					<caf_h:panelStaticRow id="staticRow6">
+						<caf_h:panelStaticCell width="80%" id="staticCell37">
+							<caf_h:outputText id="htmlOutputText18"
+								value="The available fields to edit are SESSION_YEAR and DOCUMENT_TYPE_CODE. &#10;Please note that the available options for the document_type_code are dependant upon the attachment_type_code.&#10;The attachment_type_code is not editable."></caf_h:outputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow5">
+						<caf_h:panelStaticCell id="staticCell30" height="20px"></caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow2">
+						<caf_h:panelStaticCell width="20%" id="staticCell31">
+							<caf_h:outputText id="htmlOutputText13"
+								value="Attachment Type Code"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell45">
+							<caf_h:inputText readonly="true" disabled="true"
+								id="editAttachmentTypeCode" value="insert text here"
+								width="input20"></caf_h:inputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow3">
+						<caf_h:panelStaticCell width="20%" id="staticCell33">
+							<caf_h:outputText id="htmlOutputText14"
+								value="Document Type Code"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell34">
+							<caf_h:selectOneMenu enabledClass="enabled"
+								id="editDocumentTypeCode"
+								value="#{EdmDefaultviewView.updateEDM.parameters.updateEDM.document_type_code_in}"
+								disabledClass="disabled" width="input20">
+								<caf_f:selectItems id="selectItems2"
+									value="#{EdmDefaultviewView.documentTypeAndNameProvider}"></caf_f:selectItems>
+							</caf_h:selectOneMenu>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow4">
+						<caf_h:panelStaticCell width="20%" id="staticCell35">
+							<caf_h:outputText id="htmlOutputText15" value="Session"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell36">
+							<caf_h:inputText id="editSessionYear"
+								value="#{EdmDefaultviewView.updateEDM.parameters.updateEDM.session_year_in}"
+								maxlength="4" width="input20"></caf_h:inputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:commandHidden action="#{EdmDefaultviewView.updateEDM}"
+						id="edithc"></caf_h:commandHidden>
+				</caf_h:modalDialog>
+				<caf_h:scriptBlock id="script5"
+					value="CAF.model('#{activePageBean.clientIds['editRecord']}').addRefreshCompleteListener(&#10;  function(id) &#10;  {&#10;  //Populate the modal dialog fields using the hidden field values populated from the selected row&#10;var document_type_code = CAF.model('#{activePageBean.clientIds['selecteddocumenttypecode']}');&#10;var document_type_code_value = document_type_code.getValue();&#10;var edit_document_type_code = CAF.model('#{activePageBean.clientIds['editDocumentTypeCode']}');&#10;&#10;var i;&#10;for(i=0;i&lt;edit_document_type_code.size();i++)&#10;{&#10;var a = edit_document_type_code.get(i);&#10;var b = a.getValue();&#10;var c = a.getLabel();&#10;if(document_type_code_value == c)&#10;{&#10;edit_document_type_code.setSelected(a, true);&#10;}&#10;}&#10;&#10;var sessionyear = CAF.model('#{activePageBean.clientIds['editSessionYear']}');&#10;var session = CAF.model('#{activePageBean.clientIds['selectedsessionyear']}');&#10;var sessionval = session.getValue();&#10;sessionyear.setValue(sessionval);&#10;&#10;var attachmenttype = CAF.model('#{activePageBean.clientIds['editAttachmentTypeCode']}');&#10;var attachment = CAF.model('#{activePageBean.clientIds['selectedattachmenttypecode']}');&#10;var attachmentval = attachment.getValue();&#10;attachmenttype.setValue(attachmentval);&#10;});"></caf_h:scriptBlock>
+				<caf_h:modalDialog id="confirmReScan">
+					<caf_f:design-time-attribute name="rolledUp" value="true"></caf_f:design-time-attribute>
+					<f:facet name="title">
+						<caf_h:outputText id="htmlOutputText462"
+							value="Please confirm file rescan."></caf_h:outputText>
+					</f:facet>
+					<f:facet name="submit">
+						<caf_h:commandButton
+							action="#{EdmDefaultviewView.requestRescanDocument}"
+							id="confirmrescanmodalrescanbutton" value="Rescan"></caf_h:commandButton>
+					</f:facet>
+					<f:facet name="cancel">
+						<caf_h:oneWayToggleButton for="edmForm:confirmReScan"
+							id="confirmrescanmodalcancelbutton" value="Cancel" way="hide"></caf_h:oneWayToggleButton>
+					</f:facet>
+					<f:facet name="other"></f:facet>
+					<caf_h:panelStaticRow id="staticRow24">
+						<caf_h:panelStaticCell id="staticCell41">
+							<caf_h:outputText id="htmlOutputText16"
+								value="Rescan Reason (Optional)"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell42">
+							<caf_h:inputTextarea id="requestRescanReason"
+								value="#{EdmDefaultviewView.requestResanReason}" rows="5">
+								<f:validateLength maximum="900"></f:validateLength>
+							</caf_h:inputTextarea>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+				</caf_h:modalDialog>
+				<caf_h:modalDialog id="confirmRequestOriginal">
+					<caf_f:design-time-attribute name="rolledUp" value="true"></caf_f:design-time-attribute>
+					<f:facet name="title">
+						<caf_h:outputText id="htmlOutputText130"
+							value="Please confirm file request original."></caf_h:outputText>
+					</f:facet>
+					<f:facet name="submit">
+						<caf_h:commandButton
+							action="#{EdmDefaultviewView.requestOriginalDocument}"
+							id="confirmrequestoriginalmodalrequestbutton"
+							value="Request Original"></caf_h:commandButton>
+					</f:facet>
+					<f:facet name="cancel">
+						<caf_h:oneWayToggleButton for="edmForm:confirmRequestOriginal"
+							id="confirmrequestoriginalmodalcancelbutton" value="Cancel"
+							way="hide"></caf_h:oneWayToggleButton>
+					</f:facet>
+					<f:facet name="other"></f:facet>
+					<caf_h:panelStaticRow id="staticRow25">
+						<caf_h:panelStaticCell id="staticCell43">
+							<caf_h:outputText id="htmlOutputText20"
+								value="Request Original Reason (Optional)"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell44">
+							<caf_h:inputTextarea id="requestOriginalReason"
+								value="#{EdmDefaultviewView.requestOriginalReason}" rows="5">
+								<f:validateLength maximum="900"></f:validateLength>
+							</caf_h:inputTextarea>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+				</caf_h:modalDialog>
+				<caf_h:modalDialog id="attachNewFileModalDialog">
+					<caf_f:design-time-attribute name="rolledUp" value="false"></caf_f:design-time-attribute>
+					<f:facet name="title">
+						<caf_h:outputText id="htmlOutputText544"
+							value="Select the file to attach to EDM"></caf_h:outputText>
+					</f:facet>
+					<f:facet name="submit">
+						<caf_h:asyncCommandButton
+							action="#{EdmDefaultviewView.attachNewFile}" disabled="true"
+							id="commitAttachFile" value="Commit"
+							onclick="var file = CAF.model('#{activePageBean.clientIds['fileChoose']}');&#10;var fileString = new String(file);&#10;&#10;var fileName = new Array();&#10;fileName = fileString.split('.');&#10;var auxiliarName = CAF.model('#{activePageBean.clientIds['hiddenFileName']}');&#10;auxiliarName.setValue(fileName[0]);&#10;&#10;var auxiliarExt = CAF.model('#{activePageBean.clientIds['hiddenFileExt']}');&#10;auxiliarExt.setValue(fileName[1].toUpperCase());&#10;var selecteddoctype = CAF.model('#{activePageBean.clientIds['documenttypecodeselect']}');&#10;var auxiliarDocType = CAF.model('#{activePageBean.clientIds['hiddenDocType']}');&#10;&#10;auxiliarDocType.setValue(selecteddoctype.getValue());&#10;&#10;"
+							toggle="edmForm:attachNewFileModalDialog"></caf_h:asyncCommandButton>
+					</f:facet>
+					<f:facet name="cancel">
+						<caf_h:oneWayToggleButton for="edmForm:attachNewFileModalDialog"
+							id="oneWayToggleButton74" value="Cancel" way="hide"></caf_h:oneWayToggleButton>
+					</f:facet>
+					<f:facet name="other"></f:facet>
+					<h:inputHidden id="hiddenFileName"
+						value="#{EdmDefaultviewView.addDocEistream.parameters.addDocEistream.fileName}"></h:inputHidden>
+					<h:inputHidden id="hiddenFileExt"
+						value="#{EdmDefaultviewView.addDocEistream.parameters.addDocEistream.fileExtension}"></h:inputHidden>
+					<h:inputHidden id="hiddenDocType"
+						value="#{EdmDefaultviewView.insertEDM.parameters.insertEDM.document_type_code_in}"></h:inputHidden>
+					<caf_h:panelStaticRow id="staticRow119">
+						<caf_h:panelStaticCell id="staticCell324">
+							<caf_h:inputFile id="fileChoose"
+								value="#{EdmDefaultviewView.attachFileItem}"
+								onchange="var fileName = CAF.model('#{activePageBean.clientIds['fileChoose']}');&#10;&#10;var fileExt= new Array();&#10;var fileString = new String(fileName);&#10;&#10;fileExt=fileString.split('.'); &#10;var checkRange = fileExt[1].toLowerCase();&#10;&#10;filePath = new Array();&#10;filePath = fileString.split('\\');&#10;filePathCount = filePath.length;&#10;fileName2 = filePath[(filePathCount -1)];&#10;fileName2Split = new Array();&#10;fileName2Split = fileName2.split('.');&#10;&#10;var doctypeselect = CAF.model('#{activePageBean.clientIds['documenttypecodeselect']}');&#10;&#10;if(fileName2Split[0].length &gt; 40) {&#10;	CAF.Dialog.alert('The filename : '+fileName2Split[0]+' , is too long. It contains '+fileName2Split[0].length+' characters. Maximum allowed is 40');&#10;} else {&#10;	if(checkRange=='doc' || checkRange=='xls' || checkRange=='msg' || checkRange=='docx' || checkRange=='xlsx') {&#10;		if(checkRange=='doc' || checkRange=='docx') {&#10;			doctypeselect.remove('dummyvalue');&#10;			doctypeselect.remove('INC_EMAIL');&#10;			doctypeselect.remove('OUT_EMAIL');&#10;			doctypeselect.remove('INC_EXCEL');&#10;			doctypeselect.remove('OUT_EXCEL');&#10;			doctypeselect.setDisabled(false);&#10;		}&#10;		if(checkRange=='xls' || checkRange=='xlsx') {&#10;			doctypeselect.remove('dummyvalue');&#10;			doctypeselect.remove('INC_EMAIL');&#10;			doctypeselect.remove('OUT_EMAIL');&#10;			doctypeselect.remove('INC_WORD');&#10;			doctypeselect.remove('OUT_WORD');&#10;			doctypeselect.setDisabled(false);&#10;		}&#10;		if(checkRange=='msg')	{&#10;			doctypeselect.remove('dummyvalue');&#10;			doctypeselect.remove('INC_WORD');&#10;			doctypeselect.remove('OUT_WORD');&#10;			doctypeselect.remove('INC_EXCEL');&#10;			doctypeselect.remove('OUT_EXCEL');&#10;			doctypeselect.setDisabled(false);&#10;		}&#10;	&#10;	} else {&#10;		CAF.Dialog.alert('Only files of type .doc/.docx (Word), .xls/xlsx (Excel) and .msg (Email Messages) are accepted.');&#10;	} &#10;}&#10;&#10;&#10;&#10;"
+								width="%com.webmethods.caf.faces.input.File.properties.width.suggested-value"></caf_h:inputFile>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell width="50px" style="opacity:0;"
+							id="staticCell325">
+							<caf_h:outputText id="edmClientPath"
+								value="#{EdmDefaultviewView.getEDMConfigData.result.edmConfigDataDoc.edm_client_path}"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell width="10px" style="opacity:0;"
+							id="staticCell328">
+							<caf_h:outputText id="userPrincipal"
+								value="#{facesContext.externalContext.userPrincipal.name}"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell327">
+							<caf_h:selectOneMenu useClientSideValidation="false"
+								enabledClass="enabled" disabled="true"
+								id="documenttypecodeselect"
+								onchange="var commitAttachButton = CAF.model('#{activePageBean.clientIds['commitAttachFile']}');&#10;commitAttachButton.setDisabled(false);&#10;"
+								immediate="true" disabledClass="disabled" readonly="false">
+								<caf_f:design-time-attribute name="controlGetterMethod"
+									value="getDocumenttypecodeselect"></caf_f:design-time-attribute>
+								<caf_f:selectItem itemValue="dummyvalue" id="selectItem6"
+									itemLabel="Document Type Selection"></caf_f:selectItem>
+								<caf_f:selectItem itemValue="INC_EMAIL" id="selectItem"
+									itemLabel="Incoming E-mail"></caf_f:selectItem>
+								<caf_f:selectItem itemValue="OUT_EMAIL" id="selectItem2"
+									itemLabel="Outgoing E-mail"></caf_f:selectItem>
+								<caf_f:selectItem itemValue="INC_WORD" id="selectItem1"
+									itemLabel="Incoming Document"></caf_f:selectItem>
+								<caf_f:selectItem itemValue="OUT_WORD" id="selectItem3"
+									itemLabel="Outgoing Document"></caf_f:selectItem>
+								<caf_f:selectItem itemValue="INC_EXCEL" id="selectItem4"
+									itemLabel="Incoming Excel"></caf_f:selectItem>
+								<caf_f:selectItem itemValue="OUT_EXCEL" id="selectItem5"
+									itemLabel="Outgoing Excel"></caf_f:selectItem>
+							</caf_h:selectOneMenu>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+				</caf_h:modalDialog>
+				<caf_h:modalDialog id="associateModalDialog">
+					<caf_f:design-time-attribute name="rolledUp" value="false"></caf_f:design-time-attribute>
+					<f:facet name="title">
+						<caf_h:outputText id="htmlOutputText" value="Associate Image"></caf_h:outputText>
+					</f:facet>
+					<f:facet name="submit">
+						<caf_h:outputButton disabled="true" id="associatecontinuebutton"
+							onclick="var selected = CAF.model('#{activePageBean.clientIds['associatecheckbox']}').getValue();&#10;var selectedflag = CAF.model('#{activePageBean.clientIds['learnerOrProviderListTypeFlag']}');&#10;selectedflag.setValue(selected);&#10;if(selected == 'L')&#10;{&#10;CAF.model('#{activePageBean.clientIds['associateModalDialog']}').setVisible (false);  &#10;CAF.model('#{activePageBean.clientIds['learnersearchmd']}').setVisible (true); &#10;CAF.model('#{activePageBean.clientIds['typeidentifier']}').setValue('Learner List'); &#10;}&#10;else&#10;{&#10;CAF.model('#{activePageBean.clientIds['associateModalDialog']}').setVisible (false);  &#10;CAF.model('#{activePageBean.clientIds['providersearchmd']}').setVisible (true); &#10;CAF.model('#{activePageBean.clientIds['typeidentifier']}').setValue('Provider List'); &#10;}"
+							label="Continue"></caf_h:outputButton>
+					</f:facet>
+					<f:facet name="cancel">
+						<caf_h:oneWayToggleButton for="edmForm:associateModalDialog"
+							id="associatecancelbutton" value="Cancel" way="hide"></caf_h:oneWayToggleButton>
+					</f:facet>
+					<f:facet name="other"></f:facet>
+					<caf_h:panelStaticRow id="staticRow13">
+						<caf_h:panelStaticCell width="95%" id="staticCell6">
+							<caf_h:outputText id="htmlOutputText2"
+								value='Select the associate option you require. Associate to an individual Learner , and individual Learning Provider or associate the document to all Learners belonging to an individual Learning Provider. To select all learners associated with a Provider, tick the "Provider" option.'></caf_h:outputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow1">
+						<caf_h:panelStaticCell id="staticCell5">
+							<caf_h:selectOneRadio enabledClass="enabled"
+								id="associatecheckbox" disabledClass="disabled">
+								<caf_f:design-time-attribute name="controlGetterMethod"
+									value="getAssociatecheckbox"></caf_f:design-time-attribute>
+								<caf_f:selectItem itemValue="L" id="learnerassociate"
+									itemLabel="Learner(s)"></caf_f:selectItem>
+								<caf_f:selectItem itemValue="P" id="providerassociate"
+									itemLabel="Provider(s)"></caf_f:selectItem>
+							</caf_h:selectOneRadio>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:scriptCustom
+						code="var flag = CAF.model('#{activePageBean.clientIds['learnerOrProviderListTypeFlag']}');&#10;var checkbox = CAF.model('#{activePageBean.clientIds['associatecheckbox']}');&#10;var button = CAF.model('#{activePageBean.clientIds['associatecontinuebutton']}');&#10;flag.setValue('');&#10;checkbox.setValue('');&#10;button.setDisabled('true');&#10;"
+						for="edmForm:associatecancelbutton" id="customClientScript1"
+						event="onclick"></caf_h:scriptCustom>
+					<caf_h:scriptCustom
+						code="var selected = CAF.model('#{activePageBean.clientIds['associatecheckbox']}');&#10;var button = CAF.model('#{activePageBean.clientIds['associatecontinuebutton']}');&#10;var alllearnersselect = CAF.model('#{activePageBean.clientIds['alllearnersselectrow']}');&#10;if(selected.getValue() != '')&#10;{&#10;button.setDisabled(false);&#10;}&#10;if(selected.getValue() == 'L')&#10;{&#10;alllearnersselect.setVisible(false);&#10;}&#10;else&#10;{&#10;alllearnersselect.setVisible(true);&#10;}"
+						for="edmForm:associatecheckbox" id="customClientScript2"
+						event="onValueChange"></caf_h:scriptCustom>
+				</caf_h:modalDialog>
+				<caf_h:modalDialog id="learnersearchmd">
+					<caf_f:design-time-attribute name="rolledUp" value="false"></caf_f:design-time-attribute>
+					<f:facet name="title">
+						<caf_h:outputText id="htmlOutputText5" value="Learner Search"></caf_h:outputText>
+					</f:facet>
+					<f:facet name="submit">
+						<caf_h:asyncCommandButton
+							action="#{EdmDefaultviewView.learnerOrProviderListAction}"
+							id="button3" value="Search"
+							onclick="var param1 = CAF.model('#{activePageBean.clientIds['learnersearchtext1input']}').getValue();&#10;var param2 = CAF.model('#{activePageBean.clientIds['learnersearchtext2input']}').getValue();&#10;var input1 =  CAF.model('#{activePageBean.clientIds['searchtext1hi']}');&#10;var input2 =  CAF.model('#{activePageBean.clientIds['searchtext2hi']}');&#10;var cont2 = CAF.model('#{activePageBean.clientIds['alllearnerscontinue']}');&#10;input1.setValue(param1);&#10;input2.setValue(param2);&#10;CAF.model('#{activePageBean.clientIds['learnersearchmd']}').setVisible (false); &#10;cont2.setVisible(false);&#10;CAF.model('#{activePageBean.clientIds['searchresultmd']}').setVisible(true); "
+							refresh="edmForm:staticCell9"></caf_h:asyncCommandButton>
+					</f:facet>
+					<f:facet name="cancel">
+						<caf_h:oneWayToggleButton for="edmForm:learnersearchmd"
+							id="associatecancelbutton2" value="Cancel"></caf_h:oneWayToggleButton>
+					</f:facet>
+					<f:facet name="other">
+						<caf_h:outputButton id="htmlButton"
+							onclick="var param1 = CAF.model('#{activePageBean.clientIds['learnersearchtext1input']}');&#10;var param2 = CAF.model('#{activePageBean.clientIds['learnersearchtext2input']}');&#10;param1.setValue('');&#10;param2.setValue('');&#10;CAF.model('#{activePageBean.clientIds['learnersearchmd']}').setVisible (false); &#10;CAF.model('#{activePageBean.clientIds['associateModalDialog']}').setVisible(true); "
+							label="Back"></caf_h:outputButton>
+					</f:facet>
+					<caf_h:panelStaticRow id="staticRow15">
+						<caf_h:panelStaticCell id="staticCell14">
+							<caf_h:outputText id="htmlOutputText6" value="Forename"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell19">
+							<caf_h:inputText id="learnersearchtext1input" width="input20">
+								<caf_f:design-time-attribute name="controlGetterMethod"
+									value="getLearnersearchtext1input"></caf_f:design-time-attribute>
+							</caf_h:inputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow17">
+						<caf_h:panelStaticCell id="staticCell16">
+							<caf_h:outputText id="htmlOutputText7" value="Surname"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell18">
+							<caf_h:inputText id="learnersearchtext2input" width="input20">
+								<caf_f:design-time-attribute name="controlGetterMethod"
+									value="getLearnersearchtext2input"></caf_f:design-time-attribute>
+							</caf_h:inputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:scriptCustom
+						code="var flag = CAF.model('#{activePageBean.clientIds['learnerOrProviderListTypeFlag']}');&#10;var checkbox = CAF.model('#{activePageBean.clientIds['associatecheckbox']}');&#10;var button = CAF.model('#{activePageBean.clientIds['associatecontinuebutton']}');&#10;flag.setValue('');&#10;checkbox.setValue('');&#10;button.setDisabled('true');&#10;var param1 = CAF.model('#{activePageBean.clientIds['learnersearchtext1input']}');&#10;param1.setValue('');&#10;var param2 = CAF.model('#{activePageBean.clientIds['learnersearchtext2input']}');&#10;param2.setValue('');&#10;"
+						for="edmForm:associatecancelbutton2" id="customClientScript3"
+						event="onclick"></caf_h:scriptCustom>
+				</caf_h:modalDialog>
+				<caf_h:modalDialog id="providersearchmd">
+					<caf_f:design-time-attribute name="rolledUp" value="false"></caf_f:design-time-attribute>
+					<f:facet name="title">
+						<caf_h:outputText id="htmlOutputText8" value="Provider Search"></caf_h:outputText>
+					</f:facet>
+					<f:facet name="submit">
+						<caf_h:asyncCommandButton
+							action="#{EdmDefaultviewView.learnerOrProviderListAction}"
+							id="button4" value="Search"
+							onclick="var param1 = CAF.model('#{activePageBean.clientIds['providersearchtext1input']}').getValue();&#10;var input1 =  CAF.model('#{activePageBean.clientIds['searchtext1hi']}');&#10;var input2 =  CAF.model('#{activePageBean.clientIds['searchtext2hi']}');&#10;var cont2 = CAF.model('#{activePageBean.clientIds['alllearnerscontinue']}');&#10;input1.setValue(param1);&#10;input2.setValue('');&#10;CAF.model('#{activePageBean.clientIds['providersearchmd']}').setVisible (false); &#10;cont2.setVisible(false);&#10;CAF.model('#{activePageBean.clientIds['searchresultmd']}').setVisible(true); "
+							refresh="edmForm:staticCell9"></caf_h:asyncCommandButton>
+					</f:facet>
+					<f:facet name="cancel">
+						<caf_h:oneWayToggleButton for="edmForm:providersearchmd"
+							id="associatecancelbutton3" value="Cancel"></caf_h:oneWayToggleButton>
+					</f:facet>
+					<f:facet name="other">
+						<caf_h:outputButton id="htmlButton1"
+							onclick="var param1 = CAF.model('#{activePageBean.clientIds['providersearchtext1input']}');&#10;param1.setValue('');&#10;CAF.model('#{activePageBean.clientIds['providersearchmd']}').setVisible (false); &#10;CAF.model('#{activePageBean.clientIds['associateModalDialog']}').setVisible(true); "
+							label="Back"></caf_h:outputButton>
+					</f:facet>
+					<caf_h:panelStaticRow id="staticRow10">
+						<caf_h:panelStaticCell id="staticCell10">
+							<caf_h:outputText id="htmlOutputText3" value="Provider Name"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell11">
+							<caf_h:inputText id="providersearchtext1input" width="input20">
+								<caf_f:design-time-attribute name="controlGetterMethod"
+									value="getProvidersearchtext1input"></caf_f:design-time-attribute>
+							</caf_h:inputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:scriptCustom
+						code="var flag = CAF.model('#{activePageBean.clientIds['learnerOrProviderListTypeFlag']}');&#10;var checkbox = CAF.model('#{activePageBean.clientIds['associatecheckbox']}');&#10;var button = CAF.model('#{activePageBean.clientIds['associatecontinuebutton']}');&#10;flag.setValue('');&#10;checkbox.setValue('');&#10;button.setDisabled('true');&#10;var param1 = CAF.model('#{activePageBean.clientIds['providersearchtext1input']}');&#10;param1.setValue('');&#10;"
+						for="edmForm:associatecancelbutton3" id="customClientScript4"
+						event="onclick"></caf_h:scriptCustom>
+				</caf_h:modalDialog>
+				<caf_h:modalDialog id="searchresultmd">
+					<caf_f:design-time-attribute name="rolledUp" value="false"></caf_f:design-time-attribute>
+					<f:facet name="title">
+						<caf_h:outputText id="htmlOutputText9" value="Search Results"></caf_h:outputText>
+					</f:facet>
+					<f:facet name="submit"></f:facet>
+					<f:facet name="cancel"></f:facet>
+					<f:facet name="other"></f:facet>
+					<caf_h:panelStaticRow id="staticRow8">
+						<caf_h:panelStaticCell id="staticCell8" height="40px">
+							<caf_h:outputText style="font-size: 18px;" id="typeidentifier"
+								value="Provider List"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow9">
+						<caf_h:panelStaticCell width="100%" id="staticCell9">
+							<caf_h:inputSwapBox id="resultswapbox" size="10"
+								style="width: 100%;">
+								<caf_f:design-time-attribute name="controlGetterMethod"
+									value="getResultswapbox"></caf_f:design-time-attribute>
+								<caf_f:selectItems id="selectItems"
+									value="#{EdmDefaultviewView.learnerOrProviderListProvider}"></caf_f:selectItems>
+							</caf_h:inputSwapBox>
+							<caf_h:panelStaticRow id="staticRow23">
+								<caf_h:panelStaticCell id="staticCell40" height="40px"></caf_h:panelStaticCell>
+							</caf_h:panelStaticRow>
+							<caf_h:scriptCustom
+								code="var swapbox = CAF.model('#{activePageBean.clientIds['resultswapbox']}');&#10;var swapboxvalue = swapbox.getValue();&#10;var checkbox = CAF.model('#{activePageBean.clientIds['alllearnersselect']}');&#10;&#10;var cont1 = CAF.model('#{activePageBean.clientIds['standardcontinue']}');&#10;var cont2 = CAF.model('#{activePageBean.clientIds['alllearnerscontinue']}');&#10;&#10;if(swapboxvalue.size() == 0)&#10;{&#10;    cont1.setDisabled(true);&#10;    cont2.setDisabled(true);&#10;}&#10;else if(swapboxvalue.size() == 1)&#10;{&#10;	checkbox.setDisabled(false);&#10;	cont1.setDisabled(false);&#10;	cont2.setDisabled(false);&#10;}&#10;else&#10;{&#10;	if(swapboxvalue.size() &gt; 1 &amp;&amp; checkbox.getValue() == 'true')&#10;	{&#10;		checkbox.setValue('');&#10;		alert('You may only select the 'associate with all learnes for provider' checkbox when you have a single provider selected');&#10;	}&#10;	checkbox.setDisabled(true);&#10;	cont1.setDisabled(false);&#10;	cont2.setDisabled(false);&#10;	cont1.setVisible(true);&#10;	cont2.setVisible(false);&#10;}&#10;"
+								for="edmForm:resultswapbox" id="customClientScript"
+								event="onValueChange"></caf_h:scriptCustom>
+							<h:inputHidden id="alllearnersproviderid"
+								value="#{EdmDefaultviewView.getAllLearnersForAProvider.parameters.getAllLearnersForAProvider.provider_id_in}"></h:inputHidden>
+							<caf_h:scriptCustom
+								code="var checkbox = CAF.model('#{activePageBean.clientIds['associatecheckbox']}');&#10;var button = CAF.model('#{activePageBean.clientIds['associatecontinuebutton']}');&#10;checkbox.setValue('');&#10;button.setDisabled('true');&#10;var param1 = CAF.model('#{activePageBean.clientIds['providersearchtext1input']}');&#10;param1.setValue('');&#10;var param2 = CAF.model('#{activePageBean.clientIds['learnersearchtext1input']}');&#10;param2.setValue('');&#10;var param3 = CAF.model('#{activePageBean.clientIds['learnersearchtext2input']}');&#10;param3.setValue('');&#10;var param4 = CAF.model('#{activePageBean.clientIds['searchtext1hi']}');&#10;param4.setValue('');&#10;var param5 = CAF.model('#{activePageBean.clientIds['searchtext2hi']}');&#10;param5.setValue('');&#10;var swapbox = CAF.model('#{activePageBean.clientIds['resultswapbox']}');&#10;swapbox.setValue('');&#10;var checkbox = CAF.model('#{activePageBean.clientIds['alllearnersselect']}');&#10;checkbox.setValue('');&#10;var flag = CAF.model('#{activePageBean.clientIds['learnerOrProviderListTypeFlag']}');&#10;flag.setValue('');"
+								for="edmForm:associatecancelbutton4" id="customClientScript20"
+								event="onclick"></caf_h:scriptCustom>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="alllearnersselectrow">
+						<caf_h:panelStaticCell id="staticCell39">
+							<caf_h:selectBooleanCheckbox disabled="true"
+								id="alllearnersselect"
+								onclick="var cont1 = CAF.model('#{activePageBean.clientIds['standardcontinue']}');&#10;var cont2 = CAF.model('#{activePageBean.clientIds['alllearnerscontinue']}');&#10;var checkbox = CAF.model('#{activePageBean.clientIds['alllearnersselect']}');&#10;var selected = checkbox.getValue();&#10;if(selected == 'true')&#10;{&#10;cont1.setVisible(false);&#10;cont2.setVisible(true);&#10;}&#10;else&#10;{&#10;cont1.setVisible(true);&#10;cont2.setVisible(false);&#10;}&#10;"
+								label="Associate the image record with all learners currently linked to the selected Provider.">
+								<caf_f:design-time-attribute name="controlGetterMethod"
+									value="getAlllearnersselect"></caf_f:design-time-attribute>
+							</caf_h:selectBooleanCheckbox>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow11">
+						<caf_h:panelStaticCell id="staticCell12">
+							<caf_h:outputButton id="htmlButton2"
+								onclick="var swapbox = CAF.model('#{activePageBean.clientIds['resultswapbox']}');&#10;swapbox.setValue('');&#10;var checkbox = CAF.model('#{activePageBean.clientIds['alllearnersselect']}');&#10;checkbox.setValue('');&#10;var flag = CAF.model('#{activePageBean.clientIds['learnerOrProviderListTypeFlag']}');&#10;&#10;if(flag.getValue() == 'L')&#10;{&#10;CAF.model('#{activePageBean.clientIds['searchresultmd']}').setVisible(false);&#10;CAF.model('#{activePageBean.clientIds['learnersearchmd']}').setVisible(true);&#10;}&#10;else&#10;{&#10;CAF.model('#{activePageBean.clientIds['searchresultmd']}').setVisible(false);&#10;CAF.model('#{activePageBean.clientIds['providersearchmd']}').setVisible(true);&#10;}"
+								label="Back"></caf_h:outputButton>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell13">
+							<caf_h:asyncCommandButton
+								action="#{EdmDefaultviewView.allLearnersForProviderAction}"
+								disabled="true" id="alllearnerscontinue" value="Continue"
+								onclick="var swapbox = CAF.model('#{activePageBean.clientIds['resultswapbox']}'); &#10;var param = CAF.model('#{activePageBean.clientIds['alllearnersproviderid']}'); &#10;param.setValue(swapbox.getValue());&#10;CAF.model('#{activePageBean.clientIds['searchresultmd']}').setVisible(false); &#10;CAF.model('#{activePageBean.clientIds['alllearnersmd']}').setVisible (true); &#10;"
+								refresh="edmForm:alllearnersmd"></caf_h:asyncCommandButton>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell15">
+							<caf_h:outputButton disabled="true" id="standardcontinue"
+								onclick="var associateinput = CAF.model('#{activePageBean.clientIds['associateinputarray']}');&#10;var swapbox = CAF.model('#{activePageBean.clientIds['resultswapbox']}');&#10;associateinput.setValue(swapbox.getValue());&#10;var searchmd = CAF.model('#{activePageBean.clientIds['searchresultmd']}');&#10;var confirmationmd = CAF.model('#{activePageBean.clientIds['confirmationmd']}');&#10;var docname = CAF.model('#{activePageBean.clientIds['selecteddocumenttypecode']}');&#10;var doctype = CAF.model('#{activePageBean.clientIds['selectedattachmenttypecode']}');&#10;var docnameconfirm = CAF.model('#{activePageBean.clientIds['docname']}');&#10;var doctypeconfirm = CAF.model('#{activePageBean.clientIds['doctype']}');&#10;docnameconfirm.setValue(docname.getValue());&#10;doctypeconfirm.setValue(doctype.getValue());&#10;var confirmtext = CAF.model('#{activePageBean.clientIds['confirmationtext']}');&#10;var flag = CAF.model('#{activePageBean.clientIds['learnerOrProviderListTypeFlag']}');&#10;if(flag.getValue() == 'L')&#10;{&#10;confirmtext.setValue(swapbox.getValue().size()+' Learners');&#10;}&#10;else&#10;{&#10;confirmtext.setValue(swapbox.getValue().size()+' Providers');&#10;}&#10;var confirmtext2 = CAF.model('#{activePageBean.clientIds['confirmtext2']}');&#10;&#10;var selected = swapbox.selected();&#10;var counter =0;&#10;while(counter &lt; selected.size())&#10;{&#10;	for (i=0; i&lt;swapbox.size();i++) {&#10;		if (swapbox.get(i) == selected[counter].toString()) {&#10;			confirmtext2.setValue(confirmtext2.getValue()+swapbox.get(i).getLabel() +'\n');&#10;			break;&#10;		}&#10;	}&#10;	counter = counter+1;&#10;}&#10;searchmd.setVisible(false);&#10;confirmationmd.setVisible(true);&#10;"
+								label="Continue"></caf_h:outputButton>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell17">
+							<caf_h:oneWayToggleButton for="edmForm:searchresultmd"
+								id="associatecancelbutton4" value="Cancel" way="hide"></caf_h:oneWayToggleButton>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+				</caf_h:modalDialog>
+				<caf_h:modalDialog id="alllearnersmd">
+					<caf_f:design-time-attribute name="rolledUp" value="false"></caf_f:design-time-attribute>
+					<f:facet name="title">
+						<caf_h:outputText id="htmlOutputText10"
+							value="Associate With All Learners For Provider"></caf_h:outputText>
+					</f:facet>
+					<f:facet name="submit">
+						<caf_h:outputButton
+							disabled="#{EdmDefaultviewView.getAllLearnersForAProvider.result.row_count == 0}"
+							id="button"
+							onclick="var associateinput = CAF.model('#{activePageBean.clientIds['associateinputarray']}');&#10;var swapbox2 = CAF.model('#{activePageBean.clientIds['resultswapbox2']}');&#10;associateinput.setValue(swapbox2.getValue());&#10;var alllearnersmd = CAF.model('#{activePageBean.clientIds['alllearnersmd']}');&#10;var confirmationmd = CAF.model('#{activePageBean.clientIds['confirmationmd']}');&#10;&#10;var docname = CAF.model('#{activePageBean.clientIds['selecteddocumenttypecode']}');&#10;var doctype = CAF.model('#{activePageBean.clientIds['selectedattachmenttypecode']}');&#10;var docnameconfirm = CAF.model('#{activePageBean.clientIds['docname']}');&#10;var doctypeconfirm = CAF.model('#{activePageBean.clientIds['doctype']}');&#10;docnameconfirm.setValue(docname.getValue());&#10;doctypeconfirm.setValue(doctype.getValue());&#10;&#10;&#10;&#10;var selected2 = swapbox2.selected();&#10;var swapbox = CAF.model('#{activePageBean.clientIds['resultswapbox']}');&#10;var swapboxselected = swapbox.selected();&#10;var confirmtext = CAF.model('#{activePageBean.clientIds['confirmationtext']}');&#10;confirmtext.setValue(selected2.size()+' Learner(s) for learning provider : '+swapboxselected[0].getLabel().toString());&#10;var confirmtext2 = CAF.model('#{activePageBean.clientIds['confirmtext2']}');&#10;&#10;&#10;var counter =0;&#10;while(counter &lt; selected2.size())&#10;{&#10;confirmtext2.setValue(confirmtext2.getValue()+selected2[counter].getLabel().toString()+'\n ');&#10;counter = counter+1;&#10;}&#10;alllearnersmd.setVisible(false);&#10;confirmationmd.setVisible(true);&#10;"
+							label="Continue"></caf_h:outputButton>
+					</f:facet>
+					<f:facet name="cancel">
+						<caf_h:oneWayToggleButton for="edmForm:alllearnersmd"
+							id="associatecancelbutton5" value="Cancel" way="hide"></caf_h:oneWayToggleButton>
+					</f:facet>
+					<f:facet name="other">
+						<caf_h:outputButton id="htmlButton3"
+							onclick="var swapbox2 = CAF.model('#{activePageBean.clientIds['resultswapbox2']}');&#10;swapbox2.setValue('');&#10;CAF.model('#{activePageBean.clientIds['alllearnersmd']}').setVisible(false);&#10;CAF.model('#{activePageBean.clientIds['searchresultmd']}').setVisible(true);"
+							label="Back"></caf_h:outputButton>
+					</f:facet>
+					<caf_h:inputSwapBox id="resultswapbox2">
+						<caf_f:design-time-attribute name="controlGetterMethod"
+							value="getResultswapbox2"></caf_f:design-time-attribute>
+						<caf_f:selectItems id="selectItems1"
+							value="#{EdmDefaultviewView.getAllLearnersForProviderProvider}"></caf_f:selectItems>
+					</caf_h:inputSwapBox>
+					<caf_h:outputText id="htmlOutputText12"
+						value="#{EdmDefaultviewView.getAllLearnersForAProvider.result.row_count} Learners have been found for this provider"></caf_h:outputText>
+					<caf_h:scriptCustom
+						code="var checkbox = CAF.model('#{activePageBean.clientIds['associatecheckbox']}');&#10;var button = CAF.model('#{activePageBean.clientIds['associatecontinuebutton']}');&#10;checkbox.setValue('');&#10;button.setDisabled('true');&#10;var param1 = CAF.model('#{activePageBean.clientIds['providersearchtext1input']}');&#10;param1.setValue('');&#10;var param2 = CAF.model('#{activePageBean.clientIds['learnersearchtext1input']}');&#10;param2.setValue('');&#10;var param3 = CAF.model('#{activePageBean.clientIds['learnersearchtext2input']}');&#10;param3.setValue('');&#10;var param4 = CAF.model('#{activePageBean.clientIds['searchtext1hi']}');&#10;param4.setValue('');&#10;var param5 = CAF.model('#{activePageBean.clientIds['searchtext2hi']}');&#10;param5.setValue('');&#10;var swapbox = CAF.model('#{activePageBean.clientIds['resultswapbox']}');&#10;swapbox.setValue('');&#10;var swapbox2 = CAF.model('#{activePageBean.clientIds['resultswapbox2']}');&#10;swapbox2.setValue('');&#10;var checkbox = CAF.model('#{activePageBean.clientIds['alllearnersselect']}');&#10;checkbox.setValue('');&#10;var flag = CAF.model('#{activePageBean.clientIds['learnerOrProviderListTypeFlag']}');&#10;flag.setValue('');"
+						for="edmForm:associatecancelbutton5" id="customClientScript5"></caf_h:scriptCustom>
+				</caf_h:modalDialog>
+				<caf_h:modalDialog id="confirmationmd">
+					<caf_f:design-time-attribute name="rolledUp" value="false"></caf_f:design-time-attribute>
+					<f:facet name="title">
+						<caf_h:outputText id="htmlOutputText4" value="Confirmation"></caf_h:outputText>
+					</f:facet>
+					<f:facet name="submit">
+						<caf_h:commandButton
+							action="#{EdmDefaultviewView.associateFileAction}" id="button1"
+							value="Confirm"></caf_h:commandButton>
+					</f:facet>
+					<f:facet name="cancel">
+						<caf_h:oneWayToggleButton for="edmForm:confirmationmd"
+							id="associatecancelbutton7" value="Cancel"></caf_h:oneWayToggleButton>
+					</f:facet>
+					<f:facet name="other"></f:facet>
+					<caf_h:panelStaticRow id="staticRow7">
+						<caf_h:panelStaticCell width="90%" id="staticCell7">
+							<caf_h:outputText id="htmlOutputText1"
+								value="You have chosen to associate "></caf_h:outputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow19">
+						<caf_h:panelStaticCell id="staticCell27" height="20px"></caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow14">
+						<caf_h:panelStaticCell id="staticCell21">
+							<caf_h:outputText id="htmlOutputText17" value="Doc Name "></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell22">
+							<caf_h:outputText style="font-size: 14px;&#10;font-weight: bold;"
+								id="docname" value="insert text here"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell25"></caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell23">
+							<caf_h:outputText id="htmlOutputText19" value="Of Type"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell24">
+							<caf_h:outputText style="font-size: 14px;&#10;font-weight: bold;"
+								id="doctype" value="insert text here"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+
+					<caf_h:panelStaticRow id="staticRow16">
+						<caf_h:panelStaticRow id="staticRow18">
+							<caf_h:panelStaticCell id="staticCell26" height="20px"></caf_h:panelStaticCell>
+						</caf_h:panelStaticRow>
+						<caf_h:panelStaticCell width="90%" id="staticCell29">
+							<caf_h:outputText id="htmlOutputText26"
+								value="With the following :-"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow20">
+						<caf_h:panelStaticCell id="staticCell28" height="20px">
+							<caf_h:outputText id="confirmationtext" value="insert text here"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow21">
+						<caf_h:panelStaticCell id="staticCell38" height="80px">
+							<caf_h:inputTextarea readonly="true" id="confirmtext2" cols="70"
+								rows="10"></caf_h:inputTextarea>
+							<caf_h:scriptCustom
+								code="var checkbox = CAF.model('#{activePageBean.clientIds['associatecheckbox']}');&#10;var button = CAF.model('#{activePageBean.clientIds['associatecontinuebutton']}');&#10;checkbox.setValue('');&#10;button.setDisabled('true');&#10;var param1 = CAF.model('#{activePageBean.clientIds['providersearchtext1input']}');&#10;param1.setValue('');&#10;var param2 = CAF.model('#{activePageBean.clientIds['learnersearchtext1input']}');&#10;param2.setValue('');&#10;var param3 = CAF.model('#{activePageBean.clientIds['learnersearchtext2input']}');&#10;param3.setValue('');&#10;var param4 = CAF.model('#{activePageBean.clientIds['searchtext1hi']}');&#10;param4.setValue('');&#10;var param5 = CAF.model('#{activePageBean.clientIds['searchtext2hi']}');&#10;param5.setValue('');&#10;var swapbox = CAF.model('#{activePageBean.clientIds['resultswapbox']}');&#10;swapbox.setValue('');&#10;var swapbox2 = CAF.model('#{activePageBean.clientIds['resultswapbox2']}');&#10;swapbox2.setValue('');&#10;var checkbox = CAF.model('#{activePageBean.clientIds['alllearnersselect']}');&#10;checkbox.setValue('');&#10;var flag = CAF.model('#{activePageBean.clientIds['learnerOrProviderListTypeFlag']}');&#10;flag.setValue('');&#10;var confirm = CAF.model('#{activePageBean.clientIds['confirmtext2']}');&#10;confirm.setValue('');"
+								for="edmForm:associatecancelbutton7" id="customClientScript6"
+								event="onclick"></caf_h:scriptCustom>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+				</caf_h:modalDialog>
+				<caf_h:modalDialog id="associateLearnerIdSearchModalDialog">
+					<f:facet name="title">
+						<caf_h:outputText value="Learner Search" raw="true"
+							id="htmlOutputText21"></caf_h:outputText>
+					</f:facet>
+					<f:facet name="submit">
+						<caf_h:asyncCommandButton value="Search"
+							id="associateLearnerIdSearchButton"
+							refresh="edmForm:associateLearnerIdSearchModalDialog, edmForm:associateConfirmModalDialog"
+							onclick="null"
+							action="#{EdmDefaultviewView.associateSearchLearnerId}"></caf_h:asyncCommandButton>
+					</f:facet>
+					<f:facet name="cancel">
+						<caf_h:oneWayToggleButton value="Cancel"
+							for="edmForm:associateLearnerIdSearchModalDialog"
+							id="oneWayToggleButton1"></caf_h:oneWayToggleButton>
+					</f:facet>
+					<f:facet name="other">
+
+
+
+						<caf_h:scriptBlock id="displayConfirmModal"
+							value="if(CAF.model(&quot;#{activePageBean.clientIds['associateConfirmModalDialog']}&quot;)!=null) {&#10;	CAF.model(&quot;#{activePageBean.clientIds['associateConfirmModalDialog']}&quot;).refresh();&#10;} &#10;&#10;if(CAF.model(&quot;#{activePageBean.clientIds['associateConfirmModalDialog']}&quot;)!=null) {&#10;	CAF.model(&quot;#{activePageBean.clientIds['associateConfirmModalDialog']}&quot;).show();&#10;} "
+							rendered="#{EdmDefaultviewView.displayAssociateConfirm==true}"></caf_h:scriptBlock>
+					</f:facet>
+
+					<caf_h:panelStaticRow id="staticRow29">
+						<caf_h:panelStaticCell id="staticCell52">
+							<caf_h:outputText value="   Learner not found." raw="true"
+								id="htmlOutputText32"
+								rendered="#{EdmDefaultviewView.displayAssociateConfirm==false}"
+								style="font-size: 14px;&#10;font-weight: bold;"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow26">
+						<caf_h:panelStaticCell id="staticCell46">
+							<caf_h:outputText value="Learner Id  " raw="true"
+								id="htmlOutputText22"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell47">
+							<caf_h:inputText width="input20"
+								id="associateLearnerIdSearchTextInput"
+								value="#{EdmDefaultviewView.associateSearchLearnerIdInput}"></caf_h:inputText>
+
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+				</caf_h:modalDialog>
+				<caf_h:modalDialog id="associateConfirmModalDialog"
+					refreshOnShow="true">
+					<f:facet name="title">
+						<caf_h:outputText value="Associate Confirmation" raw="true"
+							id="htmlOutputText23"></caf_h:outputText>
+					</f:facet>
+					<f:facet name="submit">
+						<caf_h:asyncCommandButton value="Confirm" id="button2"
+							action="#{EdmDefaultviewView.associateFileAction}"
+							toggle="edmForm:associateLearnerIdSearchModalDialog, edmForm:associateConfirmModalDialog"></caf_h:asyncCommandButton>
+					</f:facet>
+					<f:facet name="cancel">
+						<caf_h:oneWayToggleButton value="Cancel"
+							for="edmForm:associateConfirmModalDialog"
+							id="oneWayToggleButton2"></caf_h:oneWayToggleButton>
+					</f:facet>
+					<f:facet name="other"></f:facet>
+					<caf_h:panelStaticRow id="staticRow27">
+						<caf_h:panelStaticCell id="staticCell48">
+							<caf_h:outputText value="You have chosen to associate:"
+								raw="true" id="htmlOutputText24"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell49">
+							<caf_h:outputText
+								value="#{EdmDefaultviewView.selectedDocumentName}" raw="true"
+								id="htmlOutputText25"></caf_h:outputText>
+							<caf_h:outputText value=" of type " raw="true"
+								id="htmlOutputText30"></caf_h:outputText>
+							<caf_h:outputText
+								value="#{EdmDefaultviewView.selectedDocumentTypeCode}"
+								raw="true" id="htmlOutputText31"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+					<caf_h:panelStaticRow id="staticRow28">
+						<caf_h:panelStaticCell id="staticCell50">
+							<caf_h:outputText value="with: " raw="true" id="htmlOutputText27"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+						<caf_h:panelStaticCell id="staticCell51">
+							<caf_h:outputText
+								value="#{EdmDefaultviewView.associateSearchLearnerIdInput}"
+								raw="true" id="htmlOutputText36"></caf_h:outputText>
+
+							<caf_h:outputText value=" - " raw="true" id="htmlOutputText38"
+								style="height: 27px; "></caf_h:outputText>
+							<caf_h:outputText
+								value="#{EdmDefaultviewView.getAssociateLearnerSearch.result.forename}"
+								raw="true" id="htmlOutputText28">
+							</caf_h:outputText>
+							<caf_h:outputText value=" " raw="true" id="htmlOutputText33"></caf_h:outputText>
+							<caf_h:outputText
+								value="#{EdmDefaultviewView.getAssociateLearnerSearch.result.surname}"
+								raw="true" id="htmlOutputText29">
+							</caf_h:outputText>
+							<caf_h:outputText value=" - " raw="true" id="htmlOutputText34"></caf_h:outputText>
+							<caf_h:outputText
+								value="#{EdmDefaultviewView.getAssociateLearnerSearch.result.dob}"
+								raw="true" id="htmlOutputText35"></caf_h:outputText>
+						</caf_h:panelStaticCell>
+					</caf_h:panelStaticRow>
+				</caf_h:modalDialog>
+				<h:inputHidden id="searchtext1hi"
+					value="#{EdmDefaultviewView.getLearnerOrProviderList.parameters.getLearnerOrProviderList.search_text1}"></h:inputHidden>
+				<h:inputHidden id="searchtext2hi"
+					value="#{EdmDefaultviewView.getLearnerOrProviderList.parameters.getLearnerOrProviderList.search_text2}"></h:inputHidden>
+				<h:inputHidden id="learnerOrProviderListTypeFlag"
+					value="#{EdmDefaultviewView.getLearnerOrProviderList.parameters.getLearnerOrProviderList.type_flag}"></h:inputHidden>
+				<h:inputHidden id="associateinputarray"
+					value="#{EdmDefaultviewView.associateinputarray}"></h:inputHidden>
+				<caf_h:panelBlock id="securityrolebp1">
+					<caf_f:design-time-attribute name="controlGetterMethod"
+						value="getSecurityrolebp1"></caf_f:design-time-attribute>
+					<caf_h:scriptBlock id="script"
+						value="//Event.observe(window, 'load', function(){&#10;CAF.model('#{activePageBean.clientIds['edmtable']}').addRowChangeListener(&#10;  function(id, rowId, type) &#10;  {&#10; var req_rescan = '';&#10; var req_original = '';&#10; var object_id = '';&#10; var file_ext = '';&#10; var sessionyear = '';&#10; var document_type_code = '';&#10; var viewed = '';&#10; var docid = '';&#10; &#10; var batchid = '';&#10; var envelopeid = '';&#10; var documenttypecount = '';&#10; var doccode = '';&#10; &#10; &#10; &#10;    		&#10;			//Get values from the currently selected row&#10;		    var values = CAF.model(rowId).getValues();&#10;   		    req_rescan = values['Rescan_req'];&#10;		    req_original = values['Req_original'];&#10;		    object_id = values['Object_id'];&#10;		    file_ext = values['Attachment_type_code'];&#10;		    sessionyear = values['Session_year'];&#10;		    document_type_code = values['Document_type_code'];&#10;		    viewed = values['Viewed_doc'];&#10;		    docid = values['Doc_id'];&#10;		    &#10;		    batchid = values['Batch_id'];&#10;		    envelopeid = values['Envelope_id'];&#10;		    documenttypecount = values['Document_type_count'];&#10;		    doccode = values['Doc_code'];&#10;		    &#10;		    &#10;		    		    &#10;		    //Populate hidden fields with the selected row values&#10;		    var A = CAF.model('#{activePageBean.clientIds['selectedobjectid']}');&#10;		    A.setValue(object_id);  &#10;  		    var B = CAF.model('#{activePageBean.clientIds['selectedattachmenttypecode']}');&#10;  		    B.setValue(file_ext);  &#10;   		    var C = CAF.model('#{activePageBean.clientIds['selecteddocumenttypecode']}');&#10;   		    C.setValue(document_type_code);&#10;   		   var D = CAF.model('#{activePageBean.clientIds['selectedsessionyear']}');&#10;  		    D.setValue(sessionyear);&#10; 			var E = CAF.model('#{activePageBean.clientIds['selectedrequestrescan']}');&#10;		    E.setValue(req_rescan);  &#10;		    var F = CAF.model('#{activePageBean.clientIds['selectedrequestoriginal']}');&#10;		    F.setValue(req_original);&#10;		    var H = CAF.model('#{activePageBean.clientIds['selectedviewed']}');&#10;		    H.setValue(viewed);&#10;		    var J = CAF.model('#{activePageBean.clientIds['selecteddocid']}');&#10;		    J.setValue(docid);&#10;		    var K = CAF.model('#{activePageBean.clientIds['selectedbatchid']}');&#10;		    K.setValue(batchid);&#10;		    var L = CAF.model('#{activePageBean.clientIds['selectedenvelopeid']}');&#10;		    L.setValue(envelopeid);&#10;		    var M = CAF.model('#{activePageBean.clientIds['selecteddocumenttypecount']}');&#10;		    M.setValue(documenttypecount);&#10;		    var N = CAF.model('#{activePageBean.clientIds['selecteddoccode']}');&#10;		    N.setValue(doccode);&#10;		    &#10;		    &#10;		    &#10;		    var Test = CAF.model('#{activePageBean.clientIds['selectedobjectidfordatastring']}');&#10;		    Test.setValue(object_id);&#10;&#10;		    /*&#10;		    This hidden field value is the same as the selectedobjectid field.&#10;		    This is passed as a request parameter to server side java code&#10;		    The other field is mapped to the input of a service (updateEDM).&#10;		    Using one field for two purposes was deemed an unneccessary risk&#10;		    */&#10;		    var G = CAF.model('#{activePageBean.clientIds['selectedrowid']}');&#10;		    G.setValue(object_id);&#10;		    &#10;		    &#10;		    &#10;    &#10;		  &#10;&#10;			&#10;			&#10;			var table = CAF.model('#{activePageBean.clientIds['edmtable']}');&#10;			//Check if any rows have actually been selected as the row click may be to deselect an item&#10;		    var size = table.size();&#10;		    var counter = 0;&#10;		    var selected = 'false';&#10;		    while(counter &lt; size)&#10;		    {&#10;		    if(table.isSelected(counter))&#10;		    {&#10;		    selected = 'true';&#10;		    }&#10;		    counter++;&#10;		    }&#10;		    if(selected=='true')&#10;		    {&#10;		    CAF.model('#{activePageBean.clientIds['viewdocumentbutton']}').setDisabled (false);  &#10;		    CAF.model('#{activePageBean.clientIds['editbutton']}').setDisabled (false); &#10;		    CAF.model('#{activePageBean.clientIds['associatebutton']}').setDisabled (false); &#10;		    CAF.model('#{activePageBean.clientIds['attachnewbutton']}').setDisabled (true); &#10;		    /*&#10;			For ad-hoc emails, xls, doc's there will be no request_rescan or request_original, so do not&#10;			enable these buttons&#10;			*/&#10;			if (req_rescan!='' ) &#10;		    {&#10;		    CAF.model('#{activePageBean.clientIds['requestrescanbutton']}').setDisabled (false);  &#10;		    }&#10;		    else&#10;		    {&#10;   		    CAF.model('#{activePageBean.clientIds['requestrescanbutton']}').setDisabled (true);  &#10;		    }&#10;		    &#10;		    if (req_original!='' ) &#10;		    {&#10;   		    CAF.model('#{activePageBean.clientIds['requestoriginalbutton']}').setDisabled (false);  &#10;		    }&#10;		    else&#10;		    {&#10;   		    CAF.model('#{activePageBean.clientIds['requestoriginalbutton']}').setDisabled (true);  &#10;		    }&#10;		    }&#10;		    if(selected=='false')&#10;		    {&#10;		    CAF.model('#{activePageBean.clientIds['viewdocumentbutton']}').setDisabled (true);  &#10;		    CAF.model('#{activePageBean.clientIds['editbutton']}').setDisabled (true); &#10;		    CAF.model('#{activePageBean.clientIds['associatebutton']}').setDisabled (true); &#10;		    CAF.model('#{activePageBean.clientIds['attachnewbutton']}').setDisabled (false); &#10;		    CAF.model('#{activePageBean.clientIds['requestrescanbutton']}').setDisabled (true);  &#10;   		    CAF.model('#{activePageBean.clientIds['requestoriginalbutton']}').setDisabled (true); &#10;   		    table. selectNone();&#10;   		   &#10;		    }&#10;		    &#10;		    &#10;					&#10;			&#10;		    &#10;		    &#10;		    /*&#10;		   Update the drop down list with the applicable options based upon selected row file extension,&#10;		   In case the user wants to modify the selected item.&#10;		   The service refreshes the modal dialog box, therefore this step is carried out in advance to avoid&#10;		   the other values on the modal dialog box being refreshed.&#10;		   The other values on the modal dialog box are populated using the hidden fields when the user clicks&#10;		   the 'Edit' button&#10;		   */&#10; 			&#10;		    CAF.model('#{activePageBean.clientIds['getdoctypehiddencommand']}').go();&#10;		   &#10;		    		    &#10; }&#10;);&#10;&#10;&#10;//}&#10;//);&#10;"></caf_h:scriptBlock>
+				</caf_h:panelBlock>
+				<caf_h:panelBlock id="securityrolebp3">
+					<caf_h:scriptBlock id="script1"
+						value="//Event.observe(window, 'load', function(){&#10;CAF.model('#{activePageBean.clientIds['edmtable']}').addRowChangeListener(&#10;  function(id, rowId, type) &#10;  {&#10; var req_rescan = '';&#10; var req_original = '';&#10; var object_id = '';&#10; var file_ext = '';&#10; var sessionyear = '';&#10; var document_type_code = '';&#10; var viewed = '';&#10; var docid = '';&#10; &#10; var batchid = '';&#10; var envelopeid = '';&#10; var documenttypecount = '';&#10; var doccode = '';&#10; &#10;    		&#10;			//Get values from the currently selected row&#10;		    var values = CAF.model(rowId).getValues();&#10;   		    req_rescan = values['Rescan_req'];&#10;		    req_original = values['Req_original'];&#10;		    object_id = values['Object_id'];&#10;		    file_ext = values['Attachment_type_code'];&#10;		    sessionyear = values['Session_year'];&#10;		    document_type_code = values['Document_type_code'];&#10;		    viewed = values['Viewed_doc'];&#10;		    docid = values['Doc_id'];&#10;		    &#10;		    batchid = values['Batch_id'];&#10;		    envelopeid = values['Envelope_id'];&#10;		    documenttypecount = values['Document_type_count'];&#10;		    doccode = values['Doc_code'];&#10;		    &#10;		    &#10;		    //Populate hidden fields with the selected row values&#10;		    var A = CAF.model('#{activePageBean.clientIds['selectedobjectid']}');&#10;		    A.setValue(object_id);  &#10;  		    var B = CAF.model('#{activePageBean.clientIds['selectedattachmenttypecode']}');&#10;  		    B.setValue(file_ext);  &#10;   		    var C = CAF.model('#{activePageBean.clientIds['selecteddocumenttypecode']}');&#10;   		    C.setValue(document_type_code);&#10;   		   var D = CAF.model('#{activePageBean.clientIds['selectedsessionyear']}');&#10;  		    D.setValue(sessionyear);&#10; 			var E = CAF.model('#{activePageBean.clientIds['selectedrequestrescan']}');&#10;		    E.setValue(req_rescan);  &#10;		    var F = CAF.model('#{activePageBean.clientIds['selectedrequestoriginal']}');&#10;		    F.setValue(req_original);&#10;		    var H = CAF.model('#{activePageBean.clientIds['selectedviewed']}');&#10;		    H.setValue(viewed);&#10;		    var J = CAF.model('#{activePageBean.clientIds['selecteddocid']}');&#10;		    J.setValue(docid);&#10;		    var K = CAF.model('#{activePageBean.clientIds['selectedbatchid']}');&#10;		    K.setValue(batchid);&#10;		    var L = CAF.model('#{activePageBean.clientIds['selectedenvelopeid']}');&#10;		    L.setValue(envelopeid);&#10;		    var M = CAF.model('#{activePageBean.clientIds['selecteddocumenttypecount']}');&#10;		    M.setValue(documenttypecount);&#10;		    var N = CAF.model('#{activePageBean.clientIds['selecteddoccode']}');&#10;		    N.setValue(doccode);&#10;		    &#10;		     var Test = CAF.model('#{activePageBean.clientIds['selectedobjectidfordatastring']}');&#10;		    Test.setValue(object_id);&#10;&#10;		    /*&#10;		    This hidden field value is the same as the selectedobjectid field.&#10;		    This is passed as a request parameter to server side java code&#10;		    The other field is mapped to the input of a service (updateEDM).&#10;		    Using one field for two purposes was deemed an unneccessary risk&#10;		    */&#10;		    var G = CAF.model('#{activePageBean.clientIds['selectedrowid']}');&#10;		    G.setValue(object_id);&#10;		    &#10;		    &#10;			var table = CAF.model('#{activePageBean.clientIds['edmtable']}');&#10;			//Check if any rows have actually been selected as the row click may be to deselect an item&#10;		    var size = table.size();&#10;		    var counter = 0;&#10;		    var selected = 'false';&#10;		    while(counter &lt; size)&#10;		    {&#10;		    if(table.isSelected(counter))&#10;		    {&#10;		    selected = 'true';&#10;		    }&#10;		    counter++;&#10;		    }&#10;		    if(selected=='true')&#10;		    {&#10;		    CAF.model('#{activePageBean.clientIds['viewdocumentbutton']}').setDisabled (false);  &#10;		    }&#10;		    if(selected=='false')&#10;		    {&#10;		    CAF.model('#{activePageBean.clientIds['viewdocumentbutton']}').setDisabled (true);  &#10;		    }&#10;		    &#10;		    CAF.model('#{activePageBean.clientIds['getdoctypehiddencommand']}').go();&#10;		    		    &#10; }&#10;);&#10;&#10;//}&#10;//);&#10;"></caf_h:scriptBlock>
+				</caf_h:panelBlock>
+				<caf_h:panelBlock id="jsbp">
+					<caf_h:scriptBlock id="errorscript">
+						<caf_f:design-time-attribute name="controlGetterMethod"
+							value="getErrorscript"></caf_f:design-time-attribute>
+					</caf_h:scriptBlock>
+					<caf_h:scriptBlock id="script4"
+						value="Event.waitUntilLoaded(&#10;function()&#10;{&#10;	saas_Steps_showDialog();&#10;});"></caf_h:scriptBlock>
+				</caf_h:panelBlock>
+			</caf_h:panelBlock>
+		</caf_h:form>
+		<caf_h:form defaultFocus="_first" id="studentEnquiryForm">
+			<caf_h:panelBlock id="showEditStudEnquiryBlockPanel">
+				<caf_h:scriptBlock id="showEditStudentEnquiryDialogScript" value="null" rendered="true"></caf_h:scriptBlock>
+			</caf_h:panelBlock>
+			<caf_h:panelPropertyGroup label="Learner Enquiry"
+				id="studentEnquiryPropertyGroup">
+				<f:facet name="label"></f:facet>
+				<caf_h:dataAsyncTable rows="10" width="100%"
+					headerClass="portlet-section-subheader"
+					footerClass="portlet-section-footer"
+					rowClasses="portlet-section-body,portlet-section-alternate"
+					selectedRowClass="portlet-section-selected"
+					id="studentEnquiryAsyncTable" rendered="true" first="0"
+					value="#{EdmDefaultviewView.enquiryProvider}" var="result">
+					<f:facet name="caption"></f:facet>
+					<f:facet name="header">
+						<caf_h:outputText value="Learner Enquiry" raw="true"></caf_h:outputText>
+					</f:facet>
+					<f:facet name="footer">
+						<caf_h:dataPrevNext showAlways="false" expandToEdges="true">
+							<caf_h:panelBlock id="blockPanel">
+								<caf_h:dataTotal id="dataTotal"></caf_h:dataTotal>
+							</caf_h:panelBlock>
+						</caf_h:dataPrevNext>
+					</f:facet>
+					<f:facet name="empty"></f:facet>
+					<caf_h:columnStandard id="enquiryIdColumn" rendered="false">
+						<f:facet name="header">
+							<caf_h:outputText value="Enquiry ID" raw="true"
+								id="htmlOutputText"></caf_h:outputText>
+						</f:facet>
+						<caf_h:outputText raw="true" id="htmlOutputText1"
+							label="Enquiry Id"
+							value="#{EdmDefaultviewView.enquiryProvider.enquiryId}"></caf_h:outputText>
+					</caf_h:columnStandard>
+					<caf_h:columnStandard id="learnerIdColumn" rendered="false">
+						<f:facet name="header">
+							<caf_h:outputText value="Learner ID" raw="true"
+								id="htmlOutputText2" label="Learner Id"></caf_h:outputText>
+						</f:facet>
+						<caf_h:outputText
+							value="#{EdmDefaultviewView.enquiryProvider.learnerId}"
+							raw="true" id="htmlOutputText3" label="Learner Id"></caf_h:outputText>
+					</caf_h:columnStandard>
+					<caf_h:columnStandard id="enquiryTypeColumn" rendered="false">
+						<f:facet name="header">
+							<caf_h:outputText value="Enquiry Type" raw="true"
+								id="htmlOutputText4"></caf_h:outputText>
+						</f:facet>
+						<caf_h:outputText
+							value="#{EdmDefaultviewView.enquiryProvider.enquiryType}"
+							raw="true" id="htmlOutputText5" label="Enquiry Type"></caf_h:outputText>
+					</caf_h:columnStandard>
+					<caf_h:columnStandard id="enquiryDateColumn">
+						<f:facet name="header">
+							<caf_h:outputText value="Date/Time Recieved" raw="true"
+								id="htmlOutputText6"></caf_h:outputText>
+						</f:facet>
+						<caf_h:outputText
+							value="#{EdmDefaultviewView.enquiryProvider.enquiryDateSortable}"
+							raw="true" id="htmlOutputText7" label="Enquiry Date"></caf_h:outputText>
+					</caf_h:columnStandard>
+					<caf_h:columnStandard id="sessionCodeColumn">
+						<f:facet name="header">
+							<caf_h:outputText value="Session Code" raw="true"
+								id="htmlOutputText8"></caf_h:outputText>
+						</f:facet>
+						<caf_h:outputText
+							value="#{EdmDefaultviewView.enquiryProvider.sessionCode}"
+							raw="true" id="htmlOutputText9" label="Session Code"></caf_h:outputText>
+					</caf_h:columnStandard>
+					<caf_h:columnStandard id="enquiryTypeDescriptionColumn">
+						<f:facet name="header">
+							<caf_h:outputText value="Enquiry Type" raw="true"
+								id="htmlOutputText10"></caf_h:outputText>
+						</f:facet>
+						<caf_h:outputText
+							value="#{EdmDefaultviewView.enquiryProvider.enquiryTypeDescription}"
+							raw="true" id="htmlOutputText11" label="type description"></caf_h:outputText>
+					</caf_h:columnStandard>
+					<caf_h:columnStandard id="enquiryTextColumn" rendered="false">
+						<f:facet name="header">
+							<caf_h:outputText value="Enquiry Text" raw="true"
+								id="htmlOutputText12"></caf_h:outputText>
+						</f:facet>
+						<caf_h:outputText
+							value="#{EdmDefaultviewView.enquiryProvider.enquiryText}"
+							raw="true" id="htmlOutputText13" label="Enquiry Text"></caf_h:outputText>
+					</caf_h:columnStandard>
+					<caf_h:columnStandard id="messageSummaryColumn">
+						<f:facet name="header">
+							<caf_h:outputText value="Message Summary" raw="true"
+								id="htmlOutputText24"></caf_h:outputText>
+						</f:facet>
+						<caf_h:outputText
+							value="#{EdmDefaultviewView.enquiryProvider.enquiryTextSummary}"
+							raw="true" id="htmlOutputText25" label="message summary"></caf_h:outputText>
+					</caf_h:columnStandard>
+					<caf_h:columnStandard id="viewMessageLinkColumn">
+						<f:facet name="header">
+						</f:facet>
+						<caf_h:asyncCommandLink value="View Enquiry" id="viewEnquiryLink"
+							refresh="studentEnquiryForm, selectedMessageBlockPanel"
+							action="#{EdmDefaultviewView.viewEnquiryLink}" onclick='CAF.model("#{activePageBean.clientIds["hideableSelectedMessagePanel"]}").show();'>
+							<f:param id="parameter" name="enquiryText"
+								value="#{EdmDefaultviewView.enquiryProvider.enquiryText}"></f:param>
+							<f:param id="parameter1" name="enquiryId"
+								value="#{EdmDefaultviewView.enquiryProvider.enquiryId}"></f:param>
+						</caf_h:asyncCommandLink>
+					</caf_h:columnStandard>
+					<caf_h:columnStandard id="isViewedColumn">
+						<f:facet name="header">
+							<caf_h:outputText value="Viewed" raw="true" id="htmlOutputText15"></caf_h:outputText>
+						</f:facet>
+						<caf_h:outputText
+							value="#{EdmDefaultviewView.enquiryProvider.isViewed}" raw="true"
+							id="htmlOutputText16"></caf_h:outputText>
+					</caf_h:columnStandard>
+					<caf_h:columnStandard id="editDetailsColumn">
+						<f:facet name="header">
+						</f:facet>
+						<caf_h:asyncCommandLink value="Edit Enquiry" id="editEnquiryLink"
+							onclick='CAF.model("#{activePageBean.clientIds["editStudentEnquiryDialog"]}").show();'
+							action="#{EdmDefaultviewView.editEnquiryLink}"
+							refresh="studentEnquiryForm:editStudentEnquiryDialog">
+							<f:param id="parameter2" name="enquiryId"
+								value="#{EdmDefaultviewView.enquiryProvider.enquiryId}"></f:param>
+							<f:param id="parameter3" name="enquirySession"
+								value="#{EdmDefaultviewView.enquiryProvider.sessionCode}"></f:param>
+							<f:param id="parameter4" name="enquiryType"
+								value="#{EdmDefaultviewView.enquiryProvider.enquiryType}"></f:param>
+						</caf_h:asyncCommandLink>
+					</caf_h:columnStandard>
+					<caf_h:columnStandard id="lastUpdatedByColumn" rendered="false">
+						<f:facet name="header">
+							<caf_h:outputText value="Last Updated By" raw="true"
+								id="htmlOutputText18"></caf_h:outputText>
+						</f:facet>
+						<caf_h:outputText
+							value="#{EdmDefaultviewView.enquiryProvider.lastUpdatedBy}"
+							raw="true" id="htmlOutputText19"></caf_h:outputText>
+					</caf_h:columnStandard>
+					<caf_h:columnStandard id="lastUpdatedOnColumn" rendered="false">
+						<f:facet name="header">
+							<caf_h:outputText value="Last Updated On" raw="true"
+								id="htmlOutputText20"></caf_h:outputText>
+						</f:facet>
+						<caf_h:outputText
+							value="#{EdmDefaultviewView.enquiryProvider.lastUpdatedOn}"
+							raw="true" id="htmlOutputText21" label="Last Updated On"></caf_h:outputText>
+					</caf_h:columnStandard>
+					<caf_h:columnStandard id="createdDateColumn" rendered="false">
+						<f:facet name="header">
+							<caf_h:outputText value="Created Date" raw="true"
+								id="htmlOutputText22"></caf_h:outputText>
+						</f:facet>
+						<caf_h:outputText
+							value="#{EdmDefaultviewView.enquiryProvider.createdDate}"
+							raw="true" id="htmlOutputText23" label="Created Date"></caf_h:outputText>
+					</caf_h:columnStandard>
+				</caf_h:dataAsyncTable>
+				<caf_h:panelHideable id="hideableSelectedMessagePanel" visible="false"><caf_h:formattedText value=" &#10;" id="spacerText"></caf_h:formattedText><caf_h:outputText value="Click to open enquiry message in a " raw="true" id="popupText"></caf_h:outputText><caf_h:outputLink label="pop up" id="popupLink" onclick="var valueOfSelectedText = CAF.model(&quot;#{caf: cid('popupTest')}&quot;)&#10;valueStr = valueOfSelectedText.toString();&#10;alert(valueStr);&#10;&#10;if (myWindow != null) {&#10;	alert('do I ever display?');&#10;	myWindow.document.innerHTML = '';&#10;	myWindow.close();&#10;	myWindow = null;&#10;}&#10;&#10;if (valueStr.length&gt;0) {&#10;	var myWindow = null;&#10;	myWindow = window.open(&quot;&quot;, &quot;myWindow&quot;, &quot;width=800, height=400 scrollbars=yes&quot;);  // opens a new window&#10;	&#10;    var myspan=myWindow.document.getElementById('popup');&#10;    if (myspan==null) {&#10;    	myWindow.document.write(&quot;&lt;html&gt;&lt;body&gt;&lt;span id='popup'&gt;&lt;/span&gt;&lt;/body&gt;&lt;/html&gt;&quot;);   // text in the new window&#10;    	myWindow.document.getElementById(&quot;popup&quot;).innerHTML=valueStr;&#10;    }&#10;    else {&#10;	    myWindow.document.getElementById(&quot;popup&quot;).innerHTML=valueStr;&#10;    }&#10;	    &#10;	myWindow.focus();&#10;}"></caf_h:outputLink>
+					<caf_h:formattedText value=" &#10;" id="spacerText1"></caf_h:formattedText><caf_h:outputText value="#{EdmDefaultviewView.selectedEnquiryText}" raw="true" id="selectedEnquiryText"></caf_h:outputText><caf_h:formattedText value="&#10;" id="spacerText2"></caf_h:formattedText></caf_h:panelHideable>
+			</caf_h:panelPropertyGroup>
+			<caf_h:modalDialog id="editStudentEnquiryDialog" progressFlashOnComplete="true" rendered="true" disableWhenHidden="false" lazy="false" refreshOnShow="true" twoPass="false">
+				<f:facet name="title">
+					<caf_h:outputText value="Edit Student Enquiry" raw="true"
+						id="htmlOutputText"></caf_h:outputText>
+				</f:facet>
+				<f:facet name="submit">
+					<caf_h:asyncCommandButton value="Apply" id="button" action="#{EdmDefaultviewView.applyEditStudentEnquiry}"></caf_h:asyncCommandButton>
+				</f:facet>
+				<f:facet name="cancel">
+					<caf_h:oneWayToggleButton value="Cancel" for="studentEnquiryForm:editStudentEnquiryDialog"
+						id="oneWayToggleButton" way="hide"></caf_h:oneWayToggleButton>
+				</f:facet>
+				<f:facet name="other"></f:facet>
+				<caf_h:panelBlockEdge id="enquiryOptionsBlockEdgePanel">
+					<f:facet name="leftEdge">
+						<caf_h:outputText value="Enquiry Options:" raw="true"
+							id="htmlOutputText2"></caf_h:outputText>
+					</f:facet>
+					<f:facet name="rightEdge">
+						<caf_h:selectOneMenu width="input20" disabledClass="disabled"
+							enabledClass="enabled" id="enquiryOptionsDropDown"
+							rendered="true" value="#{EdmDefaultviewView.selectedEnquiryType}"><caf_f:selectItems id="selectItems"
+								value="#{EdmDefaultviewView.enquiryOptionDDProvider}"></caf_f:selectItems>
+							
+						</caf_h:selectOneMenu>
+					</f:facet>
+				</caf_h:panelBlockEdge>
+				<caf_h:panelBlockEdge id="blockEdgePanel">
+					<f:facet name="leftEdge">
+						<caf_h:outputText value="Session Year:" raw="true"
+							id="htmlOutputText1"></caf_h:outputText></f:facet>
+					<f:facet name="rightEdge">
+						<caf_h:selectOneMenu width="input20" disabledClass="disabled"
+							enabledClass="enabled" id="sessionYearsDropDown"
+							value="#{EdmDefaultviewView.selectedEnquirySession}">
+							<caf_f:selectItem id="year1" value="year1"
+								itemValue="#{EdmDefaultviewView.getDDEnquirySession.result.yearMinus3}"
+								itemLabel="#{EdmDefaultviewView.getDDEnquirySession.result.yearMinus3}"></caf_f:selectItem>
+							<caf_f:selectItem id="year2"
+								value="#{EdmDefaultviewView.getDDEnquirySession.result.yearMinus2}"
+								itemValue="#{EdmDefaultviewView.getDDEnquirySession.result.yearMinus2}"
+								itemLabel="#{EdmDefaultviewView.getDDEnquirySession.result.yearMinus2}"></caf_f:selectItem>
+							<caf_f:selectItem id="year3" value="year3"
+								itemValue="#{EdmDefaultviewView.getDDEnquirySession.result.yearMinus1}"></caf_f:selectItem>
+							<caf_f:selectItem id="year4"
+								value="#{EdmDefaultviewView.getCurrentSession.result.currentSession}"
+								itemValue="#{EdmDefaultviewView.getCurrentSession.result.currentSession}"
+								itemLabel="#{EdmDefaultviewView.getCurrentSession.result.currentSession}"></caf_f:selectItem>
+							<caf_f:selectItem id="year5" value="year5"
+								itemValue="#{EdmDefaultviewView.getDDEnquirySession.result.yearPlus1}"></caf_f:selectItem>
+						</caf_h:selectOneMenu>
+					</f:facet>
+				</caf_h:panelBlockEdge>
+				<caf_h:panelBlock id="sessionYearDDScriptBlockPanel">
+					<caf_h:scriptBlock id="sessionYearDDScript"
+						value="// get a handle on the drop down menu&#10;var sessionDDVals = CAF.model('#{activePageBean.clientIds[&quot;sessionYearsDropDown&quot;]}');&#10;&#10;// session code of the particular enquiry that has been clicked on&#10;var selectedSessionCode = CAF.model('#{activePageBean.clientIds[&quot;selectedSessionVal&quot;]}');&#10;&#10;sessionDDVals.setSelected(selectedSessionCode, true);&#10;&#10;// find a match in the drop down so that the selected session code is highlighted&#10;//for (i=0; i&lt;sessionDDVals.length; i++) {&#10;//	if (sessionDDVals[i].text==selectedSessionCode) {&#10;//	sessionDDVals[i].selected=true;&#10;//		break;&#10;//		}&#10;//}"></caf_h:scriptBlock>
+
+
+				</caf_h:panelBlock>
+			</caf_h:modalDialog>
+			
+			
+		<caf_h:panelBlock id="hiddenElementsBlockPanel">
+				<caf_h:panelInlineHideable id="inlineHideablePanel" visible="false">
+					<caf_h:outputText raw="true" id="currentSessionVal" value="#{EdmDefaultviewView.getCurrentSession.result.currentSession}"></caf_h:outputText>
+					<caf_h:outputText value="#{EdmDefaultviewView.selectedEnquirySession}" raw="true" id="selectedSessionVal"></caf_h:outputText>
+				</caf_h:panelInlineHideable>
+			</caf_h:panelBlock></caf_h:form>
+	</caf_f:view>
+</ui:composition>
+</html>

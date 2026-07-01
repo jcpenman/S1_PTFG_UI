@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="requestLockDummy" targetNamespace="http://192.168.186.3/STEPS_PT_UI.Shared_Resources.WSD" xmlns:tns="http://192.168.186.3/STEPS_PT_UI.Shared_Resources.WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://192.168.186.3/STEPS_PT_UI.Shared_Resources.WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://192.168.186.3/STEPS_PT_UI.Shared_Resources.WSD">
+          <xsd:complexType name="requestLockDummy">
+            <xsd:sequence>
+              <xsd:element name="employee_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="reference_id" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="requestLockDummyResponse">
+            <xsd:sequence>
+              <xsd:element name="locked_by_current_user" nillable="true" type="xsd:string"/>
+              <xsd:element name="owner_id" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="requestLockDummy" type="tns:requestLockDummy"/>
+			<xsd:element name="requestLockDummyResponse" type="tns:requestLockDummyResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="requestLockDummyResponse">
+    <wsdl:part name="parameters" element="tns:requestLockDummyResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="requestLockDummy">
+    <wsdl:part name="parameters" element="tns:requestLockDummy">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="STEPS_PT_UI.Shared_Resources.WSD_requestLockDummy_PortType">
+    <wsdl:operation name="requestLockDummy">
+      <wsdl:input message="tns:requestLockDummy">
+    </wsdl:input>
+      <wsdl:output message="tns:requestLockDummyResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI.Shared_Resources.WSD_requestLockDummy_Binder" type="tns:STEPS_PT_UI.Shared_Resources.WSD_requestLockDummy_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="requestLockDummy">
+      <soap:operation soapAction="STEPS_PT_UI.Shared_Resources.WSD_requestLockDummy_Binder_requestLockDummy" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="requestLockDummy">
+    <wsdl:port name="STEPS_PT_UI.Shared_Resources.WSD_requestLockDummy_Port" binding="tns:STEPS_PT_UI.Shared_Resources.WSD_requestLockDummy_Binder">
+      <soap:address location="http://192.168.186.3:5555/ws/STEPS_PT_UI.Shared_Resources.WSD:requestLockDummy"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

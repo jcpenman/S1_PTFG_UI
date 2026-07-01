@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="setCourseTypes_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/MaintainCT/WSD/setCourseTypes_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/MaintainCT/WSD/setCourseTypes_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/MaintainCT/WSD/setCourseTypes_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/MaintainCT/WSD/setCourseTypes_WSD">
+          <xsd:complexType name="setCourseType">
+            <xsd:sequence>
+              <xsd:element name="course_type_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="bacs_payment_date" nillable="true" type="xsd:string"/>
+              <xsd:element name="fee_cut_off_date" nillable="true" type="xsd:string"/>
+              <xsd:element name="fee_period_start" nillable="true" type="xsd:string"/>
+              <xsd:element name="fee_period_end" nillable="true" type="xsd:string"/>
+              <xsd:element name="submitted_date" nillable="true" type="xsd:string"/>
+              <xsd:element name="batch_run_date" nillable="true" type="xsd:string"/>
+              <xsd:element name="last_updated_by" nillable="true" type="xsd:string"/>
+              <xsd:element name="course_type_desc" nillable="true" type="xsd:string"/>
+              <xsd:element name="session_code" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="setCourseTypeResponse">
+            <xsd:sequence>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="row_count" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="setCourseType" type="tns:setCourseType"/>
+			<xsd:element name="setCourseTypeResponse" type="tns:setCourseTypeResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="setCourseTypes_WSD_PortType_setCourseTypeResponse">
+    <wsdl:part name="parameters" element="tns:setCourseTypeResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="setCourseTypes_WSD_PortType_setCourseType">
+    <wsdl:part name="parameters" element="tns:setCourseType">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="setCourseTypes_WSD_PortType">
+    <wsdl:operation name="setCourseType">
+      <wsdl:input message="tns:setCourseTypes_WSD_PortType_setCourseType">
+    </wsdl:input>
+      <wsdl:output message="tns:setCourseTypes_WSD_PortType_setCourseTypeResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_MaintainCT_WSD_setCourseTypes_WSD_Binder" type="tns:setCourseTypes_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="setCourseType">
+      <soap:operation soapAction="STEPS_PT_UI_MaintainCT_WSD_setCourseTypes_WSD_Binder_setCourseType" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="setCourseTypes_WSD">
+    <wsdl:port name="STEPS_PT_UI_MaintainCT_WSD_setCourseTypes_WSD_Port" binding="tns:STEPS_PT_UI_MaintainCT_WSD_setCourseTypes_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.MaintainCT.WSD:setCourseTypes_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

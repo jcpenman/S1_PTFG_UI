@@ -1,0 +1,19 @@
+#Thu Apr 22 14:51:25 BST 2010
+eclipse.preferences.version=1
+encoding//WebContent/LearnerCorrespondenceInboxBar/default.view=UTF-8
+encoding//WebContent/LearnerCorrespondenceInboxResults/default.view=UTF-8
+encoding//WebContent/LearnerCorrespondenceQAInboxBar/default.view=UTF-8
+encoding//WebContent/LearnerCorrespondenceQAInboxResults/default.view=UTF-8
+encoding//WebContent/LearnerCorrespondenceQATaskStart/default.view=UTF-8
+encoding//WebContent/LearnerCorrespondenceQAView/default.view=UTF-8
+encoding//WebContent/LearnerCorrespondenceTaskStart/default.view=UTF-8
+encoding//WebContent/LearnerCorrespondenceView/default.view=UTF-8
+encoding//WebContent/ProviderCorrespondenceInboxBar/default.view=UTF-8
+encoding//WebContent/ProviderCorrespondenceInboxResults/default.view=UTF-8
+encoding//WebContent/ProviderCorrespondenceQAInboxBar/default.view=UTF-8
+encoding//WebContent/ProviderCorrespondenceQAInboxResults/default.view=UTF-8
+encoding//WebContent/ProviderCorrespondenceQATaskStart/default.view=UTF-8
+encoding//WebContent/ProviderCorrespondenceQAView/default.view=UTF-8
+encoding//WebContent/ProviderCorrespondenceTaskStart/default.view=UTF-8
+encoding//WebContent/ProviderCorrespondenceView/default.view=UTF-8
+instance/org.eclipse.core.net/org.eclipse.core.net.hasMigrated=true

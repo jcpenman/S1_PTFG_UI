@@ -1,0 +1,33 @@
+<CONFIG>
+	<CONTEXT alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.task.app">
+		<folder name="Inbox" description="LearnerAdHocQA Inbox" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.task.app.inbox" isTaskFolder="true">
+			<Mode type="sync">
+	            <page>
+	            	<row>
+	            		<column>
+	            			
+	            			<ila500adhocqa___learneradhocqainboxbar 
+	                            name="Search For"
+	            				description="Search for LearnerAdHocQA"
+	                            alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.task.app.inbox.bar">
+	                        </ila500adhocqa___learneradhocqainboxbar>
+	                        
+	                        
+	                        <ila500adhocqa___learneradhocqainboxresults
+	                            name="Task Results"
+	                            description="LearnerAdHocQA search results"
+	                            alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.task.app.inbox.result"><relation
+	                            />
+								
+	                            <wiring name="queryString" portlet="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.task.app.inbox.bar" property="lastSearchState"/>
+	                            
+	                        </ila500adhocqa___learneradhocqainboxresults>
+	                        
+	                    </column>
+	                </row>
+	                <hobos/>
+	            </page>
+	        </Mode>
+        </folder>
+    </CONTEXT>
+</CONFIG>

@@ -1,0 +1,336 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='LearnerShellsDefaultviewView' />
+  <property name='preferencesBean' value='LearnerShells' />
+  <design-time-attribute name='portlet' value='LearnerShells' />
+  <design-time-attribute name='convertedFile' value='true' />
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='LearnerShellsForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='errordialogBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.output.IncludeScript' renderer-type='com.webmethods.caf.faces.output.IncludeScript'>
+        <property name='evaluate' value='true' />
+        <property name='id' value='includeScript' />
+        <property name='value' value='../../../../../../../../../../wm_cafshared/ui/js/dialog_box.js' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.IncludeStylesheet' renderer-type='com.webmethods.caf.faces.output.IncludeStylesheet'>
+        <property name='id' value='includeStylesheet' />
+        <property name='value' value='../../../../../../../../../../wm_cafshared/ui/css/dialog_box.css' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <property name='id' value='availableShells' />
+      <property name='label' value='Create a new Shell Letter for #{LearnerShellsDefaultviewView.learner_id}' />
+      <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+        <property name='footerClass' value='portlet-section-footer' />
+        <property name='headerClass' value='portlet-section-subheader' />
+        <property name='id' value='newShells' />
+        <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+        <property name='rows' value='30' />
+        <property name='selectedRowClass' value='portlet-section-selected' />
+        <property name='value' value='#{LearnerShellsDefaultviewView.shellLettersProvider}' />
+        <property name='var' value='shellLetter' />
+        <property name='width' value='100%' />
+        <facet name='footer'>
+          <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+            <property name='for' value='LearnerShellsForm:newShells' />
+            <property name='id' value='shellsNextPrev' />
+            <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+              <property name='style' value='text-align:center;' />
+              <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+              </control>
+            </control>
+          </control>
+        </facet>
+        <control component-type='com.webmethods.caf.faces.table.HiddenColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='value' value='#{shellLetter.doc_id}' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.SelectRowOnClick' renderer-type='com.webmethods.caf.faces.table.SelectRowOnClick'>
+            <property name='id' value='selectRowOnClick' />
+            <property name='multiple' value='false' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <property name='label' value='Doc_name' />
+          <property name='sort' value='#{shellLetter.doc_name}' />
+          <facet name='header'>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='Name' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='value' value='#{shellLetter.doc_name}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <property name='label' value='Doc_desc' />
+          <property name='sort' value='#{shellLetter.doc_desc}' />
+          <facet name='header'>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='Description' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='value' value='#{shellLetter.doc_desc}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <property name='id' value='column' />
+          <control component-type='com.webmethods.caf.faces.command.async.Link' renderer-type='com.webmethods.caf.faces.command.async.Link'>
+            <property name='action' value='#{LearnerShellsDefaultviewView.createShell}' signature='java.lang.String action()' />
+            <property name='id' value='link' />
+            <property name='refresh' value='LearnerShellsForm LearnerShellsForm:newShells' />
+            <property name='value' value='Create' />
+            <control component-type='com.webmethods.caf.faces.component.script.CustomClientScript' renderer-type='com.webmethods.caf.faces.render.html.script.CustomClientScriptRenderer'>
+              <property name='code' value='//alert(&apos;----gg&apos;);&#13;&#10;if ( typeof learner_id == &apos;undefined&apos;) {&#13;&#10;&#9;var learner_id = &quot;&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;if ( typeof learner_forenames == &apos;undefined&apos; ) {&#13;&#10;&#9;var learner_forenames = &quot;&quot;;&#13;&#10;} &#13;&#10;&#13;&#10;if ( typeof learner_forename1 == &apos;undefined&apos; ) {&#13;&#10;&#9;var learner_forename1 = &quot;&quot;;&#13;&#10;} &#13;&#10;&#13;&#10;if ( typeof learner_surname == &apos;undefined&apos; ) {&#13;&#10;&#9;var learner_surname = &quot;&quot;;&#13;&#10;} &#13;&#10;&#13;&#10;if ( typeof learner_surname2 == &apos;undefined&apos; ) {&#13;&#10;&#9;var learner_surname2 = &quot;&quot;;&#13;&#10;} &#13;&#10;&#13;&#10;if ( typeof HouseName_No == &apos;undefined&apos; ) {&#13;&#10;&#9;var HouseName_No = &quot;&quot;;&#13;&#10;} &#13;&#10;&#13;&#10;&#13;&#10;if ( typeof Address_Line1 == &apos;undefined&apos; ) {&#13;&#10;&#9;var Address_Line1 = &quot;&quot;;&#13;&#10;} &#13;&#10;&#13;&#10;if ( typeof Address_Line2 == &apos;undefined&apos; ) {&#13;&#10;&#9;var Address_Line2 = &quot;&quot;;&#13;&#10;} &#13;&#10;//alert(&apos;----gg&apos;);&#13;&#10;//alert(&apos;-----1&apos;+typeof Address_Line3);&#13;&#10;if ( typeof Address_Line3 == &apos;undefined&apos; ) {&#13;&#10;&#9;var Address_Line3 = &quot;&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;//alert(&apos;-----2&apos;+typeof Address_Line4);&#13;&#10;if ( typeof Address_Line4 == &apos;undefined&apos; ) {&#13;&#10;&#9;var Address_Line4 = &quot;&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;if ( typeof Postcode == &apos;undefined&apos; ) {&#13;&#10;&#9;var Postcode = &quot;&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;//alert(&apos;-----3&apos;+typeof Mailsort);&#13;&#10;if ( typeof Mailsort == &apos;undefined&apos; ) {&#13;&#10;&#9;var Mailsort = &quot;&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;//alert(&apos;-----3&apos;+ Mailsort);&#13;&#10;&#13;&#10;if ( typeof session == &apos;undefined&apos; ) {&#13;&#10;&#9;var session = &quot;&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;if ( session1 == null ) {&#13;&#10;&#9;var session1 = 0;&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;if ( typeof session2 == &apos;undefined&apos; ) {&#13;&#10;&#9;var session2 = 0;&#13;&#10;}&#13;&#10;&#13;&#10;if ( typeof institution == &apos;undefined&apos; ) {&#13;&#10;&#9;var institution = &quot;&quot;;&#13;&#10;}&#13;&#10;&#13;&#10;if ( typeof targetfile == &apos;undefined&apos; ) {&#13;&#10;&#9;var targetfile = &quot;&quot;;&#13;&#10;&#9;alert (&quot;There is no location for target file of this Shell Letter&quot;);&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;if ( typeof targetdirectory == &apos;undefined&apos; ) {&#13;&#10;&#9;var targetdirectory = &quot;&quot;;&#13;&#10;&#9;alert (&quot;There is no location for target directory of this Shell Letter&quot;);&#13;&#10;}&#13;&#10;&#13;&#10;if ( typeof filetype == &apos;undefined&apos; ) {&#13;&#10;&#9;var filetype = &quot;&quot;;&#13;&#10;&#9;alert (&quot;There is no location for file type of this Shell Letter&quot;);&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;if ( typeof date == &apos;undefined&apos; ) {&#13;&#10;&#9;var date;&#13;&#10;&#9;&#13;&#10;&#9;today = new Date();&#13;&#10;&#9;&#13;&#10;&#9;day = today.getDate();&#13;&#10;&#9;month = today.getMonth();&#13;&#10;&#9;var monthname=new Array(&quot;January&quot;, &quot;February&quot;, &quot;March&quot;, &quot;April&quot;, &quot;May&quot;, &quot;June&quot;, &quot;July&quot;, &quot;August&quot;, &quot;September&quot;, &quot;October&quot;, &quot;November&quot;, &quot;December&quot;);&#13;&#10;&#9;year = today.getFullYear();&#13;&#10;&#9;&#13;&#10;&#9;date = day+&quot; &quot;+monthname[month]+&quot; &quot;+year;&#13;&#10;} &#13;&#10;&#13;&#10;&#13;&#10;if ( typeof timestamp == &apos;undefined&apos; ) {&#13;&#10;&#13;&#10;&#9;var timestamp;&#13;&#10;&#9;today = new Date();&#13;&#10;&#9;seconds = today.getSeconds();&#13;&#10;&#9;minutes = today.getMinutes();&#13;&#10;&#9;hours = today.getHours();&#13;&#10;&#9;day = today.getDate();&#13;&#10;&#9;month = today.getMonth()+1;&#13;&#10;&#9;year = today.getFullYear();&#13;&#10;&#9;year = (year - 2000);&#13;&#10;&#9;if(day&lt;10) day = &quot;0&quot; + day;&#13;&#10;&#9;if(month&lt;10) month = &quot;0&quot; + month;&#13;&#10;&#9;if(year&lt;10) year = &quot;0&quot; + year;&#13;&#10;&#9;if(hours&lt;10) hours = &quot;0&quot; + hours;&#13;&#10;&#9;if(minutes&lt;10) minutes = &quot;0&quot; + minutes;&#13;&#10;&#9;if(seconds&lt;10) seconds = &quot;0&quot; + seconds;&#13;&#10;&#9;timestamp = &quot;&quot; + day + month + year + hours + minutes + seconds;&#9;&#13;&#10;} &#13;&#10;&#13;&#10;&#13;&#10;if (typeof srcfile == &apos;undefined&apos;) {&#13;&#10;&#9;alert (&quot;There is no location for template document of this Shell Letter&quot;);&#13;&#10;} else {&#13;&#10;&#9;writeShellLetters(srcfile,  targetfile, targetdirectory, filetype, timestamp, learner_id, learner_forenames, learner_forename1, learner_surname, learner_surname2, HouseName_No, Address_Line1, Address_Line2, Address_Line3, Address_Line4, Postcode, Mailsort, session, session1, session2, institution);&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;function writeShellLetters(srcfile, targetfile, targetdirectory, filetype, timestamp, learner_id, learner_forenames, learner_forename1, learner_surname, learner_surname2, HouseName_No, Address_Line1, Address_Line2, Address_Line3, Address_Line4, Postcode, Mailsort, session, session1, session2, institution) {&#13;&#10;&#13;&#10;&#9;&#9;&#9;var objWord ;&#13;&#10;&#9;&#9;&#9;objWord = new ActiveXObject(&apos;Word.Application&apos;);&#13;&#10;&#9;&#9;&#9;&#13;&#10;&#9;&#9;&#9;objWord.visible = true;&#13;&#10;&#9;&#9;&#9;var saveas = targetdirectory + targetfile + &quot;_&quot; + learner_id + &quot;_&quot; + timestamp + &quot;.&quot; + filetype;&#13;&#10;&#9;&#9;&#9;&#13;&#10;&#9;&#9;&#9;try {&#13;&#10;&#9;&#9;&#9;&#9;objWord.Documents.Open(srcfile);&#13;&#10;&#9;&#9;&#9;&#9;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;learner_id&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;learner_id&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = learner_id;&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;learner_id&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;learner_forenames&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;learner_forenames&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = learner_forenames;&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;learner_forenames&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#9;&#9;&#9;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;learner_forename1&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;learner_forename1&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = initCaps(learner_forename1);&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;learner_forename1&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;learner_surname&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;learner_surname&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = learner_surname;&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;learner_surname&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;learner_surname2&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;learner_surname2&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = initCaps(learner_surname2);&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;learner_surname2&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;HouseName_No&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;HouseName_No&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = HouseName_No;&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;HouseName_No&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;Address_Line1&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;Address_Line1&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = Address_Line1;&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;Address_Line1&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;Address_Line2&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;Address_Line2&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = Address_Line2;&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;Address_Line2&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;Address_Line3&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;Address_Line3&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = Address_Line3;&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;Address_Line3&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#9;&#9;&#9;&#13;&#10;&#9;&#9;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;Address_Line4&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;Address_Line4&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = Address_Line4;&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;Address_Line4&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;Postcode&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;Postcode&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = Postcode;&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;Postcode&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;Mailsort&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;Mailsort&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = Mailsort;&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;Mailsort&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;session&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;session&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = initSession(session);&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;session&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;session1&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;session1&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = initSession(session1);&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;session1&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;session2&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;session2&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = initSession(session2);&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;session2&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;institution&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;institution&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = institution;&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;institution&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#13;&#10;&#9;&#9;&#9;if(objWord.ActiveDocument.Bookmarks.Exists(&quot;date&quot;)){&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Item(&quot;date&quot;).Select();&#13;&#10;&#9;&#9;&#9;&#9;objWord.Selection.Text = date;&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.Bookmarks.Add(&quot;date&quot;,objWord.Selection); &#13;&#10;&#9;&#9;&#9;}&#13;&#10;&#9;&#9;&#9;&#9;objWord.ActiveDocument.SaveAs(saveas);&#13;&#10;&#9;&#9;&#9;} catch(err) {&#13;&#10;&#9;&#9;&#9;&#9;alert(err.name + &quot; : &quot; + err.message);&#13;&#10;&#9;&#9;&#9;}&#9;&#9;&#9;&#9;&#9;&#9;&#13;&#10;}&#13;&#10;&#13;&#10;function initCaps(str) {&#13;&#10;&#9;if(str == &apos;undefined&apos;) {&#13;&#10;&#9;&#9;return &quot;&quot;;&#13;&#10;&#9;} else {&#13;&#10;&#9;var new_str = str.substring(0,1).toUpperCase() + str.substring(1,str.length).toLowerCase();&#13;&#10;&#9;return new_str;&#13;&#10;&#9;}&#13;&#10;}&#13;&#10;&#13;&#10;function initSession(str) {&#13;&#10;&#9;if(typeof str == &apos;undefined&apos;) {&#13;&#10;&#9;&#9;return &quot;Session undefined&quot;;&#13;&#10;&#9;} else {&#13;&#10;&#9;&#9;var nextSession = parseInt(str) + 1;&#13;&#10;&#9;&#9;var str = str + &quot;-&quot; + nextSession.toString();&#13;&#10;&#9;&#9;return str;&#13;&#10;&#9;}&#13;&#10;}&#13;&#10;' />
+              <property name='event' value='onclick' />
+              <property name='for' value='LearnerShellsForm:newShells:link' />
+              <property name='id' value='createShellLetter_customClientScript' />
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='learner_id' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.learner_id}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='srcfile' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.initialise.result.shell_path_out}/#{shellLetter.doc_name}.#{LearnerShellsDefaultviewView.initialise.result.shell_type_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='targetdirectory' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.initialise.result.shell_client_target_dir_out}#{facesContext.externalContext.userPrincipal.name}\' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='targetfile' />
+                <property name='value' value='#{shellLetter.doc_name}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='filetype' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.initialise.result.shell_type_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='learner_title' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.title_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='learner_title1' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.title_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='learner_forenames' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.forename_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='learner_forename1' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.forename_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='learner_surname' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.surname_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='learner_surname2' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.surname_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='HouseName_No' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.housename_no_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='Address_Line1' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.address_line1_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='Address_Line2' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.address_line2_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='Address_Line3' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.address_line3_out == null ? &apos;&apos; : LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.address_line3_out }' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='Address_Line4' />
+                <property name='value' value=' #{LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.address_line4_out == null ? &apos;&apos; : LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.address_line4_out }' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='Postcode' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.postcode_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='Mailsort' />
+                <property name='value' value=' #{LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.mailsort_out == null ? &apos;&apos; : LearnerShellsDefaultviewView.getLearnerAddr.result.learnerAddr.mailsort_out }' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='session' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getCourseInfo.result.session_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='session1' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getCourseInfo.result.session_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='session2' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getCourseInfo.result.session_out}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='institution' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.getCourseInfo.result.learning_provider_out}' />
+                <property name='valueType' value='string' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <property name='id' value='unattachedShell_propertyGroup' />
+      <property name='label' value='My unattached files for #{LearnerShellsDefaultviewView.learner_id}' />
+      <property name='rendered' value='#{LearnerShellsDefaultviewView.showMyFilesTable==&apos;true&apos;}' />
+      <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+        <property name='footerClass' value='portlet-section-footer' />
+        <property name='headerClass' value='portlet-section-subheader' />
+        <property name='id' value='unattachedShells' />
+        <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+        <property name='rows' value='20' />
+        <property name='selectedRowClass' value='portlet-section-selected' />
+        <property name='value' value='#{LearnerShellsDefaultviewView.myFilesProvider}' />
+        <property name='var' value='myFile' />
+        <property name='width' value='100%' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='value' value='My Files Provider' />
+          </control>
+        </facet>
+        <facet name='footer'>
+          <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+            <property name='for' value='LearnerShellsForm:unattachedShells' />
+            <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+              <property name='style' value='text-align:center;' />
+              <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+              </control>
+            </control>
+          </control>
+        </facet>
+        <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <property name='label' value='Name' />
+          <property name='sort' value='#{myFile.name}' />
+          <facet name='header'>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='Name' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='value' value='#{myFile.name}' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.SelectRowOnClick' renderer-type='com.webmethods.caf.faces.table.SelectRowOnClick'>
+            <property name='id' value='selectRowOnClick' />
+            <property name='multiple' value='false' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <property name='label' value='Created' />
+          <property name='sort' value='#{myFile.created}' />
+          <facet name='header'>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='Created' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='value' value='#{myFile.created}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <property name='id' value='column' />
+          <control component-type='com.webmethods.caf.faces.command.async.Link' renderer-type='com.webmethods.caf.faces.command.async.Link'>
+            <property name='id' value='link' />
+            <property name='refresh' value='LearnerShellsForm:unattachedShell_propertyGroup' />
+            <property name='value' value='Edit' />
+            <control component-type='com.webmethods.caf.faces.component.script.CustomClientScript' renderer-type='com.webmethods.caf.faces.render.html.script.CustomClientScriptRenderer'>
+              <property name='code' value='&#9;var objWord&#13;&#10;&#9;objWord = new ActiveXObject(&apos;Word.Application&apos;);&#13;&#10;&#9;objWord.visible = true;&#13;&#10;&#9;&#13;&#10;&#9;try&#13;&#10;&#9;{&#13;&#10;&#9;&#9;var absolutepath = (clientDir.toLowerCase() + filename + &quot;.&quot; + filetype);&#13;&#10;&#9;&#9;objWord.Documents.Open(absolutepath);&#13;&#10;&#9;}&#13;&#10;&#9;catch(err)&#13;&#10;&#9;{&#13;&#10;&#9;&#9;alert(err);&#13;&#10;&#9;}' />
+              <property name='event' value='onclick' />
+              <property name='id' value='editShellLetter_customClientScript' />
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='serverDir' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.initialise.result.shell_server_target_dir_out}#{facesContext.externalContext.userPrincipal.name}/' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='clientDir' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.initialise.result.shell_client_target_dir_out}#{facesContext.externalContext.userPrincipal.name}/' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='filename' />
+                <property name='value' value='#{myFile.fullName}' />
+                <property name='valueType' value='string' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.component.script.ScriptParameter' renderer-type='com.webmethods.caf.faces.render.html.script.ScriptParameterRenderer'>
+                <property name='name' value='filetype' />
+                <property name='value' value='#{LearnerShellsDefaultviewView.initialise.result.shell_type_out}' />
+                <property name='valueType' value='string' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <property name='id' value='column1' />
+          <control component-type='com.webmethods.caf.faces.command.async.Link' renderer-type='com.webmethods.caf.faces.command.async.Link'>
+            <property name='action' value='#{LearnerShellsDefaultviewView.attach}' signature='java.lang.String action()' />
+            <property name='id' value='link1' />
+            <property name='refresh' value='LearnerShellsForm:unattachedShell_propertyGroup' />
+            <property name='value' value='Attach' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <property name='id' value='column2' />
+          <control component-type='com.webmethods.caf.faces.command.async.Link' renderer-type='com.webmethods.caf.faces.command.async.Link'>
+            <property name='action' value='#{LearnerShellsDefaultviewView.removeFile}' signature='java.lang.String action()' />
+            <property name='id' value='link2' />
+            <property name='refresh' value='LearnerShellsForm:unattachedShell_propertyGroup' />
+            <property name='value' value='Delete' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.HiddenColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='value' value='#{myFile.fullName}' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='errorDialogScriptsBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <design-time-attribute name='controlGetterMethod' value='getErrorDialogScript' />
+        <property name='id' value='errorDialogScript' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='error_dialogCallScript' />
+        <property name='value' value='Event.waitUntilLoaded(&#13;&#10;&#9;function()&#13;&#10;&#9;{&#13;&#10;&#9;&#9;//showDialog();&#13;&#10;&#9;&#9;saas_Steps_showDialog();&#13;&#10;&#9;}&#13;&#10;);' />
+      </control>
+    </control>
+  </control>
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='redisplay' value='false' />
+  </control>
+</view>

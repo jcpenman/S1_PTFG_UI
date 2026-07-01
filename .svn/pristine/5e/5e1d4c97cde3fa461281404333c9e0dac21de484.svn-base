@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getSession" targetNamespace="http://192.168.186.3/STEPS_PT_UI.Shared_Resources.WSD" xmlns:tns="http://192.168.186.3/STEPS_PT_UI.Shared_Resources.WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://192.168.186.3/STEPS_PT_UI.Shared_Resources.WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://192.168.186.3/STEPS_PT_UI.Shared_Resources.WSD">
+          <xsd:complexType name="getSession">
+            <xsd:sequence>
+              <xsd:element name="learner_application_id_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getSessionResponse">
+            <xsd:sequence>
+              <xsd:element name="session_code_out" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="getSession" type="tns:getSession"/>
+			<xsd:element name="getSessionResponse" type="tns:getSessionResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getSession">
+    <wsdl:part name="parameters" element="tns:getSession">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getSessionResponse">
+    <wsdl:part name="parameters" element="tns:getSessionResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="STEPS_PT_UI.Shared_Resources.WSD_getSession_PortType">
+    <wsdl:operation name="getSession">
+      <wsdl:input message="tns:getSession">
+    </wsdl:input>
+      <wsdl:output message="tns:getSessionResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI.Shared_Resources.WSD_getSession_Binder" type="tns:STEPS_PT_UI.Shared_Resources.WSD_getSession_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getSession">
+      <soap:operation soapAction="STEPS_PT_UI.Shared_Resources.WSD_getSession_Binder_getSession" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getSession">
+    <wsdl:port name="STEPS_PT_UI.Shared_Resources.WSD_getSession_Port" binding="tns:STEPS_PT_UI.Shared_Resources.WSD_getSession_Binder">
+      <soap:address location="http://192.168.186.3:5555/ws/STEPS_PT_UI.Shared_Resources.WSD:getSession"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

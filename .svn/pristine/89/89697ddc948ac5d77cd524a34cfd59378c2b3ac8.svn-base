@@ -1,0 +1,640 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='ProviderAdHocQAReworkViewDefaultviewView' />
+  <property name='preferencesBean' value='ProviderAdHocQAReworkView' />
+  <design-time-attribute name='portlet' value='ProviderAdHocQAReworkView' />
+  <design-time-attribute name='taskTypeID' value='54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8' />
+  <design-time-attribute name='taskPortletType' value='taskView' />
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='taskViewForm' />
+    <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='globalOnly' value='true' />
+      <property name='rendered' value='false' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='align' value='left' />
+        <property name='id' value='staticCell' />
+        <property name='style' value='font-size: 18px;' />
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText3' />
+          <property name='value' value='Provider AdHoc QA Rework Workflow' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.DisableablePanel' renderer-type='com.webmethods.caf.faces.panel.DisableablePanel'>
+      <property name='disabled' value='#{!ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQAReworkView.editMode||!ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.currentUserAccepted}' />
+      <property name='id' value='TaskViewButtonsPanel' />
+      <property name='style' value='margin-top:5px;' />
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{ProviderAdHocQAReworkViewDefaultviewView.cancelView}' />
+        <property name='id' value='htmlCommandButton' />
+        <property name='value' value='Return To MyInBox' />
+      </control>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{ProviderAdHocQAReworkViewDefaultviewView.completeWorkItem}' />
+        <property name='id' value='htmlCommandButton1' />
+        <property name='value' value='Complete' />
+      </control>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{ProviderAdHocQAReworkViewDefaultviewView.pend}' />
+        <property name='id' value='htmlCommandButton2' />
+        <property name='value' value='Pend' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow3' />
+      <property name='rendered' value='#{!ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.currentUserAccepted}' />
+      <property name='style' value='margin-top:5px;' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='staticCell3' />
+        <property name='rendered' value='' />
+        <property name='style' value='color: #FF0000; font-size: 14px' />
+        <property name='width' value='100%' />
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText4' />
+          <property name='value' value='This task is already accepted by user  ' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText5' />
+          <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.lastAcceptedBy}' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText6' />
+          <property name='value' value='.  All task actions are disabled.' />
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel' />
+      <property name='rendered' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQAReworkView.showDebug}' />
+      <control component-type='javax.faces.HtmlOutputLabel' renderer-type='javax.faces.Label'>
+        <property name='for' value='htmlInputText' />
+        <property name='separator' value=':' />
+        <property name='value' value='qaType' />
+      </control>
+      <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+        <property name='id' value='htmlInputText' />
+        <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.qaType}' />
+        <property name='width' value='input20' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <design-time-attribute name='rolledUp' value='true' />
+        <property name='label' value='providerData' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Provider ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.providerID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Prov Type ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.provTypeID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Prov Status ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.provStatusID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Provider Name' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.providerName}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Provider House No Name' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.providerHouseNoName}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Provider Addr Line 1' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.providerAddrLine1}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Provider Addr Line 2' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.providerAddrLine2}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Provider Addr Line 3' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.providerAddrLine3}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Provider Addr Line 4' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.providerAddrLine4}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Provider Post Code' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.providerPostCode}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Provider Tel No' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.providerTelNo}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Provider Fax No' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.providerFaxNo}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Bank Sort Code' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.bankSortCode}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Bank Account No' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.bankAccountNo}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Main Contact Name' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.mainContactName}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Main Contact Position' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.mainContactPosition}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Main Contact House No Name' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.mainContactHouseNoName}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Main Contact Addr Line 1' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.mainContactAddrLine1}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Main Contact Addr Line 2' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.mainContactAddrLine2}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Main Contact Addr Line 3' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.mainContactAddrLine3}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Main Contact Addr Line 4' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.mainContactAddrLine4}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Main Contact Post Code' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.mainContactPostCode}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Main Contact Tel No' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.mainContactTelNo}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Main Contact Fax No' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.mainContactFaxNo}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Main Contact Email' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.mainContactEmail}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Fin Contact Name' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.finContactName}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Fin Contact Position' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.finContactPosition}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Fin Contact House No Name' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.finContactHouseNoName}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Fin Contact Addr Line 1' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.finContactAddrLine1}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Fin Contact Addr Line 2' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.finContactAddrLine2}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Fin Contact Addr Line 3' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.finContactAddrLine3}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Fin Contact Addr Line 4' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.finContactAddrLine4}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Fin Contact Post Code' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.finContactPostCode}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Fin Contact Tel No' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.finContactTelNo}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Fin Contact Fax No' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.finContactFaxNo}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Fin Contact Email' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.finContactEmail}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Suspend Payments' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.suspendPayments}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Suspend Letters' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.suspendLetters}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Outstanding Balance' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.providerData.outstandingBalance}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <design-time-attribute name='rolledUp' value='true' />
+        <property name='label' value='taskData' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='User ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.userID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Qa ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.qaID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Task Type' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.taskType}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Date Received' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.dateReceived}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Due Date' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.dueDate}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Name' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.name}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Task Status' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.taskStatus}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Route From' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.routeFrom}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Route To' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.routeTo}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='DOB' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.dob}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Postcode' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.postcode}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Route To Finance' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.routeToFinance}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Qa Approved' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.qaApproved}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='Reference ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskData.taskData.referenceID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow1' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell1' />
+        <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+          <property name='action' value='#{ProviderAdHocQAReworkViewDefaultviewView.disableTaskButtons}' />
+          <property name='disabled' value='' />
+          <property name='id' value='DisableButtonsControl' />
+          <property name='refresh' value='taskViewForm:TaskViewButtonsPanel' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow2' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell2' />
+        <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+          <property name='action' value='#{ProviderAdHocQAReworkViewDefaultviewView.enableTaskButtons}' />
+          <property name='disabled' value='' />
+          <property name='id' value='EnableButtonsControl' />
+          <property name='refresh' value='taskViewForm:TaskViewButtonsPanel' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='for' value=':taskViewForm:optionalPanel' />
+      <property name='rendered' value='false' />
+      <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;toggle.task.info&quot;]}' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.HideablePanel' renderer-type='com.webmethods.caf.faces.panel.HideablePanel'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='id' value='optionalPanel' />
+      <property name='rendered' value='false' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+        <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.panel.label&quot;]}' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.name.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.name}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.desc.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.description}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.created.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.createdDate}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='escape' value='false' />
+            <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.createdby.label&quot;]}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.createdBy}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.lastmod.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.lastModifiedDate}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='escape' value='false' />
+            <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.lastmodby.label&quot;]}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.lastModifiedBy}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.expires.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.expireDate}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.status.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.status}' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.PropertySubmit' renderer-type='com.webmethods.caf.faces.panel.PropertySubmit'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='rendered' value='false' />
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{ProviderAdHocQAReworkViewDefaultviewView.submitTask}' />
+          <property name='disabled' value='#{not ProviderAdHocQAReworkViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='rendered' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.autoAccept || ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.submit&quot;]}' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+          <property name='action' value='#{ProviderAdHocQAReworkViewDefaultviewView.cancelView}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.return&quot;]}' />
+        </control>
+      </facet>
+      <facet name='previous'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.acceptTask}' />
+          <property name='disabled' value='#{not ProviderAdHocQAReworkViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='rendered' value='#{!ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.autoAccept &amp;&amp; !ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.accept&quot;]}' />
+        </control>
+      </facet>
+      <facet name='next'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.unacceptTask}' />
+          <property name='disabled' value='#{not ProviderAdHocQAReworkViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='rendered' value='#{!ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.autoAccept &amp;&amp; ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.release&quot;]}' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{ProviderAdHocQAReworkViewDefaultviewView.completeTask}' />
+        <property name='disabled' value='#{not ProviderAdHocQAReworkViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+        <property name='rendered' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.autoAccept || ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.taskInfo.currentUserAccepted}' />
+        <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.complete&quot;]}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+        <property name='disabled' value='#{not ProviderAdHocQAReworkViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+        <property name='for' value=':assignToForm:assignedPrincipalPicker' />
+        <property name='id' value='toggleAssignedPrincipalPicker' />
+        <property name='rendered' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.adhocRouting}' />
+        <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;toggle.action.assignto&quot;]}' />
+        <property name='way' value='show' />
+      </control>
+    </control>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='assignToForm' />
+    <property name='rendered' value='#{ProviderAdHocQAReworkViewDefaultviewView.providerAdHocQARework.adhocRouting}' />
+    <control component-type='com.webmethods.caf.faces.panel.PrincipalPickerModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='applyButtonAction' value='#{ProviderAdHocQAReworkViewDefaultviewView.assignToPrincipals}' />
+      <property name='groupSearchAllowed' value='false' />
+      <property name='id' value='assignedPrincipalPicker' />
+      <property name='lazy' value='' />
+      <property name='progressDelay' value='' />
+      <property name='refreshOnShow' value='' />
+      <property name='suppressInputs' value='' />
+      <property name='targetValue' value='#{ProviderAdHocQAReworkViewDefaultviewView.principalList}' />
+      <property name='twoPass' value='' />
+    </control>
+  </control>
+</view>

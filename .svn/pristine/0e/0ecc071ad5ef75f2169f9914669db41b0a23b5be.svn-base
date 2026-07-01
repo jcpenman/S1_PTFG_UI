@@ -1,0 +1,431 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='CwnoteDefaultviewView' />
+  <property name='preferencesBean' value='Cwnote' />
+  <design-time-attribute name='portlet' value='cwnote' />
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='cwForm' />
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='errorhandling' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell74' />
+        <property name='width' value='90%' />
+        <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+          <property name='id' value='script2' />
+          <property name='value' value='function aeiou()&#13;&#10;{&#13;&#10;return false;&#13;&#10;}' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+          <property name='id' value='script1' />
+          <property name='value' value='document.body.addEventListener(&apos;oncontextmenu&apos;,aeiou);' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.IncludeStylesheet' renderer-type='com.webmethods.caf.faces.output.IncludeStylesheet'>
+          <property name='id' value='includeStylesheet' />
+          <property name='value' value='../../../../../../../../../../wm_cafshared/ui/css/dialog_box.css' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.IncludeScript' renderer-type='com.webmethods.caf.faces.output.IncludeScript'>
+          <property name='id' value='includeScript' />
+          <property name='value' value='../../../../../../../../../../wm_cafshared/ui/js/dialog_box.js' />
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='securityrolebp1' />
+      <property name='rendered' value='#{CwnoteDefaultviewView.cwnote.editMode eq &apos;true&apos;}' />
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='referenceIdHidden' />
+        <property name='value' value='#{CwnoteDefaultviewView.reference_id}' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='cwnoteidhi' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='notetypehi' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='sessionyearhi' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='notetexthi' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='footerClass' value='portlet-section-footer' />
+      <property name='headerClass' value='portlet-section-subheader' />
+      <property name='id' value='cwnotetable' />
+      <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+      <property name='rows' value='10' />
+      <property name='selectedRowClass' value='portlet-section-selected' />
+      <property name='value' value='#{CwnoteDefaultviewView.getCWNoteDocProvider}' />
+      <property name='var' value='getCWNoteDoc' />
+      <property name='width' value='100%' />
+      <facet name='footer'>
+        <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+          <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+            <property name='style' value='text-align:center;' />
+            <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+            </control>
+          </control>
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.table.HiddenColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='cwNoteId' />
+          <property name='value' value='#{getCWNoteDoc.cw_note_id}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Description' />
+        <property name='sort' value='#{getCWNoteDoc.description}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Description' />
+          </control>
+        </facet>
+        <control component-type='com.webmethods.caf.faces.table.SelectRowIndividualCheckbox' renderer-type='com.webmethods.caf.faces.table.SelectRowIndividualCheckbox'>
+          <property name='id' value='selectRowIndividualCheckbox' />
+          <property name='multiple' value='false' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.table.SelectRowOnClick' renderer-type='com.webmethods.caf.faces.table.SelectRowOnClick'>
+          <property name='id' value='selectRowOnClick' />
+          <property name='multiple' value='false' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='noteType' />
+          <property name='value' value='#{getCWNoteDoc.description}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Note_date' />
+        <property name='sort' value='#{getCWNoteDoc.note_date}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Note Date' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='noteDate' />
+          <property name='value' value='#{getCWNoteDoc.note_date}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Session_year' />
+        <property name='sort' value='#{getCWNoteDoc.session_year}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Session Year' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='sessionYear' />
+          <property name='value' value='#{getCWNoteDoc.session_year}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Note_text' />
+        <property name='sort' value='#{getCWNoteDoc.note_text}' />
+        <property name='width' value='100px' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Note' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='noteText' />
+          <property name='value' value='#{getCWNoteDoc.note_text}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Last_updated_by' />
+        <property name='sort' value='#{getCWNoteDoc.last_updated_by}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='Last Updated By' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='lastUpdatedBy' />
+          <property name='value' value='#{getCWNoteDoc.last_updated_by}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText' />
+            <property name='value' value='Last Updated On' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='lastUpdatedOn' />
+          <property name='value' value='#{getCWNoteDoc.last_updated_on}' />
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='securityrolebp2' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow1' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell3' />
+          <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+            <property name='disabled' value='#{CwnoteDefaultviewView.cwnote.editMode != &apos;true&apos;}' />
+            <property name='id' value='addnewbutton' />
+            <property name='label' value='Add New Record' />
+            <property name='onclick' value='CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionyearadd&quot;]}&apos;).setValue(&quot;&quot;);&#13;&#10;CAF.model(&apos;#{activePageBean.clientIds[&quot;notetextadd&quot;]}&apos;).setValue(&quot;&quot;);&#13;&#10;CAF.model(&apos;#{activePageBean.clientIds[&quot;addmd&quot;]}&apos;).setVisible(true);' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell' />
+          <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+            <property name='disabled' value='#{CwnoteDefaultviewView.cwnote.editMode ne &apos;true&apos; or CwnoteDefaultviewView.disableEditButton eq true}' />
+            <property name='id' value='editbutton' />
+            <property name='label' value='Edit' />
+            <property name='onclick' value='//Populate the hidden input fields with the data from the selected line item.&#13;&#10;//Processing is carried out to convert String dates to a Javascript date object for input to the&#13;&#10;//date picker object.&#13;&#10;&#13;&#10;var cwnoteidhi = CAF.model(&apos;#{activePageBean.clientIds[&quot;cwnoteidhi&quot;]}&apos;).getValue();&#13;&#10;var notetypehi = CAF.model(&apos;#{activePageBean.clientIds[&quot;notetypehi&quot;]}&apos;).getValue();&#13;&#10;var sessionyearhi = CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionyearhi&quot;]}&apos;).getValue();&#13;&#10;var rawtexthi = CAF.model(&apos;#{activePageBean.clientIds[&quot;notetexthi&quot;]}&apos;).getValue();&#13;&#10;&#13;&#10;var notetexthi=rawtexthi.replace(/&amp;amp;/g,&apos;&amp;&apos;).replace(/&amp;lt;/g,&apos;&lt;&apos;).replace(/&amp;gt;/g,&apos;&gt;&apos;);&#13;&#10;&#13;&#10;var cwnoteidedit = CAF.model(&apos;#{activePageBean.clientIds[&quot;cwnoteidedit&quot;]}&apos;);&#13;&#10;var notetypeedit = CAF.model(&apos;#{activePageBean.clientIds[&quot;notetypeedit&quot;]}&apos;);&#13;&#10;var sessionyearedit = CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionyearedit&quot;]}&apos;);&#13;&#10;var notetextedit = CAF.model(&apos;#{activePageBean.clientIds[&quot;notetextedit&quot;]}&apos;);&#13;&#10;&#13;&#10;cwnoteidedit.setValue(cwnoteidhi);&#13;&#10;&#13;&#10;&#13;&#10;var a = notetypeedit.list();&#13;&#10;for(i=0; i&lt;a.size(); i++)&#13;&#10;{&#13;&#10;if(a[i].getLabel() == notetypehi)&#13;&#10;{&#13;&#10;notetypeedit.setValue(a[i].getValue());&#13;&#10;}&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;sessionyearedit.setValue(sessionyearhi);&#13;&#10;notetextedit.setValue(notetexthi);&#13;&#10;&#13;&#10;CAF.model(&apos;#{activePageBean.clientIds[&quot;editmd&quot;]}&apos;).setVisible(true);' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell1' />
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='javascriptpanel' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='editmd' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText14' />
+          <property name='value' value='Edit Caseworker Note Record' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+          <property name='id' value='button' />
+          <property name='label' value='Update' />
+          <property name='onclick' value='const session = CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionyearedit&quot;]}&apos;);&#13;&#10;const sessionval = session.getValue();&#13;&#10;&#13;&#10;const notetext = CAF.model(&apos;#{activePageBean.clientIds[&quot;notetextedit&quot;]}&apos;);&#13;&#10;const notetextval = notetext.getValue();&#13;&#10;&#13;&#10;/*&#13;&#10;var sessionisnumber = &quot;true&quot;;&#13;&#10;var i = 0;&#13;&#10;while(i&lt;sessionval.length)&#13;&#10;{&#13;&#10;&#9;var character = sessionval.substr(i,1);&#13;&#10;&#9;if(character != &quot;0&quot; &amp;&amp; character != &quot;1&quot; &amp;&amp; character != &quot;2&quot; &amp;&amp; character != &quot;3&quot; &amp;&amp; character != &quot;4&quot; &amp;&amp; character != &quot;5&quot; &amp;&amp; character != &quot;6&quot; &amp;&amp; character != &quot;7&quot; &amp;&amp; character != &quot;8&quot; &amp;&amp; character != &quot;9&quot;)&#13;&#10;&#9;{&#13;&#10;&#9;sessionisnumber = &quot;false&quot;;&#13;&#10;&#9;}&#13;&#10;&#9;i++;&#13;&#10;}&#13;&#10;if(sessionisnumber == &quot;false&quot;) {&#13;&#10;&#9;alert(&quot;Session contains a non numeric character&quot;);&#13;&#10;}&#13;&#10;*/&#13;&#10;&#13;&#10;// Replaced above with this&#13;&#10;if (isNaN( parseFloat(sessionval) )) {&#13;&#10;&#9;alert(&quot;Session contains a non numeric character or is empty&quot;);&#13;&#10;}&#13;&#10;&#13;&#10;if(notetextval.length == 0) {&#13;&#10;&#9;alert(&quot;Note text cannot be empty&quot;);&#13;&#10;}&#13;&#10;&#13;&#10;if(notetextval.length &gt; 300) {&#13;&#10;&#9;alert(&quot;Note text cannot exceed 300 characters. You have entered &quot;+notetextval.length+&quot; characters&quot;);&#13;&#10;}&#13;&#10;&#13;&#10;//if(sessionval.length &gt;0 &amp;&amp; notetextval.length &gt;0 &amp;&amp; notetextval.length &lt;= 300 &amp;&amp; sessionisnumber == &quot;true&quot;) {&#13;&#10;if(sessionval.length &gt;0 &amp;&amp; notetextval.length &gt;0 &amp;&amp; notetextval.length &lt;= 300) {&#13;&#10;  //Clear the selected line item&#13;&#10;  const table = CAF.model(&apos;#{activePageBean.clientIds[&quot;cwnotetable&quot;]}&apos;);&#13;&#10;  table.selectNone();&#13;&#10;  const refIdPref = CAF.model(&apos;#{activePageBean.clientIds[&quot;referenceIdHidden&quot;]}&apos;);&#13;&#10;  const refIdPrefVal = refIdPref.getValue();&#13;&#10;  const editRefIdParam = CAF.model(&apos;#{activePageBean.clientIds[&quot;editLearnerIdParam&quot;]}&apos;);&#13;&#10;  editRefIdParam.setValue(refIdPrefVal);&#13;&#10;  &#13;&#10;CAF.model(&apos;#{activePageBean.clientIds[&quot;editcw&quot;]}&apos;).go();&#13;&#10;}' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='cwForm:editmd' />
+          <property name='id' value='oneWayToggleButton' />
+          <property name='value' value='Cancel' />
+          <property name='way' value='hide' />
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow2' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell26' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell4' />
+          <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+            <property name='id' value='cwnoteidedit' />
+            <property name='value' value='#{CwnoteDefaultviewView.updateCWNote.parameters.updateCWNote.cw_note_id_in}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow5' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell9' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText13' />
+            <property name='value' value='Session' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell10' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='sessionyearedit' />
+            <property name='maxlength' value='4' />
+            <property name='value' value='#{CwnoteDefaultviewView.updateCWNote.parameters.updateCWNote.session_year_in}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow3' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell5' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText5' />
+            <property name='value' value='Note Type' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell6' />
+          <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+            <property name='disabledClass' value='disabled' />
+            <property name='enabledClass' value='enabled' />
+            <property name='id' value='notetypeedit' />
+            <property name='value' value='#{CwnoteDefaultviewView.updateCWNote.parameters.updateCWNote.note_type_id_in}' />
+            <property name='width' value='input20' />
+            <control component-type='javax.faces.SelectItems' renderer-type=''>
+              <property name='id' value='selectItems' />
+              <property name='value' value='#{CwnoteDefaultviewView.idDescriptionForNoteTypeDocProvider}' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow4' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell7' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText6' />
+            <property name='value' value='Note Text' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell8' />
+          <control component-type='javax.faces.HtmlInputTextarea' renderer-type='javax.faces.Textarea'>
+            <property name='cols' value='60' />
+            <property name='id' value='notetextedit' />
+            <property name='rows' value='5' />
+            <property name='value' value='#{CwnoteDefaultviewView.updateCWNote.parameters.updateCWNote.note_text_in}' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+            <property name='id' value='htmlButton1' />
+            <property name='label' value='Character Count ?' />
+            <property name='onclick' value='var notetext = CAF.model(&apos;#{activePageBean.clientIds[&quot;notetextedit&quot;]}&apos;);&#13;&#10;var notetextval = notetext.getValue();&#13;&#10;alert(&quot;You have currently entered &quot;+notetextval.length+&quot; characters&quot;);&#13;&#10;' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+        <property name='action' value='#{CwnoteDefaultviewView.updateCWNoteAction}' />
+        <property name='id' value='editcw' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='editLearnerIdParam' />
+        <property name='value' value='#{CwnoteDefaultviewView.updateCWNote.parameters.updateCWNote.learner_id_in}' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='addmd' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText3' />
+          <property name='value' value='Add New Caseworker Note Record' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+          <property name='id' value='button1' />
+          <property name='label' value='Insert' />
+          <property name='onclick' value='const session = CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionyearadd&quot;]}&apos;);&#13;&#10;const sessionval = session.getValue();&#13;&#10;&#13;&#10;const notetext = CAF.model(&apos;#{activePageBean.clientIds[&quot;notetextadd&quot;]}&apos;);&#13;&#10;const notetextval = notetext.getValue();&#13;&#10;&#13;&#10;/*&#13;&#10;var sessionisnumber = &quot;true&quot;;&#13;&#10;var i = 0;&#13;&#10;while(i&lt;sessionval.length)&#13;&#10;{&#13;&#10;&#9;var character = sessionval.substr(i,1);&#13;&#10;&#9;if(character != &quot;0&quot; &amp;&amp; character != &quot;1&quot; &amp;&amp; character != &quot;2&quot; &amp;&amp; character != &quot;3&quot; &amp;&amp; character != &quot;4&quot; &amp;&amp; character != &quot;5&quot; &amp;&amp; character != &quot;6&quot; &amp;&amp; character != &quot;7&quot; &amp;&amp; character != &quot;8&quot; &amp;&amp; character != &quot;9&quot;)&#13;&#10;&#9;{&#13;&#10;&#9;sessionisnumber = &quot;false&quot;;&#13;&#10;&#9;}&#13;&#10;&#9;i++;&#13;&#10;}&#13;&#10;if(sessionisnumber == &quot;false&quot;) {&#13;&#10;&#9;alert(&quot;Session contains a non numeric character&quot;);&#13;&#10;}&#13;&#10;*/&#13;&#10;&#13;&#10;// Replaced above with this&#13;&#10;if (isNaN( parseFloat(sessionval) )) {&#13;&#10;&#9;alert(&quot;Session contains a non numeric character or is empty&quot;);&#13;&#10;}&#13;&#10;&#13;&#10;if(notetextval.length == 0) {&#13;&#10;&#9;alert(&quot;Note text cannot be empty&quot;);&#13;&#10;}&#13;&#10;&#13;&#10;if(notetextval.length &gt; 300) {&#13;&#10;&#9;alert(&quot;Note text cannot exceed 300 characters. You have entered &quot;+notetextval.length+&quot; characters&quot;);&#13;&#10;}&#13;&#10;&#13;&#10;//if(sessionval.length &gt;0 &amp;&amp; notetextval.length &gt;0 &amp;&amp; notetextval.length &lt;= 300 &amp;&amp; sessionisnumber == &quot;true&quot;) {&#13;&#10;if(sessionval.length &gt;0 &amp;&amp; notetextval.length &gt;0 &amp;&amp; notetextval.length &lt;= 300) {&#13;&#10;&#9;const refIdPref = CAF.model(&apos;#{activePageBean.clientIds[&quot;referenceIdHidden&quot;]}&apos;);&#13;&#10;&#9;const refIdPrefVal = refIdPref.getValue();&#13;&#10;&#9;const addRefIdParam = CAF.model(&apos;#{activePageBean.clientIds[&quot;addLearnerIdParam&quot;]}&apos;);&#13;&#10;&#9;addRefIdParam.setValue(refIdPrefVal);&#13;&#10;&#13;&#10;&#9;CAF.model(&apos;#{activePageBean.clientIds[&quot;addcw&quot;]}&apos;).go();&#13;&#10;}&#13;&#10;' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='cwForm:addmd' />
+          <property name='id' value='oneWayToggleButton1' />
+          <property name='value' value='Cancel' />
+          <property name='way' value='hide' />
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow7' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell13' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText4' />
+            <property name='value' value='Session' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell14' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='sessionyearadd' />
+            <property name='maxlength' value='4' />
+            <property name='value' value='#{CwnoteDefaultviewView.insertCWNote.parameters.insertCWNote.session_year_in}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow8' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell15' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText7' />
+            <property name='value' value='Note Type' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell16' />
+          <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+            <property name='disabledClass' value='disabled' />
+            <property name='enabledClass' value='enabled' />
+            <property name='id' value='notetypeadd' />
+            <property name='value' value='#{CwnoteDefaultviewView.insertCWNote.parameters.insertCWNote.note_type_id_in}' />
+            <property name='width' value='input20' />
+            <control component-type='javax.faces.SelectItems' renderer-type=''>
+              <property name='id' value='selectItems1' />
+              <property name='value' value='#{CwnoteDefaultviewView.idDescriptionForNoteTypeDocProvider}' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow9' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell17' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText8' />
+            <property name='value' value='Note Text' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell18' />
+          <control component-type='javax.faces.HtmlInputTextarea' renderer-type='javax.faces.Textarea'>
+            <property name='cols' value='60' />
+            <property name='id' value='notetextadd' />
+            <property name='required' value='' />
+            <property name='rows' value='5' />
+            <property name='value' value='#{CwnoteDefaultviewView.insertCWNote.parameters.insertCWNote.note_text_in}' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+            <property name='id' value='htmlButton' />
+            <property name='label' value='Character Count ?' />
+            <property name='onclick' value='var notetext = CAF.model(&apos;#{activePageBean.clientIds[&quot;notetextadd&quot;]}&apos;);&#13;&#10;var notetextval = notetext.getValue();&#13;&#10;alert(&quot;You have currently entered &quot;+notetextval.length+&quot; characters&quot;);&#13;&#10;' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+        <property name='action' value='#{CwnoteDefaultviewView.insertCWNoteAction}' />
+        <property name='id' value='addcw' />
+      </control>
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='addLearnerIdParam' />
+        <property name='value' value='#{CwnoteDefaultviewView.insertCWNote.parameters.insertCWNote.reference_id_in}' />
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='jsbp' />
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='script' />
+        <property name='value' value='//Event.observe(window, &quot;load&quot;, function(){&#13;&#10;CAF.model(&apos;#{activePageBean.clientIds[&quot;cwnotetable&quot;]}&apos;).addRowChangeListener(&#13;&#10;  function(id, rowId, type) &#13;&#10;  {&#13;&#10; var cw_note_id = &quot;&quot;;&#13;&#10; var note_type = &quot;&quot;;&#13;&#10; var session_year = &quot;&quot;;&#13;&#10; var note_text = &quot;&quot;;&#13;&#10;var table = CAF.model(&apos;#{activePageBean.clientIds[&quot;cwnotetable&quot;]}&apos;);&#13;&#10;&#13;&#10;    &#9;&#9;if (type==&quot;select&quot; ) &#13;&#10;&#9;&#9;    {&#13;&#10;&#9;&#9;    //Check if any rows have actually been selected as the row click may be to deselect an item&#13;&#10;&#9;&#9;    var size = table.size();&#13;&#10;&#9;&#9;    var counter = 0;&#13;&#10;&#9;&#9;    var selected = &quot;false&quot;;&#13;&#10;&#9;&#9;    while(counter &lt; size)&#13;&#10;&#9;&#9;    {&#13;&#10;&#9;&#9;    if(table.isSelected(counter))&#13;&#10;&#9;&#9;    {&#13;&#10;&#9;&#9;    selected = &quot;true&quot;;&#13;&#10;&#9;&#9;    }&#13;&#10;&#9;&#9;    counter++;&#13;&#10;&#9;&#9;    }&#13;&#10;&#9;&#9;    if(selected==&quot;true&quot;)&#13;&#10;&#9;&#9;    {&#13;&#10;&#9;&#9;    CAF.model(&apos;#{activePageBean.clientIds[&quot;editbutton&quot;]}&apos;).setDisabled (false);  &#13;&#10;&#9;&#9;    CAF.model(&apos;#{activePageBean.clientIds[&quot;addnewbutton&quot;]}&apos;).setDisabled (true); &#13;&#10;&#9;&#9;    }&#13;&#10;&#9;&#9;    if(selected==&quot;false&quot;)&#13;&#10;&#9;&#9;    {&#13;&#10;&#9;&#9;    CAF.model(&apos;#{activePageBean.clientIds[&quot;editbutton&quot;]}&apos;).setDisabled (true);  &#13;&#10;&#9;&#9;    CAF.model(&apos;#{activePageBean.clientIds[&quot;addnewbutton&quot;]}&apos;).setDisabled (false); &#13;&#10;&#9;&#9;    }&#13;&#10;&#9;&#9;    }&#13;&#10;&#9;&#9;    &#13;&#10;&#9;&#9;&#9;&#13;&#10;&#9;&#9;&#9;//Get values from the currently selected row&#13;&#10;&#9;&#9;    var values = CAF.model(rowId).getValues();&#13;&#10;   &#9;&#9;    cw_note_id = values[&quot;cwNoteId&quot;];&#13;&#10;&#9;&#9;    note_type = values[&quot;noteType&quot;];&#13;&#10;&#9;&#9;    session_year = values[&quot;sessionYear&quot;];&#13;&#10;&#9;&#9;    note_text = values[&quot;noteText&quot;];&#13;&#10;&#9;&#9;    &#13;&#10;&#9;&#9;    &#13;&#10;&#9;&#9;    //Populate hidden fields with the selected row values&#13;&#10;&#9;&#9;    var A = CAF.model(&apos;#{activePageBean.clientIds[&quot;cwnoteidhi&quot;]}&apos;);&#13;&#10;&#9;&#9;    A.setValue(cw_note_id);  &#13;&#10;  &#9;&#9;    var B = CAF.model(&apos;#{activePageBean.clientIds[&quot;notetypehi&quot;]}&apos;);&#13;&#10;  &#9;&#9;    B.setValue(note_type);  &#13;&#10;   &#9;&#9;   var C = CAF.model(&apos;#{activePageBean.clientIds[&quot;sessionyearhi&quot;]}&apos;);&#13;&#10;  &#9;&#9;    C.setValue(session_year);&#13;&#10; &#9;&#9;&#9;var D = CAF.model(&apos;#{activePageBean.clientIds[&quot;notetexthi&quot;]}&apos;);&#13;&#10;&#9;&#9;    D.setValue(note_text);  &#13;&#10; }&#13;&#10;);&#13;&#10;&#13;&#10;//}&#13;&#10;//);&#13;&#10;' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <design-time-attribute name='controlGetterMethod' value='getErrorscript' />
+        <property name='id' value='errorscript' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='script3' />
+        <property name='value' value='Event.waitUntilLoaded(&#13;&#10;function()&#13;&#10;{&#13;&#10;saas_Steps_showDialog();&#13;&#10;});' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+      <property name='id' value='errorMessages' />
+    </control>
+  </control>
+</view>

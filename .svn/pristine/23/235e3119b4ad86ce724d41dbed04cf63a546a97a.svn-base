@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/edmImages_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="edmImages_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/edmImages_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/edmImages_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/edmImages_WSD">
+          
+          <xsd:complexType name="getEdmImagesFS">
+            <xsd:sequence>
+              <xsd:element name="learner_id_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getEdmImagesFSResponse">
+            <xsd:sequence>
+              <xsd:element name="edmImageDocument" nillable="true" type="tns:ArrayOfedmImageDocument"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="edmImageDocument">
+            <xsd:sequence>
+              <xsd:element name="object_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="document_type_code" nillable="true" type="xsd:string"/>
+              <xsd:element name="doc_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="viewed_doc" nillable="true" type="xsd:string"/>
+              <xsd:element name="session_year" nillable="true" type="xsd:string"/>
+              <xsd:element name="scan_date" nillable="true" type="xsd:string"/>
+              <xsd:element name="rescan_req" nillable="true" type="xsd:string"/>
+              <xsd:element name="req_original" nillable="true" type="xsd:string"/>
+              <xsd:element name="annot" nillable="true" type="xsd:string"/>
+              <xsd:element name="attachment_type_code" nillable="true" type="xsd:string"/>
+              <xsd:element name="batch_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="envelope_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="document_type_count" nillable="true" type="xsd:string"/>
+              <xsd:element name="doc_code" nillable="true" type="xsd:string"/>
+              <xsd:element name="unique_id" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfedmImageDocument">
+<xsd:sequence>
+			<xsd:element name="ArrayOfedmImageDocumentItem" type="tns:edmImageDocument" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getEdmImagesFS" type="tns:getEdmImagesFS"/>
+			<xsd:element name="getEdmImagesFSResponse" type="tns:getEdmImagesFSResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="edmImages_WSD_PortType_getEdmImagesFSResponse">
+    <wsdl:part name="parameters" element="tns:getEdmImagesFSResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="edmImages_WSD_PortType_getEdmImagesFS">
+    <wsdl:part name="parameters" element="tns:getEdmImagesFS">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="edmImages_WSD_PortType">
+    <wsdl:operation name="getEdmImagesFS">
+      <wsdl:input message="tns:edmImages_WSD_PortType_getEdmImagesFS">
+    </wsdl:input>
+      <wsdl:output message="tns:edmImages_WSD_PortType_getEdmImagesFSResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_EDM_WSD_edmImages_WSD_Binder" type="tns:edmImages_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getEdmImagesFS">
+      <soap:operation soapAction="STEPS_PT_UI_EDM_WSD_edmImages_WSD_Binder_getEdmImagesFS" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="edmImages_WSD">
+    <wsdl:port name="STEPS_PT_UI_EDM_WSD_edmImages_WSD_Port" binding="tns:STEPS_PT_UI_EDM_WSD_edmImages_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.EDM.WSD:edmImages_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

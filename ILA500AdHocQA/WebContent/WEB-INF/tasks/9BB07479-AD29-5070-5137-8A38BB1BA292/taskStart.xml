@@ -1,0 +1,19 @@
+<CONFIG>
+	<CONTEXT alias="9BB07479-AD29-5070-5137-8A38BB1BA292.task.app">
+		<folder name="Start" description="LearnerAdHocQARework Start" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.task.app.start.page" isTaskFolder="false">
+			<Mode type="sync">
+	            <page>
+	            	<row>
+	            		<column>
+	            			<ila500adhocqa___learneradhocqareworktaskstart name="Task Start" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.task.app.start.portlet">
+	                            <layout name="titlebar" value="false"/>
+	                            <layout name="border" value="false"/>            			
+	            			</ila500adhocqa___learneradhocqareworktaskstart>
+	                    </column>
+	                </row>
+	                <hobos/>
+	            </page>
+	        </Mode>
+        </folder>
+    </CONTEXT>
+</CONFIG>

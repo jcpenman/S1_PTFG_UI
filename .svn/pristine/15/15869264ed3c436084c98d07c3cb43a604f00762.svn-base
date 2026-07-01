@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pageflow:Pageflow xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:pageflow="http://www.sybase.com/suade/pageflow" id="pf12260518623790" configfile="/learningproviderpayments/WebContent/WEB-INF/faces-config.xml">
+  <nodes xsi:type="pageflow:PFPage" name="Providerpayments/*" x="122" y="178" id="pf12260518741051" referenceLink="//@navigationRule.0/@fromViewId|" outlinks="pf12260518741052" path="Providerpayments/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Providerpayments/default.view" x="338" y="178" id="pf12260518741053" referenceLink="//@navigationRule.0/@navigationCase.0/@toViewId|" inlinks="pf12260518741052" path="/Providerpayments/default.view"/>
+  <links id="pf12260518741052" target="pf12260518741053" source="pf12260518741051" outcome="default"/>
+</pageflow:Pageflow>

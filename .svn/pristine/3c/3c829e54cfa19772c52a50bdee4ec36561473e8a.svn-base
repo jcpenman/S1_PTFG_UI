@@ -1,0 +1,19 @@
+<CONFIG>
+	<CONTEXT alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.task.app">
+		<folder name="Start" description="ProviderAdHocQARework Start" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.task.app.start.page" isTaskFolder="false">
+			<Mode type="sync">
+	            <page>
+	            	<row>
+	            		<column>
+	            			<ila500adhocqa___provideradhocqareworktaskstart name="Task Start" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.task.app.start.portlet">
+	                            <layout name="titlebar" value="false"/>
+	                            <layout name="border" value="false"/>            			
+	            			</ila500adhocqa___provideradhocqareworktaskstart>
+	                    </column>
+	                </row>
+	                <hobos/>
+	            </page>
+	        </Mode>
+        </folder>
+    </CONTEXT>
+</CONFIG>

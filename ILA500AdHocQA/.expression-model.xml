@@ -1,0 +1,505 @@
+<expression-model><expression-tree>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields.ilarefnum" type="java.lang.String">
+		<name>ilarefnum</name>
+		<display-name>Ilarefnum</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["ilarefnum.field"]' type="java.lang.String">
+		<name>ilarefnum.field</name>
+		<display-name>Ilarefnum.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["ilarefnum.operator"]' type="java.lang.String">
+		<name>ilarefnum.operator</name>
+		<display-name>Ilarefnum.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.ilarefnum" type="java.lang.String">
+		<name>ilarefnum</name>
+		<display-name>Ilarefnum</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["ilarefnum.field"]' type="java.lang.String">
+		<name>ilarefnum.field</name>
+		<display-name>Ilarefnum.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["ilarefnum.operator"]' type="java.lang.String">
+		<name>ilarefnum.operator</name>
+		<display-name>Ilarefnum.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields.userID" type="java.lang.String">
+		<name>userID</name>
+		<display-name>User ID</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["userID.field"]' type="java.lang.String">
+		<name>userID.field</name>
+		<display-name>User ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["userID.operator"]' type="java.lang.String">
+		<name>userID.operator</name>
+		<display-name>User ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.userID" type="java.lang.String">
+		<name>userID</name>
+		<display-name>User ID</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["userID.field"]' type="java.lang.String">
+		<name>userID.field</name>
+		<display-name>User ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["userID.operator"]' type="java.lang.String">
+		<name>userID.operator</name>
+		<display-name>User ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields.ilarefnum" type="java.lang.String">
+		<name>ilarefnum</name>
+		<display-name>Ilarefnum</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["ilarefnum.field"]' type="java.lang.String">
+		<name>ilarefnum.field</name>
+		<display-name>Ilarefnum.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["ilarefnum.operator"]' type="java.lang.String">
+		<name>ilarefnum.operator</name>
+		<display-name>Ilarefnum.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields.ilarefnum" type="java.lang.String">
+		<name>ilarefnum</name>
+		<display-name>Ilarefnum</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["ilarefnum.field"]' type="java.lang.String">
+		<name>ilarefnum.field</name>
+		<display-name>Ilarefnum.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["ilarefnum.operator"]' type="java.lang.String">
+		<name>ilarefnum.operator</name>
+		<display-name>Ilarefnum.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields.dob" type="java.lang.String">
+		<name>dob</name>
+		<display-name>Dob</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["dob.field"]' type="java.lang.String">
+		<name>dob.field</name>
+		<display-name>Dob.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["dob.operator"]' type="java.lang.String">
+		<name>dob.operator</name>
+		<display-name>Dob.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields.dob" type="java.lang.String">
+		<name>dob</name>
+		<display-name>Dob</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["dob.field"]' type="java.lang.String">
+		<name>dob.field</name>
+		<display-name>Dob.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["dob.operator"]' type="java.lang.String">
+		<name>dob.operator</name>
+		<display-name>Dob.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields.postcode" type="java.lang.String">
+		<name>postcode</name>
+		<display-name>Postcode</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["postcode.field"]' type="java.lang.String">
+		<name>postcode.field</name>
+		<display-name>Postcode.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["postcode.operator"]' type="java.lang.String">
+		<name>postcode.operator</name>
+		<display-name>Postcode.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields.postcode" type="java.lang.String">
+		<name>postcode</name>
+		<display-name>Postcode</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["postcode.field"]' type="java.lang.String">
+		<name>postcode.field</name>
+		<display-name>Postcode.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["postcode.operator"]' type="java.lang.String">
+		<name>postcode.operator</name>
+		<display-name>Postcode.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields.userID" type="java.lang.String">
+		<name>userID</name>
+		<display-name>User ID</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["userID.field"]' type="java.lang.String">
+		<name>userID.field</name>
+		<display-name>User ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["userID.operator"]' type="java.lang.String">
+		<name>userID.operator</name>
+		<display-name>User ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields.userID" type="java.lang.String">
+		<name>userID</name>
+		<display-name>User ID</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["userID.field"]' type="java.lang.String">
+		<name>userID.field</name>
+		<display-name>User ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["userID.operator"]' type="java.lang.String">
+		<name>userID.operator</name>
+		<display-name>User ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields.taskStatus" type="java.lang.String">
+		<name>taskStatus</name>
+		<display-name>Task Status</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["taskStatus.field"]' type="java.lang.String">
+		<name>taskStatus.field</name>
+		<display-name>Task Status.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["taskStatus.operator"]' type="java.lang.String">
+		<name>taskStatus.operator</name>
+		<display-name>Task Status.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields.taskStatus" type="java.lang.String">
+		<name>taskStatus</name>
+		<display-name>Task Status</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskStatus.field"]' type="java.lang.String">
+		<name>taskStatus.field</name>
+		<display-name>Task Status.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskStatus.operator"]' type="java.lang.String">
+		<name>taskStatus.operator</name>
+		<display-name>Task Status.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields.taskStatus" type="java.lang.String">
+		<name>taskStatus</name>
+		<display-name>Task Status</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["taskStatus.field"]' type="java.lang.String">
+		<name>taskStatus.field</name>
+		<display-name>Task Status.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["taskStatus.operator"]' type="java.lang.String">
+		<name>taskStatus.operator</name>
+		<display-name>Task Status.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.taskStatus" type="java.lang.String">
+		<name>taskStatus</name>
+		<display-name>Task Status</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskStatus.field"]' type="java.lang.String">
+		<name>taskStatus.field</name>
+		<display-name>Task Status.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskStatus.operator"]' type="java.lang.String">
+		<name>taskStatus.operator</name>
+		<display-name>Task Status.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields.providerID" type="java.lang.String">
+		<name>providerID</name>
+		<display-name>Provider ID</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["providerID.field"]' type="java.lang.String">
+		<name>providerID.field</name>
+		<display-name>Provider ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["providerID.operator"]' type="java.lang.String">
+		<name>providerID.operator</name>
+		<display-name>Provider ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.providerID" type="java.lang.String">
+		<name>providerID</name>
+		<display-name>Provider ID</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["providerID.field"]' type="java.lang.String">
+		<name>providerID.field</name>
+		<display-name>Provider ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["providerID.operator"]' type="java.lang.String">
+		<name>providerID.operator</name>
+		<display-name>Provider ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields.taskStatus" type="java.lang.String">
+		<name>taskStatus</name>
+		<display-name>Task Status</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["taskStatus.field"]' type="java.lang.String">
+		<name>taskStatus.field</name>
+		<display-name>Task Status.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["taskStatus.operator"]' type="java.lang.String">
+		<name>taskStatus.operator</name>
+		<display-name>Task Status.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.taskStatus" type="java.lang.String">
+		<name>taskStatus</name>
+		<display-name>Task Status</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskStatus.field"]' type="java.lang.String">
+		<name>taskStatus.field</name>
+		<display-name>Task Status.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskStatus.operator"]' type="java.lang.String">
+		<name>taskStatus.operator</name>
+		<display-name>Task Status.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields.userID" type="java.lang.String">
+		<name>userID</name>
+		<display-name>User ID</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["userID.field"]' type="java.lang.String">
+		<name>userID.field</name>
+		<display-name>User ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["userID.operator"]' type="java.lang.String">
+		<name>userID.operator</name>
+		<display-name>User ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.userID" type="java.lang.String">
+		<name>userID</name>
+		<display-name>User ID</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["userID.field"]' type="java.lang.String">
+		<name>userID.field</name>
+		<display-name>User ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["userID.operator"]' type="java.lang.String">
+		<name>userID.operator</name>
+		<display-name>User ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields.providerID" type="java.lang.String">
+		<name>providerID</name>
+		<display-name>Provider ID</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["providerID.field"]' type="java.lang.String">
+		<name>providerID.field</name>
+		<display-name>Provider ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["providerID.operator"]' type="java.lang.String">
+		<name>providerID.operator</name>
+		<display-name>Provider ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields.providerID" type="java.lang.String">
+		<name>providerID</name>
+		<display-name>Provider ID</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["providerID.field"]' type="java.lang.String">
+		<name>providerID.field</name>
+		<display-name>Provider ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["providerID.operator"]' type="java.lang.String">
+		<name>providerID.operator</name>
+		<display-name>Provider ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields.name" type="java.lang.String">
+		<name>name</name>
+		<display-name>Name</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.field"]' type="java.lang.String">
+		<name>name.field</name>
+		<display-name>Name.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["name.operator"]' type="java.lang.String">
+		<name>name.operator</name>
+		<display-name>Name.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields.taskStatus" type="java.lang.String">
+		<name>taskStatus</name>
+		<display-name>Task Status</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["taskStatus.field"]' type="java.lang.String">
+		<name>taskStatus.field</name>
+		<display-name>Task Status.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["taskStatus.operator"]' type="java.lang.String">
+		<name>taskStatus.operator</name>
+		<display-name>Task Status.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields.taskStatus" type="java.lang.String">
+		<name>taskStatus</name>
+		<display-name>Task Status</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskStatus.field"]' type="java.lang.String">
+		<name>taskStatus.field</name>
+		<display-name>Task Status.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["taskStatus.operator"]' type="java.lang.String">
+		<name>taskStatus.operator</name>
+		<display-name>Task Status.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields.userID" type="java.lang.String">
+		<name>userID</name>
+		<display-name>User ID</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["userID.field"]' type="java.lang.String">
+		<name>userID.field</name>
+		<display-name>User ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxBarDefaultviewView.activeSearchQuery.refineFields["userID.operator"]' type="java.lang.String">
+		<name>userID.operator</name>
+		<display-name>User ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields.userID" type="java.lang.String">
+		<name>userID</name>
+		<display-name>User ID</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["userID.field"]' type="java.lang.String">
+		<name>userID.field</name>
+		<display-name>User ID.field</display-name>
+	</expression-node>
+	<expression-node parent-path="ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='ProviderAdHocQAReworkInboxResultsDefaultviewView.activeSearchQuery.refineFields["userID.operator"]' type="java.lang.String">
+		<name>userID.operator</name>
+		<display-name>User ID.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields.dob" type="java.lang.String">
+		<name>dob</name>
+		<display-name>Dob</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["dob.field"]' type="java.lang.String">
+		<name>dob.field</name>
+		<display-name>Dob.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["dob.operator"]' type="java.lang.String">
+		<name>dob.operator</name>
+		<display-name>Dob.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.dob" type="java.lang.String">
+		<name>dob</name>
+		<display-name>Dob</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["dob.field"]' type="java.lang.String">
+		<name>dob.field</name>
+		<display-name>Dob.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["dob.operator"]' type="java.lang.String">
+		<name>dob.operator</name>
+		<display-name>Dob.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields.postcode" type="java.lang.String">
+		<name>postcode</name>
+		<display-name>Postcode</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["postcode.field"]' type="java.lang.String">
+		<name>postcode.field</name>
+		<display-name>Postcode.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxBarDefaultviewView.activeSearchQuery.refineFields["postcode.operator"]' type="java.lang.String">
+		<name>postcode.operator</name>
+		<display-name>Postcode.operator</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields.postcode" type="java.lang.String">
+		<name>postcode</name>
+		<display-name>Postcode</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["postcode.field"]' type="java.lang.String">
+		<name>postcode.field</name>
+		<display-name>Postcode.field</display-name>
+	</expression-node>
+	<expression-node parent-path="LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields" path='LearnerAdHocQAInboxResultsDefaultviewView.activeSearchQuery.refineFields["postcode.operator"]' type="java.lang.String">
+		<name>postcode.operator</name>
+		<display-name>Postcode.operator</display-name>
+	</expression-node></expression-tree></expression-model>

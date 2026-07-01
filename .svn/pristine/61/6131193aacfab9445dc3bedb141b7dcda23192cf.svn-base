@@ -1,0 +1,17 @@
+<CONFIG>
+	<CONTEXT alias="9BB07479-AD29-5070-5137-8A38BB1BA292.task.app">
+		<folder name="Details" description="LearnerAdHocQARework Details" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.task.app.details.page" isTaskFolder="false">
+            <page>
+            	<row>
+            		<column>
+            			<wm_task_search___taskviews name="Task View" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.task.app.details.portlet">
+                            <layout name="titlebar" value="false"/>
+                            <layout name="border" value="false"/>            			
+            			</wm_task_search___taskviews> 
+                    </column>
+                </row>
+                <hobos/>
+            </page>
+        </folder>
+    </CONTEXT>
+</CONFIG>

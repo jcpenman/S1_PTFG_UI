@@ -1,0 +1,57 @@
+
+
+.caf-popup-menu li {
+padding-bottom: 1px;
+}
+
+.nav .portlet-menu-item .caf-popup-menu-has-submenu,
+.nav .portlet-menu-item-selected .caf-popup-menu-has-submenu,
+.nav2 .portlet-menu-item .caf-popup-menu-has-submenu,
+.nav2 .portlet-menu-item-selected .caf-popup-menu-has-submenu,
+.main .nav2 .portlet-menu-item .caf-popup-menu-has-submenu,
+.main .nav2 .portlet-menu-item-selected .caf-popup-menu-has-submenu,
+.caf-popup-menu-has-submenu {
+top: -3px;
+width: 16px;
+height: 16px;
+right: 1px;
+font-size: 1px;
+}
+.caf-popup-menu-has-submenu {
+top: 5px;
+right: 0;
+background-position: 1 0;
+}
+.nav .home .caf-popup-menu-has-submenu,
+.nav2 .home .caf-popup-menu-has-submenu {
+right: auto;
+}
+
+.PopupMenuItem td,
+.PopupMenuItemHover td {
+border-top: 1px solid #fff;
+padding: 2px 2em 2px 0.5em;
+width: auto;
+}
+
+.portlet-body {
+width: 100%;
+}
+
+.caf-tabs-titlebar-right {
+right: -1px;
+}
+
+.caf-dialog-content {
+width: 100%;
+overflow: auto;
+}
+
+.caf-timepicker .caf-spinbuttons {
+top: 0.5em;
+line-height: 1;
+}
+
+.caf-property-line input.caf-checkbox, .caf-property-line input.caf-radio {
+margin-left: -4px;
+}

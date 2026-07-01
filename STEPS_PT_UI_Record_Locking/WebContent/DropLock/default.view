@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='DropLockDefaultviewView' />
+  <property name='preferencesBean' value='DropLock' />
+  <design-time-attribute name='portlet' value='DropLock' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='dropLockForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell' />
+          <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+            <property name='action' value='#{DropLockDefaultviewView.forceDropLockOnBeforeUnload}' />
+            <property name='id' value='onBeforeUnloadHiddenCmd' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+            <property name='id' value='script' />
+            <property name='value' value='//Fire the asynchronous hidden command to invoke dropping of the lock when the&#13;&#10;//page is unloaded&#13;&#10;Event.observe( window, &apos;beforeunload&apos;, function() {&#13;&#10;&#9;if(CAF.model(&quot;#{activePageBean.clientIds[&apos;onBeforeUnloadHiddenCmd&apos;]}&quot;)!=null) {&#13;&#10;&#9;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;onBeforeUnloadHiddenCmd&apos;]}&quot;).go();&#13;&#10;&#9;}&#13;&#10;});' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText4' />
+            <property name='rendered' value='#{DropLockDefaultviewView.dropLock.showDebug &amp;&amp; DropLockDefaultviewView.dropLock.dropLockOnUnload}' />
+            <property name='value' value='OnBeforeUnloadRendered' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel1' />
+      <property name='rendered' value='#{DropLockDefaultviewView.dropLock.showDebug==true}' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow2' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell2' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText2' />
+            <property name='style' value='margin-right:10px' />
+            <property name='value' value='Execute Drop Lock' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='javax.faces.Boolean'>
+            </converter>
+            <property name='value' value='#{DropLockDefaultviewView.dropLock.executeDropLock}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow4' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell3' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText3' />
+            <property name='style' value='margin-right:10px' />
+            <property name='value' value='Drop Lock On Unload' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='javax.faces.Boolean'>
+            </converter>
+            <property name='value' value='#{DropLockDefaultviewView.dropLock.dropLockOnUnload}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow3' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell4' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText' />
+            <property name='style' value='margin-right:10px' />
+            <property name='value' value='Reference ID' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{DropLockDefaultviewView.dropLock.referenceID}' />
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

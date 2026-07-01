@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getPaymentHistory_WSD" targetNamespace="http://saas208/STEPS_PT_UI.LearnerApplication.Flow" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:tns="http://saas208/STEPS_PT_UI.LearnerApplication.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas208/STEPS_PT_UI.LearnerApplication.Flow" xmlns:tns="http://saas208/STEPS_PT_UI.LearnerApplication.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="getPaymentHistoryInput" type="tns:getPaymentHistoryInput"/>
+          <xsd:element name="getPaymentHistoryResponse" type="tns:getPaymentHistoryResponse"/>
+          <xsd:complexType name="getPaymentHistoryInput">
+            <xsd:sequence>
+              <xsd:element name="learner_application_id" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getPaymentHistoryResponse">
+            <xsd:sequence>
+              <xsd:element maxOccurs="unbounded" name="results" nillable="true" type="tns:results"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="results">
+            <xsd:sequence>
+              <xsd:element name="transaction_type" nillable="true" type="xsd:string"/>
+              <xsd:element name="transaction_status" nillable="true" type="xsd:string"/>
+              <xsd:element name="amount" nillable="true" type="xsd:string"/>
+              <xsd:element name="payment_date" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getPaymentHistory_WSD_PortType_getPaymentHistoryInput">
+    <wsdl:part name="parameters" element="tns:getPaymentHistoryInput">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getPaymentHistory_WSD_PortType_getPaymentHistoryResponse">
+    <wsdl:part name="parameters" element="tns:getPaymentHistoryResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getPaymentHistory_WSD_PortType">
+    <wsdl:operation name="getPaymentHistory">
+      <wsdl:input message="tns:getPaymentHistory_WSD_PortType_getPaymentHistoryInput">
+    </wsdl:input>
+      <wsdl:output message="tns:getPaymentHistory_WSD_PortType_getPaymentHistoryResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_LearnerApplication_Flow_getPaymentHistory_WSD_Binder" type="tns:getPaymentHistory_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getPaymentHistory">
+      <soap:operation soapAction="STEPS_PT_UI_LearnerApplication_Flow_getPaymentHistory_WSD_Binder_getPaymentHistory" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_PT_UI.LearnerApplication.WSD.getPaymentHistory_WSD">
+    <wsdl:port name="STEPS_PT_UI_LearnerApplication_Flow_getPaymentHistory_WSD_Port" binding="tns:STEPS_PT_UI_LearnerApplication_Flow_getPaymentHistory_WSD_Binder">
+      <soap:address location="http://saas208:5555/ws/STEPS_PT_UI.LearnerApplication.WSD.getPaymentHistory_WSD/STEPS_PT_UI_LearnerApplication_Flow_getPaymentHistory_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

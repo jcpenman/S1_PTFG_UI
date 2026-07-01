@@ -1,0 +1,19 @@
+<CONFIG>
+	<CONTEXT alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.task.app">
+		<folder name="Start" description="Provider Correspondence QA Start" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.task.app.start.page" isTaskFolder="false">
+			<Mode type="sync">
+	            <page>
+	            	<row>
+	            		<column>
+	            			<processcorrespondance_54dhtasks___providercorrespondenceqataskstart name="Task Start" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.task.app.start.portlet">
+	                            <layout name="titlebar" value="false"/>
+	                            <layout name="border" value="false"/>            			
+	            			</processcorrespondance_54dhtasks___providercorrespondenceqataskstart>
+	                    </column>
+	                </row>
+	                <hobos/>
+	            </page>
+	        </Mode>
+        </folder>
+    </CONTEXT>
+</CONFIG>

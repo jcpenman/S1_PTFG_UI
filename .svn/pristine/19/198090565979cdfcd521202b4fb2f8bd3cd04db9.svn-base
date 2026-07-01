@@ -1,0 +1,17 @@
+<CONFIG>
+	<CONTEXT alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.task.app">
+		<folder name="Details" description="LearnerAdHocQA Details" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.task.app.details.page" isTaskFolder="false">
+            <page>
+            	<row>
+            		<column>
+            			<wm_task_search___taskviews name="Task View" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.task.app.details.portlet">
+                            <layout name="titlebar" value="false"/>
+                            <layout name="border" value="false"/>            			
+            			</wm_task_search___taskviews> 
+                    </column>
+                </row>
+                <hobos/>
+            </page>
+        </folder>
+    </CONTEXT>
+</CONFIG>

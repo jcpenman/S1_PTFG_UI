@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.DocumentRegister.WSD:setDocumentEntry_WSD" name="setDocumentEntry_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.documentregister.wsd.setdocumententry_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/documentregister/wsd/setdocumententry_wsd/setDocumentEntry_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.DocumentRegister.WSD:setDocumentEntry_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.documentregister.wsd.setdocumententry_wsd.IsetDocumentEntry_WSD_PortType">
+<wsclient managedBean="SetDocumentEntry" operation="setDocumentEntry"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.DocumentRegister.WSD:newDocumentEntry_WSD" name="newDocumentEntry_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.documentregister.wsd.newdocumententry_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/documentregister/wsd/newdocumententry_wsd/newDocumentEntry_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.DocumentRegister.WSD:newDocumentEntry_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.documentregister.wsd.newdocumententry_wsd.InewDocumentEntry_WSD_PortType">
+<wsclient managedBean="NewDocumentEntry" operation="newDocumentEntry"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.DocumentRegister.WSD:getDocumentEntries_WSD" name="getDocumentEntries_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.documentregister.wsd.getdocumententries_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/documentregister/wsd/getdocumententries_wsd/getDocumentEntries_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.DocumentRegister.WSD:getDocumentEntries_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.documentregister.wsd.getdocumententries_wsd.IgetDocumentEntries_WSD_PortType">
+<wsclient managedBean="GetDocumentEntries" operation="getDocumentEntries"/>
+</wsproxy>
+</webservice>
+</wsclients>

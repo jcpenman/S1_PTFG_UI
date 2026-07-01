@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/insertPickList_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="insertPickList_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/insertPickList_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/insertPickList_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/insertPickList_WSD">
+          <xsd:complexType name="insertPickList">
+            <xsd:sequence>
+              <xsd:element name="insertPickListDoc" nillable="true" type="tns:insertPickListDoc"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="insertPickListDoc">
+            <xsd:sequence>
+              <xsd:element name="pick_type_code" nillable="true" type="xsd:string"/>
+              <xsd:element name="batch_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="envelope_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="document_type_code" nillable="true" type="xsd:string"/>
+              <xsd:element name="document_type_count" nillable="true" type="xsd:string"/>
+              <xsd:element name="cw_req" nillable="true" type="xsd:string"/>
+              <xsd:element name="stud_ref_no" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="slc_reference_no" nillable="true" type="xsd:string"/>
+              <xsd:element name="stud_surname" nillable="true" type="xsd:string"/>
+              <xsd:element name="post_code" nillable="true" type="xsd:string"/>
+              <xsd:element name="addr_l1" nillable="true" type="xsd:string"/>
+              <xsd:element name="inst_name" nillable="true" type="xsd:string"/>
+              <xsd:element name="course_name" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="object_id" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="insertPickListResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="insertPickList" type="tns:insertPickList"/>
+			<xsd:element name="insertPickListResponse" type="tns:insertPickListResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="insertPickList_WSD_PortType_insertPickList">
+    <wsdl:part name="parameters" element="tns:insertPickList">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="insertPickList_WSD_PortType_insertPickListResponse">
+    <wsdl:part name="parameters" element="tns:insertPickListResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="insertPickList_WSD_PortType">
+    <wsdl:operation name="insertPickList">
+      <wsdl:input message="tns:insertPickList_WSD_PortType_insertPickList">
+    </wsdl:input>
+      <wsdl:output message="tns:insertPickList_WSD_PortType_insertPickListResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_EDM_WSD_insertPickList_WSD_Binder" type="tns:insertPickList_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="insertPickList">
+      <soap:operation soapAction="STEPS_PT_UI_EDM_WSD_insertPickList_WSD_Binder_insertPickList" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="insertPickList_WSD">
+    <wsdl:port name="STEPS_PT_UI_EDM_WSD_insertPickList_WSD_Port" binding="tns:STEPS_PT_UI_EDM_WSD_insertPickList_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.EDM.WSD:insertPickList_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

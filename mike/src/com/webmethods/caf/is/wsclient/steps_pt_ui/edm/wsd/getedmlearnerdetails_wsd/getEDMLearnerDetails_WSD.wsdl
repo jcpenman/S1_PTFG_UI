@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/getEDMLearnerDetails_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getEDMLearnerDetails_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/getEDMLearnerDetails_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/getEDMLearnerDetails_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/getEDMLearnerDetails_WSD">
+          <xsd:complexType name="getEdmLearnerDetails">
+            <xsd:sequence>
+              <xsd:element name="learner_id_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getEdmLearnerDetailsResponse">
+            <xsd:sequence>
+              <xsd:element name="learner_surname" nillable="true" type="xsd:string"/>
+              <xsd:element name="learner_postcode" nillable="true" type="xsd:string"/>
+              <xsd:element name="learner_addr_l1" nillable="true" type="xsd:string"/>
+              <xsd:element name="learner_inst_name" nillable="true" type="xsd:string"/>
+              <xsd:element name="learner_course_name" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="getEdmLearnerDetails" type="tns:getEdmLearnerDetails"/>
+			<xsd:element name="getEdmLearnerDetailsResponse" type="tns:getEdmLearnerDetailsResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getEDMLearnerDetails_WSD_PortType_getEdmLearnerDetailsResponse">
+    <wsdl:part name="parameters" element="tns:getEdmLearnerDetailsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getEDMLearnerDetails_WSD_PortType_getEdmLearnerDetails">
+    <wsdl:part name="parameters" element="tns:getEdmLearnerDetails">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getEDMLearnerDetails_WSD_PortType">
+    <wsdl:operation name="getEdmLearnerDetails">
+      <wsdl:input message="tns:getEDMLearnerDetails_WSD_PortType_getEdmLearnerDetails">
+    </wsdl:input>
+      <wsdl:output message="tns:getEDMLearnerDetails_WSD_PortType_getEdmLearnerDetailsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_EDM_WSD_getEDMLearnerDetails_WSD_Binder" type="tns:getEDMLearnerDetails_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getEdmLearnerDetails">
+      <soap:operation soapAction="STEPS_PT_UI_EDM_WSD_getEDMLearnerDetails_WSD_Binder_getEdmLearnerDetails" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getEDMLearnerDetails_WSD">
+    <wsdl:port name="STEPS_PT_UI_EDM_WSD_getEDMLearnerDetails_WSD_Port" binding="tns:STEPS_PT_UI_EDM_WSD_getEDMLearnerDetails_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.EDM.WSD:getEDMLearnerDetails_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

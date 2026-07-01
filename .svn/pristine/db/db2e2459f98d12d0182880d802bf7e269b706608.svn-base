@@ -1,0 +1,995 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='LearnerDetailsDefaultviewView' />
+  <property name='preferencesBean' value='LearnerDetails' />
+  <design-time-attribute name='portlet' value='LearnerDetails' />
+  <design-time-attribute name='convertedFile' value='true' />
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='LearnerDetailsForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='errordialogBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.output.IncludeScript' renderer-type='com.webmethods.caf.faces.output.IncludeScript'>
+        <property name='id' value='includeScript' />
+        <property name='value' value='../../../../../../../../../../wm_cafshared/ui/js/dialog_box.js' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.IncludeStylesheet' renderer-type='com.webmethods.caf.faces.output.IncludeStylesheet'>
+        <property name='id' value='includeStylesheet' />
+        <property name='value' value='../../../../../../../../../../wm_cafshared/ui/css/dialog_box.css' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='learner_staticRow' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='detail_staticCell' />
+        <property name='width' value='50%' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='disabled' value='#{(!portletSecurityRoles[&quot;SPTEDMSR&quot;] &amp;&amp; !portletSecurityRoles[&quot;SPTILASR&quot;]) || LearnerDetailsDefaultviewView.editMode!=&apos;true&apos;}' />
+          <property name='id' value='Learner_propertyGroup' />
+          <property name='label' value='Learner Details' non-nls='true' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+            <property name='id' value='propertySubGroup' />
+            <property name='label' value='Personal Details' non-nls='true' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine' />
+              <property name='label' value='Title' non-nls='true' />
+              <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+                <property name='disabledClass' value='disabled' />
+                <property name='enabledClass' value='enabled' />
+                <property name='id' value='title_htmlSelectOneMenu' />
+                <property name='onchange' value='var dropdownobject = CAF.model(&quot;#{activePageBean.clientIds[&apos;title_htmlSelectOneMenu&apos;]}&quot;);&#13;&#10;var selecteditemposition = dropdownobject.selected();&#13;&#10;var item = dropdownobject.get(parseInt(selecteditemposition)-1);&#13;&#10;console.log(&quot;*********ITEM &quot; + item);&#13;&#10;var label = item.getLabel();&#13;&#10;console.log(&quot;*********LABEL &quot; + label);&#13;&#10;CAF.model(&quot;#{activePageBean.clientIds[&apos;otherTitle_htmlInputText&apos;]}&quot;).setDisabled(label!=&apos;OTHER&apos;);&#13;&#10;&#13;&#10;if(label!=&apos;OTHER&apos;) {&#13;&#10;&#9;CAF.model(&quot;#{activePageBean.clientIds[&apos;otherTitle_htmlInputText&apos;]}&quot;).setValue(&quot;&quot;);&#13;&#10;&#9;console.log(&quot;*********VALUE SET TO EMPTY &quot; + item);&#13;&#10;}' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.title_out}' />
+                <property name='width' value='input20' />
+                <control component-type='javax.faces.SelectItems' renderer-type=''>
+                  <property name='value' value='#{LearnerDetailsDefaultviewView.titleProvider}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine1' />
+              <property name='label' value='&apos;Other&apos; title' non-nls='true' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='disabled' value='#{empty LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.other_title_out}' />
+                <property name='id' value='otherTitle_htmlInputText' />
+                <property name='maxlength' value='25' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.other_title_out}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine2' />
+              <property name='label' value='Forename' non-nls='true' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                  <property name='customErrorMsg' value='Numbers cannot be accepted in this field' />
+                  <property name='pattern' value='^.{0,25}[^0-9]$' />
+                </validator>
+                <property name='id' value='htmlInputText2' />
+                <property name='maxlength' value='25' />
+                <property name='required' value='true' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.forename_out}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine3' />
+              <property name='label' value='Surname' non-nls='true' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                  <property name='customErrorMsg' value='Numbers cannot be accepted in this field' />
+                  <property name='pattern' value='^.{0,25}[^0-9]$' />
+                </validator>
+                <property name='id' value='htmlInputText3' />
+                <property name='maxlength' value='25' />
+                <property name='required' value='true' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.surname_out}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine4' />
+              <property name='label' value='Date of Birth' non-nls='true' />
+              <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+                <property name='id' value='dateInput' />
+                <property name='showTime' value='false' />
+                <property name='showTimezone' value='false' />
+                <property name='useClientSideValidation' value='false' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.dob_out}' />
+                <property name='valuePattern' value='dd/MM/yyyy' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine5' />
+              <property name='label' value='Gender' non-nls='true' />
+              <control component-type='com.webmethods.caf.faces.select.SelectOneRadio' renderer-type='com.webmethods.caf.faces.Radio'>
+                <property name='disabledClass' value='disabled' />
+                <property name='enabledClass' value='enabled' />
+                <property name='id' value='htmlInputText4' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.gender_out}' />
+                <property name='width' value='input20' />
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem_Gender_Male' />
+                  <property name='itemLabel' value='Male' non-nls='true' />
+                  <property name='itemValue' value='M' />
+                </control>
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem_Gender_Female' />
+                  <property name='itemLabel' value='Female' non-nls='true' />
+                  <property name='itemValue' value='F' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='ninoPropertyLine' />
+              <property name='label' value='National Insurance Number' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                  <property name='customErrorMsg' value='Must be a valid Nino pattern e.g AB123456' />
+                  <property name='pattern' value='^(?!BG)(?!GB)(?!NK)(?!KN)(?!TN)(?!NT)(?!ZZ)(?!bg)(?!gb)(?!nk)(?!kn)(?!tn)(?!nt)(?!zz)^[A-Ca-cEGHehgJ-Pj-pR-Tr-tW-Zw-z][A-Ca-cEGHehgJ-Nj-nR-Tr-tW-Zw-z][0-9]{6}[A-Da-d]{1}$' />
+                </validator>
+                <property name='id' value='htmlInputText16' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.ni_no_out}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+            <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTILASR&quot;] || LearnerDetailsDefaultviewView.editMode!=&apos;true&apos;}' />
+            <property name='id' value='propertySubGroup1' />
+            <property name='label' value='Residency' non-nls='true' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine6' />
+              <property name='label' value='Living in Scotland' non-nls='true' />
+              <control component-type='com.webmethods.caf.faces.select.SelectOneRadio' renderer-type='com.webmethods.caf.faces.Radio'>
+                <property name='disabledClass' value='disabled' />
+                <property name='enabledClass' value='enabled' />
+                <property name='id' value='htmlInputText5' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.living_scot_out}' />
+                <property name='width' value='input20' />
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem_LivingScot_Yes' />
+                  <property name='itemLabel' value='Yes' non-nls='true' />
+                  <property name='itemValue' value='Y' />
+                </control>
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem_LivingScot_No' />
+                  <property name='itemLabel' value='No' non-nls='true' />
+                  <property name='itemValue' value='N' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine7' />
+              <property name='label' value='Are you living temporarily outside Scotland' non-nls='true' />
+              <control component-type='com.webmethods.caf.faces.select.SelectOneRadio' renderer-type='com.webmethods.caf.faces.Radio'>
+                <property name='disabledClass' value='disabled' />
+                <property name='enabledClass' value='enabled' />
+                <property name='id' value='htmlInputText6' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.living_away_out}' />
+                <property name='width' value='input20' />
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem_LivingTemp_Yes' />
+                  <property name='itemLabel' value='Yes' non-nls='true' />
+                  <property name='itemValue' value='Y' />
+                </control>
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem_LivingTemp_No' />
+                  <property name='itemLabel' value='No' non-nls='true' />
+                  <property name='itemValue' value='N' />
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+            <property name='id' value='addressBlockPanel' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+              <property name='id' value='propertySubGroup2' />
+              <property name='label' value='Address' non-nls='true' />
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine13' />
+                <property name='label' value='Postcode' non-nls='true' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                    <property name='customErrorMsg' value='This is not a valid postcode combination' />
+                    <property name='pattern' value='^((([Gg][Ii][Rr] 0[Aa]{2})|((([A-Za-z][0-9]{1,2})|(([A-Za-z][A-Ha-hJ-Yj-y][0-9]{1,2})|(([A-Za-z][0-9][A-Za-z])|([A-Za-z][A-Ha-hJ-Yj-y][0-9]?[A-Za-z])))) [0-9][A-Za-z]{2}))?)$' />
+                  </validator>
+                  <property name='id' value='postcodeInputText' />
+                  <property name='maxlength' value='8' />
+                  <property name='onchange' value='CAF.model(&apos;#{activePageBean.clientIds[&apos;acquireAddressHiddenCommand&apos;]}&apos;).go();' />
+                  <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.postcode_out}' />
+                  <property name='width' value='input20' />
+                </control>
+                <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+                  <property name='action' value='#{LearnerDetailsDefaultviewView.acquireAddressStep1}' signature='java.lang.String action()' />
+                  <property name='id' value='acquireAddressHiddenCommand' />
+                  <property name='refresh' value='LearnerDetailsForm:addressBlockPanel' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine8' />
+                <property name='label' value='House Number / Name' non-nls='true' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlInputText7' />
+                  <property name='maxlength' value='32' />
+                  <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.housename_no_out}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine9' />
+                <property name='label' value='Address Line 1' non-nls='true' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlInputText8' />
+                  <property name='maxlength' value='65' />
+                  <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.address_line1_out}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine10' />
+                <property name='label' value='Address Line 2' non-nls='true' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlInputText9' />
+                  <property name='maxlength' value='65' />
+                  <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.address_line2_out}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine11' />
+                <property name='label' value='Address Line 3' non-nls='true' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlInputText10' />
+                  <property name='maxlength' value='65' />
+                  <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.address_line3_out}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine12' />
+                <property name='label' value='Address Line 4' non-nls='true' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlInputText11' />
+                  <property name='maxlength' value='65' />
+                  <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.address_line4_out}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                <property name='id' value='propertyLine19' />
+                <property name='label' value='Mailsort (Read only)' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlInputText12' />
+                  <property name='readonly' value='true' />
+                  <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.mailsort_out}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+            </control>
+            <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+              <property name='id' value='showPremisesBlockPanel' />
+              <property name='rendered' value='#{LearnerDetailsDefaultviewView.showPremisesDialog==true}' />
+              <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+                <property name='id' value='showPremisesScript' />
+                <property name='value' value='CAF.model(&apos;#{activePageBean.clientIds[&apos;premisesModalDialog&apos;]}&apos;).toggle();' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+              <property name='action' value='#{LearnerDetailsDefaultviewView.cancelAcquireAddress}' signature='java.lang.String action()' />
+              <property name='id' value='cancelAcquireAddressHiddenCommand' />
+              <property name='refresh' value='_none' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+              <design-time-attribute name='rolledUp' value='true' />
+              <property name='id' value='premisesModalDialog' />
+              <facet name='title'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText2' />
+                  <property name='value' value='Available premises' />
+                </control>
+              </facet>
+              <facet name='cancel'>
+                <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+                  <property name='for' value='LearnerDetailsForm:premisesModalDialog' />
+                  <property name='id' value='oneWayToggleButton' />
+                  <property name='value' value='Cancel' />
+                  <control component-type='com.webmethods.caf.faces.component.script.InvokeClientScript' renderer-type='com.webmethods.caf.faces.render.html.script.InvokeClientScriptRenderer'>
+                    <property name='action' value='raise' />
+                    <property name='control' value='LearnerDetailsForm:cancelAcquireAddressHiddenCommand' />
+                    <property name='event' value='onclick' />
+                    <property name='id' value='invokeClientScript' />
+                  </control>
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <design-time-attribute name='rolledUp' value='false' />
+                <property name='id' value='errorPremisesBlockPanel' />
+                <property name='rendered' value='#{LearnerDetailsDefaultviewView.addressLookupWrapper.result.error_boolean==&apos;true&apos;}' />
+                <control component-type='javax.faces.HtmlOutputLabel' renderer-type='com.webmethods.caf.faces.Label'>
+                  <property name='for' value='htmlOutputText1' />
+                  <property name='id' value='htmlOutputLabel' />
+                  <property name='separator' value=':' />
+                  <property name='value' value='Error:' />
+                </control>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText1' />
+                  <property name='value' value='#{LearnerDetailsDefaultviewView.addressLookupWrapper.result.error_text}' />
+                </control>
+              </control>
+              <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                <property name='id' value='availablePremisesBlockPanel' />
+                <property name='rendered' value='#{LearnerDetailsDefaultviewView.addressLookupWrapper.result.error_boolean!=&apos;true&apos;}' />
+                <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+                  <design-time-attribute name='rolledUp' value='false' />
+                  <property name='id' value='staticRow5' />
+                  <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                    <property name='id' value='staticCell17' />
+                    <property name='style' value='padding:1em;' />
+                    <property name='width' value='50%' />
+                    <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+                      <property name='footerClass' value='portlet-section-footer' />
+                      <property name='headerClass' value='portlet-section-subheader' />
+                      <property name='id' value='asyncTable' />
+                      <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+                      <property name='rows' value='10' />
+                      <property name='selectedRowClass' value='portlet-section-selected' />
+                      <property name='value' value='#{LearnerDetailsDefaultviewView.residentialPremisesProvider}' />
+                      <property name='var' value='residentialPremise' />
+                      <property name='width' value='100%' />
+                      <facet name='header'>
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                          <property name='id' value='htmlOutputText1' />
+                          <property name='value' value='Residential Premises Provider' />
+                        </control>
+                      </facet>
+                      <facet name='footer'>
+                        <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+                          <property name='id' value='prevNext' />
+                          <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                            <property name='id' value='blockPanel' />
+                            <property name='style' value='text-align:center;' />
+                            <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                              <property name='id' value='dataTotal' />
+                            </control>
+                          </control>
+                        </control>
+                      </facet>
+                      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                        <property name='id' value='htmlTableColumn' />
+                        <property name='label' value='Residential Premise' />
+                        <property name='sort' value='#{residentialPremise}' />
+                        <facet name='header'>
+                          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                            <property name='id' value='htmlOutputText' />
+                            <property name='value' value='Residential Premise' />
+                          </control>
+                        </facet>
+                        <control component-type='com.webmethods.caf.faces.table.SelectRowOnClick' renderer-type='com.webmethods.caf.faces.table.SelectRowOnClick'>
+                          <property name='id' value='selectRowOnClick' />
+                          <property name='multiple' value='false' />
+                        </control>
+                        <control component-type='com.webmethods.caf.faces.command.async.Link' renderer-type='com.webmethods.caf.faces.command.async.Link'>
+                          <property name='action' value='#{LearnerDetailsDefaultviewView.acquireAddressStep2}' signature='java.lang.String action()' />
+                          <property name='id' value='link' />
+                          <property name='refresh' value='LearnerDetailsForm' />
+                          <property name='value' value='#{residentialPremise}' />
+                        </control>
+                      </control>
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                    <property name='id' value='staticCell18' />
+                    <property name='style' value='padding:1em;' />
+                    <property name='width' value='50%' />
+                    <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+                      <property name='footerClass' value='portlet-section-footer' />
+                      <property name='headerClass' value='portlet-section-subheader' />
+                      <property name='id' value='asyncTable1' />
+                      <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+                      <property name='rows' value='10' />
+                      <property name='selectedRowClass' value='portlet-section-selected' />
+                      <property name='value' value='#{LearnerDetailsDefaultviewView.commercialPremisesProvider}' />
+                      <property name='var' value='commercialPremise' />
+                      <property name='width' value='100%' />
+                      <facet name='header'>
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                          <property name='id' value='htmlOutputText1' />
+                          <property name='value' value='Commercial Premises Provider' />
+                        </control>
+                      </facet>
+                      <facet name='footer'>
+                        <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+                          <property name='id' value='prevNext' />
+                          <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                            <property name='id' value='blockPanel' />
+                            <property name='style' value='text-align:center;' />
+                            <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                              <property name='id' value='dataTotal' />
+                            </control>
+                          </control>
+                        </control>
+                      </facet>
+                      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                        <property name='id' value='htmlTableColumn' />
+                        <property name='label' value='Commercial Premise' />
+                        <property name='sort' value='#{commercialPremise}' />
+                        <facet name='header'>
+                          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                            <property name='id' value='htmlOutputText' />
+                            <property name='value' value='Commercial Premise' />
+                          </control>
+                        </facet>
+                        <control component-type='com.webmethods.caf.faces.table.SelectRowOnClick' renderer-type='com.webmethods.caf.faces.table.SelectRowOnClick'>
+                          <property name='id' value='selectRowOnClick' />
+                          <property name='multiple' value='false' />
+                        </control>
+                        <control component-type='com.webmethods.caf.faces.command.async.Link' renderer-type='com.webmethods.caf.faces.command.async.Link'>
+                          <property name='action' value='#{LearnerDetailsDefaultviewView.acquireCommercialAddress}' signature='java.lang.String action()' />
+                          <property name='id' value='link' />
+                          <property name='value' value='#{commercialPremise}' />
+                        </control>
+                      </control>
+                    </control>
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+            <property name='id' value='propertySubGroup3' />
+            <property name='label' value='Contact Details' non-nls='true' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine14' />
+              <property name='label' value='Telephone' non-nls='true' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                  <property name='customErrorMsg' value='Telephone number must follow format NNNN NNN NNNN or NNNN-NNN-NNNN or NNNNNNNNNNN' />
+                  <property name='pattern' value='(^(\d{4}((-)|( )|())\d{3}((-)|( )|())\d{4}$))*' />
+                </validator>
+                <property name='id' value='htmlInputText13' />
+                <property name='maxlength' value='15' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.tele_no_out}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='MobilepropertyLine' />
+              <property name='label' value='Mobile Telephone' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                  <property name='customErrorMsg' value='Invalid Mobile Number' />
+                  <property name='pattern' value='^(07[\d]{8,12}|447[\d]{7,11})$' />
+                </validator>
+                <property name='id' value='mobileHtmlInputText' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.mobile_tel_no_out}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine15' />
+              <property name='label' value='Email' non-nls='true' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <validator validator-id='com.webmethods.caf.faces.validator.Email'>
+                </validator>
+                <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                  <property name='pattern' value='(^.+@.+\..+$)*' />
+                </validator>
+                <property name='disabled' value='#{LearnerDetailsDefaultviewView.disableEmailAddress}' />
+                <property name='id' value='htmlInputText14' />
+                <property name='maxlength' value='80' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.email_addr_out}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='staticCell' />
+        <property name='width' value='50%' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTILASR&quot;] || LearnerDetailsDefaultviewView.editMode!=&apos;true&apos;}' />
+          <property name='id' value='propertyGroup' />
+          <property name='label' value='Learner Correspondence' non-nls='true' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+            <property name='id' value='propertySubGroup11' />
+            <property name='label' value='Details' non-nls='true' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine43' />
+              <property name='label' value='Hold Payments' non-nls='true' />
+              <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                <design-time-attribute name='rolledUp' value='false' />
+                <property name='disabled' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.learner_deceased_out}' />
+                <property name='id' value='htmlSelectBooleanCheckbox' />
+                <property name='readonly' value='' />
+                <property name='selected' value='' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.hold_payments_out}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine44' />
+              <property name='label' value='Hold Letters' non-nls='true' />
+              <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                <property name='disabled' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.learner_deceased_out}' />
+                <property name='id' value='holdLettersCheckbox' />
+                <property name='readonly' value='' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.hold_letters_out}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine45' />
+              <property name='label' value='Mail Returned' non-nls='true' />
+              <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+                <property name='id' value='dateInput3' />
+                <property name='showTime' value='false' />
+                <property name='showTimezone' value='false' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.mail_returned_out}' />
+                <property name='valuePattern' value='dd/MM/yyyy' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine46' />
+              <property name='label' value='Learner Deceased' non-nls='true' />
+              <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTILATLeadSR&quot;] || LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.learner_deceased_out}' />
+                <property name='id' value='deceasedCheckbox' />
+                <property name='onclick' value='// get relevant dates then show the modal&#13;&#10;CAF.model(&quot;#{caf:cid(&quot;learnerDeceasedHiddenCMD&quot;)}&quot;).raise();&#13;&#10;' />
+                <property name='readonly' value='' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getLearnerDetails.result.learnerDetails.learner_deceased_out}' />
+                <property name='width' value='input20' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+                <property name='action' value='#{LearnerDetailsDefaultviewView.getDeathofStudentDetails.refresh}' signature='java.lang.String action()' />
+                <property name='id' value='learnerDeceasedHiddenCMD' />
+                <property name='refresh' value='LearnerDetailsForm:dec_studentblockPanel' />
+                <property name='toggle' value='LearnerDetailsForm:deceasedStudentmodalDialog' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTILASR&quot;] || LearnerDetailsDefaultviewView.editMode!=&apos;true&apos;}' />
+          <property name='id' value='propertyGroup1' />
+          <property name='label' value='Duplicate Warnings' />
+          <facet name='label'>
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{LearnerDetailsDefaultviewView.checkLearnerDuplicates}' signature='java.lang.String action()' />
+              <property name='id' value='button' />
+              <property name='refresh' value='LearnerDetailsForm:learner_staticRow' />
+              <property name='value' value='Refresh' />
+            </control>
+          </facet>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow1' />
+            <property name='width' value='100%' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell3' />
+              <property name='width' value='20%' />
+              <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                <property name='id' value='htmlSelectBooleanCheckbox3' />
+                <property name='label' value='Check GRASS' />
+                <property name='readonly' value='true' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.checkLearner.result.learnerwarnings.checkGRASS}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell4' />
+              <property name='width' value='40%' />
+              <control component-type='com.webmethods.caf.faces.list.Listbox' renderer-type='com.webmethods.caf.faces.list.Listbox'>
+                <property name='id' value='listbox' />
+                <property name='rows' value='10' />
+                <property name='size' value='5' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.duplicatesGRASS}' />
+                <property name='var' value='duplicatesGRASS' />
+                <property name='width' value='input10' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText' />
+                  <property name='value' value='#{duplicatesGRASS}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell5' />
+              <property name='width' value='40%' />
+              <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                <property name='disabled' value='#{LearnerDetailsDefaultviewView.checkLearner.result.learnerwarnings.checkGRASS==false}' />
+                <property name='id' value='htmlSelectBooleanCheckbox4' />
+                <property name='label' value='GRASS checked' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.checkLearner.result.learnerwarnings.GRASSchecked}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell6' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow2' />
+            <property name='width' value='100%' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell7' />
+              <property name='width' value='20%' />
+              <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                <property name='id' value='htmlSelectBooleanCheckbox6' />
+                <property name='label' value='Check STEPS' />
+                <property name='readonly' value='true' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.checkLearner.result.learnerwarnings.checkSTEPS}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell8' />
+              <property name='width' value='40%' />
+              <control component-type='com.webmethods.caf.faces.list.Listbox' renderer-type='com.webmethods.caf.faces.list.Listbox'>
+                <property name='id' value='listbox1' />
+                <property name='rows' value='10' />
+                <property name='size' value='5' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.duplicatesSTEPS}' />
+                <property name='var' value='duplicatesSTEPS' />
+                <property name='width' value='input10' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText' />
+                  <property name='value' value='#{duplicatesSTEPS}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell9' />
+              <property name='width' value='40%' />
+              <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                <property name='disabled' value='#{LearnerDetailsDefaultviewView.checkLearner.result.learnerwarnings.checkSTEPS==false}' />
+                <property name='id' value='htmlSelectBooleanCheckbox7' />
+                <property name='label' value='STEPS checked' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.checkLearner.result.learnerwarnings.STEPSchecked}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell10' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow3' />
+            <property name='width' value='100%' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell11' />
+              <property name='width' value='20%' />
+              <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                <property name='id' value='htmlSelectBooleanCheckbox9' />
+                <property name='label' value='Check ILA 200' />
+                <property name='readonly' value='true' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.checkLearner.result.learnerwarnings.checkILA200}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell12' />
+              <property name='width' value='40%' />
+              <control component-type='com.webmethods.caf.faces.list.Listbox' renderer-type='com.webmethods.caf.faces.list.Listbox'>
+                <property name='id' value='listbox2' />
+                <property name='rows' value='10' />
+                <property name='size' value='5' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.duplicatesILA200}' />
+                <property name='var' value='duplicatesILA200' />
+                <property name='width' value='input10' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText' />
+                  <property name='value' value='#{duplicatesILA200}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell13' />
+              <property name='width' value='40%' />
+              <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                <property name='disabled' value='#{LearnerDetailsDefaultviewView.checkLearner.result.learnerwarnings.checkILA200==false}' />
+                <property name='id' value='htmlSelectBooleanCheckbox10' />
+                <property name='label' value='ILA 200 checked' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.checkLearner.result.learnerwarnings.ILA200checked}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell15' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow4' />
+            <property name='width' value='100%' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell14' />
+              <property name='width' value='20%' />
+              <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                <property name='id' value='htmlSelectBooleanCheckbox11' />
+                <property name='label' value='Check ILA 500' />
+                <property name='readonly' value='true' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.checkLearner.result.learnerwarnings.checkILA500}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell19' />
+              <property name='width' value='40%' />
+              <control component-type='com.webmethods.caf.faces.list.Listbox' renderer-type='com.webmethods.caf.faces.list.Listbox'>
+                <property name='id' value='listbox3' />
+                <property name='rows' value='10' />
+                <property name='size' value='5' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.duplicatesILA500}' />
+                <property name='var' value='duplicatesILA500' />
+                <property name='width' value='input10' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText' />
+                  <property name='value' value='#{duplicatesILA500}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell16' />
+              <property name='width' value='40%' />
+              <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+                <property name='disabled' value='#{LearnerDetailsDefaultviewView.checkLearner.result.learnerwarnings.checkILA500==false}' />
+                <property name='id' value='htmlSelectBooleanCheckbox12' />
+                <property name='label' value='Learner Investigated' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.checkLearner.result.learnerwarnings.ILA500checked}' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTILASR&quot;] || LearnerDetailsDefaultviewView.editMode!=&apos;true&apos;}' />
+          <property name='id' value='propertyGroup2' />
+          <property name='label' value='Confirmed Duplicates' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine16' />
+            <property name='label' value='GRASS' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlInputText' />
+              <property name='width' value='input6' />
+            </control>
+            <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+              <property name='id' value='htmlSelectBooleanCheckbox5' />
+              <property name='label' value='DSA award' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine17' />
+            <property name='label' value='STEPS' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlInputText1' />
+              <property name='width' value='input6' />
+            </control>
+            <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='com.webmethods.caf.faces.Checkbox'>
+              <property name='id' value='htmlSelectBooleanCheckbox8' />
+              <property name='label' value='DSA award' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine18' />
+            <property name='label' value='ILA 100/200' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlInputText15' />
+              <property name='width' value='input6' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='align' value='right' />
+        <property name='id' value='staticCell1' />
+        <property name='width' value='90%' />
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText' />
+          <property name='style' value='width:  100%' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='align' value='right' />
+        <property name='id' value='staticCell2' />
+        <property name='width' value='10%' />
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{LearnerDetailsDefaultviewView.save}' signature='java.lang.String action()' />
+          <property name='disabled' value='#{(!portletSecurityRoles[&quot;SPTEDMSR&quot;] &amp;&amp; !portletSecurityRoles[&quot;SPTILASR&quot;]) || LearnerDetailsDefaultviewView.editMode!=&apos;true&apos;}' />
+          <property name='id' value='saveButton' />
+          <property name='refresh' value='LearnerDetailsForm:errorDialogScriptsBlockPanel, LearnerDetailsForm:learner_staticRow' />
+          <property name='value' value='Save' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+      <property name='id' value='checkTitleScript' />
+      <property name='value' value='var dropdownobject = CAF.model(&quot;#{activePageBean.clientIds[&apos;title_htmlSelectOneMenu&apos;]}&quot;);&#13;&#10;var selecteditemposition = dropdownobject.selected();&#13;&#10;var item = dropdownobject.get(parseInt(selecteditemposition)-1);&#13;&#10;var label = item.getLabel();&#13;&#10;CAF.model(&quot;#{activePageBean.clientIds[&apos;otherTitle_htmlInputText&apos;]}&quot;).setDisabled(label!=&apos;OTHER&apos;);&#13;&#10;' />
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='errorDialogScriptsBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <design-time-attribute name='controlGetterMethod' value='getErrorDialogScript' />
+        <property name='id' value='errorDialogScript' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='error_dialogCallScript' />
+        <property name='value' value='Event.waitUntilLoaded(&#13;&#10;&#9;function()&#13;&#10;&#9;{&#13;&#10;&#9;&#9;//showDialog();&#13;&#10;&#9;&#9;saas_Steps_showDialog();&#13;&#10;&#9;}&#13;&#10;);' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='deceasedStudentmodalDialog' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='dec_studentTitleText' />
+          <property name='style' value='H3' />
+          <property name='value' value='Deceased Student' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <design-time-attribute name='controlGetterMethod' value='getDec_studentYesButton' />
+          <property name='action' value='#{LearnerDetailsDefaultviewView.actionDeathOfStudent}' signature='java.lang.String action()' />
+          <property name='id' value='dec_studentYesButton' />
+          <property name='onclick' value='// Check date entered is within course dates&#13;&#10;var dod_msec = Date.parse(CAF.model(&apos;#{caf:cid(&quot;dec_studentDateInput&quot;)}&apos;));&#13;&#10;var start_msec = Date.parse(CAF.model(&apos;#{caf:cid(&quot;dec_studentStartDate&quot;)}&apos;));&#13;&#10;var end_msec = Date.parse(CAF.model(&apos;#{caf:cid(&quot;dec_studentEndDate&quot;)}&apos;));&#13;&#10;&#13;&#10;// Check values&#13;&#10;var dateOfDeath = new Date(dod_msec);&#13;&#10;var courseStart = new Date(start_msec);&#13;&#10;var courseEnd = new Date(end_msec);&#13;&#10;&#13;&#10;if (!(dateOfDeath &gt;= courseStart &amp;&amp; dateOfDeath &lt;= courseEnd)) {&#13;&#10;&#9;console.log(&quot;********CHECK DATES&quot;);&#13;&#10;&#9;// Date not within course dates so display warning&#13;&#10;&#9;CAF.model(&quot;#{caf:cid(&quot;dec_studentErrorModalDialog&quot;)}&quot;).show();&#13;&#10;&#9;return false;&#13;&#10;&#9;&#13;&#10;} else {&#13;&#10;&#9;console.log(&quot;********CONTINUE&quot;);&#13;&#10;&#9;// ok continue &amp; set Hold Letters checkbox&#13;&#10;&#9;CAF.model(&apos;#{caf:cid(&quot;holdLettersCheckbox&quot;)}&apos;).setValue(true);&#13;&#10;}&#13;&#10; ' />
+          <property name='refresh' value='LearnerDetailsForm:errorDialogScriptsBlockPanel, LearnerNavigation#LearnerNavigationForm:propertyGroup, LearnerNavigationAppTask#LearnerNavigationForm:propertyGroup, LearnerDetailsForm:propertyGroup' />
+          <property name='toggle' value='LearnerDetailsForm:deceasedStudentmodalDialog' />
+          <property name='value' value='Yes' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='id' value='oneWayToggleButton1' />
+          <property name='onclick' value='// Remove selection of deceased checkbox&#13;&#10;CAF.model(&apos;#{caf:cid(&quot;deceasedCheckbox&quot;)}&apos;).setValue(false);' />
+          <property name='refresh' value='_none' />
+          <property name='toggle' value='LearnerDetailsForm:deceasedStudentmodalDialog' />
+          <property name='value' value='Cancel' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='dec_studentblockPanel' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='dec_studentstaticRow' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='dec_studentstaticCell' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='dec_studentOutputText' />
+              <property name='style' value='font-weight:bold' />
+              <property name='value' value='Please enter the information below to confirm that this student is deceased' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.HorizontalRule' renderer-type='com.webmethods.caf.faces.output.HorizontalRule'>
+          <property name='id' value='horizontalRule' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow6' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell20' />
+            <property name='width' value='50%' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='dec_studentLabel' />
+              <property name='label' value='Date of Death (or date notified)' />
+              <property name='labelWidth' value='50%' />
+              <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+                <design-time-attribute name='controlGetterMethod' value='getDec_studentDateInput' />
+                <property name='id' value='dec_studentDateInput' />
+                <property name='readonly' value='#{LearnerDetailsDefaultviewView.getDeathofStudentDetails.result.deathDetails.date_withdrawn != null}' />
+                <property name='showTime' value='false' />
+                <property name='showTimezone' value='false' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getDeathofStudentDetails.result.deathDetails.date_withdrawn}' />
+                <property name='valuePattern' value='dd/MM/yyyy' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell23' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell21' />
+            <property name='width' value='50%' />
+            <control component-type='com.webmethods.caf.faces.output.Header' renderer-type='com.webmethods.caf.faces.output.Header'>
+              <property name='id' value='header' />
+              <property name='value' value='COURSE DATES' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='dec_studentStartDateLabel' />
+              <property name='label' value='Start Date' />
+              <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+                <property name='id' value='dec_studentStartDate' />
+                <property name='readonly' value='true' />
+                <property name='showTime' value='false' />
+                <property name='showTimezone' value='false' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getDeathofStudentDetails.result.deathDetails.course_start_date}' />
+                <property name='valuePattern' value='dd/MM/yyyy' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='dec_studentEndDateLabel' />
+              <property name='label' value='End Date' />
+              <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+                <property name='id' value='dec_studentEndDate' />
+                <property name='readonly' value='true' />
+                <property name='showTime' value='false' />
+                <property name='showTimezone' value='false' />
+                <property name='value' value='#{LearnerDetailsDefaultviewView.getDeathofStudentDetails.result.deathDetails.course_end_date}' />
+                <property name='valuePattern' value='dd/MM/yyyy' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow9' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell24' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText3' />
+                  <property name='style' value='font-weight:bold' />
+                  <property name='value' value='Ensure date entered is within Course Dates.' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow10' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell25' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText4' />
+                  <property name='style' value='font-weight:bold' />
+                  <property name='value' value='If no Course Dates exist, please input suitable information on the Learner Application page before proceeding.' />
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.HorizontalRule' renderer-type='com.webmethods.caf.faces.output.HorizontalRule'>
+          <property name='id' value='horizontalRule1' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.BlockEdgePanel' renderer-type='com.webmethods.caf.faces.panel.BlockEdgePanel'>
+          <property name='id' value='dec_studentBottomblockEdgePanel' />
+          <facet name='rightEdge'>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='dir' value='rtl' />
+              <property name='id' value='htmlOutputText5' />
+              <property name='style' value='font-weight:bold' />
+              <property name='value' value='This action will suspend all outgoing correspondence. Are you sure you wish to proceed?' />
+            </control>
+          </facet>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <property name='id' value='dec_studentErrorModalDialog' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='dec_studentErrorDialogTitle' />
+          <property name='style' value='H3' />
+          <property name='value' value='Deceased Student Warning' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='com.webmethods.caf.faces.Button'>
+          <property name='id' value='dec_studentErrorYesButton' />
+          <property name='label' value='OK' />
+          <property name='onclick' value='// hide modal&#13;&#10;CAF.model(&apos;#{caf:cid(&quot;dec_studentErrorModalDialog&quot;)}&apos;).hide();&#13;&#10;' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+        <property name='id' value='dec_studentErrorDialogText' />
+        <property name='style' value='font-weight:bold' />
+        <property name='value' value='Date of death must be entered and within Course Dates to process death of student.' />
+      </control>
+    </control>
+  </control>
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='redisplay' value='false' />
+  </control>
+</view>

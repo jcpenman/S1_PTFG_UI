@@ -1,0 +1,17 @@
+<CONFIG>
+	<CONTEXT alias="2E7C1069-4614-C6EC-E370-E188479D639F.task.app">
+		<folder name="Details" description="StepsPTCustomInbox Details" alias="2E7C1069-4614-C6EC-E370-E188479D639F.task.app.details.page" isTaskFolder="false">
+            <page>
+            	<row>
+            		<column>
+            			<wm_task_search___taskviews name="Task View" alias="2E7C1069-4614-C6EC-E370-E188479D639F.task.app.details.portlet">
+                            <layout name="titlebar" value="false"/>
+                            <layout name="border" value="false"/>            			
+            			</wm_task_search___taskviews> 
+                    </column>
+                </row>
+                <hobos/>
+            </page>
+        </folder>
+    </CONTEXT>
+</CONFIG>

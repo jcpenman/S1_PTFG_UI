@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Search/WSD/SimpleProviderSearchQuery_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="SimpleProviderSearchQuery_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Search/WSD/SimpleProviderSearchQuery_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Search/WSD/SimpleProviderSearchQuery_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Search/WSD/SimpleProviderSearchQuery_WSD">
+          
+          <xsd:complexType name="SimpleProviderSearchQuery">
+            <xsd:sequence>
+              <xsd:element name="ProviderID" nillable="true" type="xsd:string"/>
+              <xsd:element name="ProviderName" nillable="true" type="xsd:string"/>
+              <xsd:element name="MaxResults" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="SimpleProviderSearchQueryResponse">
+            <xsd:sequence>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="provider_results" nillable="true" type="tns:ArrayOfProviderSearch"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ProviderSearch">
+            <xsd:sequence>
+              <xsd:element name="provider_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="provider_name" nillable="true" type="xsd:string"/>
+              <xsd:element name="no_tasks" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfProviderSearch">
+<xsd:sequence>
+			<xsd:element name="ArrayOfProviderSearchItem" type="tns:ProviderSearch" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="SimpleProviderSearchQuery" type="tns:SimpleProviderSearchQuery"/>
+			<xsd:element name="SimpleProviderSearchQueryResponse" type="tns:SimpleProviderSearchQueryResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="SimpleProviderSearchQuery_WSD_PortType_SimpleProviderSearchQueryResponse">
+    <wsdl:part name="parameters" element="tns:SimpleProviderSearchQueryResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="SimpleProviderSearchQuery_WSD_PortType_SimpleProviderSearchQuery">
+    <wsdl:part name="parameters" element="tns:SimpleProviderSearchQuery">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="SimpleProviderSearchQuery_WSD_PortType">
+    <wsdl:operation name="SimpleProviderSearchQuery">
+      <wsdl:input message="tns:SimpleProviderSearchQuery_WSD_PortType_SimpleProviderSearchQuery">
+    </wsdl:input>
+      <wsdl:output message="tns:SimpleProviderSearchQuery_WSD_PortType_SimpleProviderSearchQueryResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Search_WSD_SimpleProviderSearchQuery_WSD_Binder" type="tns:SimpleProviderSearchQuery_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="SimpleProviderSearchQuery">
+      <soap:operation soapAction="STEPS_PT_UI_Search_WSD_SimpleProviderSearchQuery_WSD_Binder_SimpleProviderSearchQuery" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="SimpleProviderSearchQuery_WSD">
+    <wsdl:port name="STEPS_PT_UI_Search_WSD_SimpleProviderSearchQuery_WSD_Port" binding="tns:STEPS_PT_UI_Search_WSD_SimpleProviderSearchQuery_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.Search.WSD:SimpleProviderSearchQuery_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

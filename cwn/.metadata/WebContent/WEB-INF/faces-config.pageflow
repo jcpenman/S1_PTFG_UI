@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pageflow:Pageflow xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:pageflow="http://www.sybase.com/suade/pageflow" id="pf12248584713510" configfile="/cwn/WebContent/WEB-INF/faces-config.xml">
+  <nodes xsi:type="pageflow:PFPage" name="Cwnote/*" x="122" y="178" id="pf12250982585440" referenceLink="//@navigationRule.0/@fromViewId|" outlinks="pf12250982585441" path="Cwnote/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Cwnote/default.view" x="338" y="178" id="pf12250982585442" referenceLink="//@navigationRule.0/@navigationCase.0/@toViewId|" inlinks="pf12250982585441" path="/Cwnote/default.view"/>
+  <links id="pf12250982585441" target="pf12250982585442" source="pf12250982585440" outcome="default"/>
+</pageflow:Pageflow>

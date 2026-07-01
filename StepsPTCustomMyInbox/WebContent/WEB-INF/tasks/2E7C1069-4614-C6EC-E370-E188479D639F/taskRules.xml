@@ -1,0 +1,20 @@
+
+<CONFIG depCheck="false">
+	<Mode type="sync">
+	    <!-- Setup distribution rules -->
+	    <CONTEXT alias="2E7C1069-4614-C6EC-E370-E188479D639F.routing.rules.storage">
+	    </CONTEXT>
+	
+	    <!-- Setup distribution filters -->
+	    <CONTEXT alias="2E7C1069-4614-C6EC-E370-E188479D639F.filter.rules.storage">
+	    </CONTEXT>
+	
+	    <!-- Setup trigger rules -->
+	    <CONTEXT alias="2E7C1069-4614-C6EC-E370-E188479D639F.change.rules.storage">
+	    </CONTEXT>
+	
+	    <!-- Setup schedule rules -->
+	    <CONTEXT alias="2E7C1069-4614-C6EC-E370-E188479D639F.schedule.rules.storage">
+	    </CONTEXT>
+	</Mode>
+</CONFIG>

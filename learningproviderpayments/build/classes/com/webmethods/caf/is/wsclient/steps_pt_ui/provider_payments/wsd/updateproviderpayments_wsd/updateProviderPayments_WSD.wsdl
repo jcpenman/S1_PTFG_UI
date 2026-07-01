@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Provider_Payments/WSD/updateProviderPayments_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="updateProviderPayments_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Provider_Payments/WSD/updateProviderPayments_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Provider_Payments/WSD/updateProviderPayments_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Provider_Payments/WSD/updateProviderPayments_WSD">
+          <xsd:complexType name="updateProviderPayments">
+            <xsd:sequence>
+              <xsd:element name="provider_payment_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="payment_method_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="payment_status_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="re_issue_payment_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="last_updated_by_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="updateProviderPaymentsResponse">
+            <xsd:sequence>
+              <xsd:element name="genericInsUpdDelDoc" nillable="true" type="tns:genericInsUpdDelDoc"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="genericInsUpdDelDoc">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="row_count" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="updateProviderPayments" type="tns:updateProviderPayments"/>
+			<xsd:element name="updateProviderPaymentsResponse" type="tns:updateProviderPaymentsResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="updateProviderPayments_WSD_PortType_updateProviderPayments">
+    <wsdl:part name="parameters" element="tns:updateProviderPayments">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="updateProviderPayments_WSD_PortType_updateProviderPaymentsResponse">
+    <wsdl:part name="parameters" element="tns:updateProviderPaymentsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="updateProviderPayments_WSD_PortType">
+    <wsdl:operation name="updateProviderPayments">
+      <wsdl:input message="tns:updateProviderPayments_WSD_PortType_updateProviderPayments">
+    </wsdl:input>
+      <wsdl:output message="tns:updateProviderPayments_WSD_PortType_updateProviderPaymentsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Provider_Payments_WSD_updateProviderPayments_WSD_Binder" type="tns:updateProviderPayments_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="updateProviderPayments">
+      <soap:operation soapAction="STEPS_PT_UI_Provider_Payments_WSD_updateProviderPayments_WSD_Binder_updateProviderPayments" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="updateProviderPayments_WSD">
+    <wsdl:port name="STEPS_PT_UI_Provider_Payments_WSD_updateProviderPayments_WSD_Port" binding="tns:STEPS_PT_UI_Provider_Payments_WSD_updateProviderPayments_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.Provider_Payments.WSD:updateProviderPayments_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

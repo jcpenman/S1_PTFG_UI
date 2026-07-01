@@ -1,0 +1,33 @@
+<CONFIG>
+	<CONTEXT alias="41980F48-93E7-8E9B-AF58-3781AC402679.task.app">
+		<folder name="Inbox" description="Learner Application Inbox" alias="41980F48-93E7-8E9B-AF58-3781AC402679.task.app.inbox" isTaskFolder="true">
+			<Mode type="sync">
+	            <page>
+	            	<row>
+	            		<column>
+	            			
+	            			<processapplication_vodhtasks___learnerapplicationinboxbar 
+	                            name="Search For"
+	            				description="Search for Learner Application"
+	                            alias="41980F48-93E7-8E9B-AF58-3781AC402679.task.app.inbox.bar">
+	                        </processapplication_vodhtasks___learnerapplicationinboxbar>
+	                        
+	                        
+	                        <processapplication_vodhtasks___learnerapplicationinboxresults
+	                            name="Task Results"
+	                            description="Learner Application search results"
+	                            alias="41980F48-93E7-8E9B-AF58-3781AC402679.task.app.inbox.result"><relation
+	                            />
+								
+	                            <wiring name="queryString" portlet="41980F48-93E7-8E9B-AF58-3781AC402679.task.app.inbox.bar" property="lastSearchState"/>
+	                            
+	                        </processapplication_vodhtasks___learnerapplicationinboxresults>
+	                        
+	                    </column>
+	                </row>
+	                <hobos/>
+	            </page>
+	        </Mode>
+        </folder>
+    </CONTEXT>
+</CONFIG>

@@ -1,0 +1,19 @@
+<CONFIG>
+	<CONTEXT alias="EC7D6645-E2B1-A107-CF16-49500844321D.task.app">
+		<folder name="Start" description="Learner Correspondence QA Start" alias="EC7D6645-E2B1-A107-CF16-49500844321D.task.app.start.page" isTaskFolder="false">
+			<Mode type="sync">
+	            <page>
+	            	<row>
+	            		<column>
+	            			<processcorrespondance_54dhtasks___learnercorrespondenceqataskstart name="Task Start" alias="EC7D6645-E2B1-A107-CF16-49500844321D.task.app.start.portlet">
+	                            <layout name="titlebar" value="false"/>
+	                            <layout name="border" value="false"/>            			
+	            			</processcorrespondance_54dhtasks___learnercorrespondenceqataskstart>
+	                    </column>
+	                </row>
+	                <hobos/>
+	            </page>
+	        </Mode>
+        </folder>
+    </CONTEXT>
+</CONFIG>

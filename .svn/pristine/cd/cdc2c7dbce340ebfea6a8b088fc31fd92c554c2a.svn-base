@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/addDocEIStream_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="addDocEIStream_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/addDocEIStream_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/addDocEIStream_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/addDocEIStream_WSD">
+          <xsd:complexType name="addDocEistream">
+            <xsd:sequence>
+              <xsd:element name="eistreamUser" nillable="true" type="xsd:string"/>
+              <xsd:element name="fileExtension" nillable="true" type="xsd:string"/>
+              <xsd:element name="fileName" nillable="true" type="xsd:string"/>
+              <xsd:element name="learnerId" nillable="true" type="xsd:string"/>
+              <xsd:element name="session" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="addDocEistreamResponse">
+            <xsd:sequence>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="objectId" nillable="true" type="xsd:string"/>
+              <xsd:element name="filename" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="addDocEistream" type="tns:addDocEistream"/>
+			<xsd:element name="addDocEistreamResponse" type="tns:addDocEistreamResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="addDocEIStream_WSD_PortType_addDocEistream">
+    <wsdl:part name="parameters" element="tns:addDocEistream">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="addDocEIStream_WSD_PortType_addDocEistreamResponse">
+    <wsdl:part name="parameters" element="tns:addDocEistreamResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="addDocEIStream_WSD_PortType">
+    <wsdl:operation name="addDocEistream">
+      <wsdl:input message="tns:addDocEIStream_WSD_PortType_addDocEistream">
+    </wsdl:input>
+      <wsdl:output message="tns:addDocEIStream_WSD_PortType_addDocEistreamResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_EDM_WSD_addDocEIStream_WSD_Binder" type="tns:addDocEIStream_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="addDocEistream">
+      <soap:operation soapAction="STEPS_PT_UI_EDM_WSD_addDocEIStream_WSD_Binder_addDocEistream" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="addDocEIStream_WSD">
+    <wsdl:port name="STEPS_PT_UI_EDM_WSD_addDocEIStream_WSD_Port" binding="tns:STEPS_PT_UI_EDM_WSD_addDocEIStream_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.EDM.WSD:addDocEIStream_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

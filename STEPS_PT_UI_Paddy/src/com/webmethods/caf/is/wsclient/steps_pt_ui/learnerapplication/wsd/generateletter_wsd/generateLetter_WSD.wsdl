@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/generateLetter_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="generateLetter_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/generateLetter_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/generateLetter_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/generateLetter_WSD">
+          <xsd:complexType name="generateLetter">
+            <xsd:sequence>
+              <xsd:element name="learner_application_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="application_status_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="employee_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="generateLetterResponse">
+            <xsd:sequence>
+              <xsd:element name="message_out" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="generateLetter" type="tns:generateLetter"/>
+			<xsd:element name="generateLetterResponse" type="tns:generateLetterResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="generateLetter_WSD_PortType_generateLetterResponse">
+    <wsdl:part name="parameters" element="tns:generateLetterResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="generateLetter_WSD_PortType_generateLetter">
+    <wsdl:part name="parameters" element="tns:generateLetter">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="generateLetter_WSD_PortType">
+    <wsdl:operation name="generateLetter">
+      <wsdl:input message="tns:generateLetter_WSD_PortType_generateLetter">
+    </wsdl:input>
+      <wsdl:output message="tns:generateLetter_WSD_PortType_generateLetterResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_LearnerApplication_WSD_generateLetter_WSD_Binder" type="tns:generateLetter_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="generateLetter">
+      <soap:operation soapAction="STEPS_PT_UI_LearnerApplication_WSD_generateLetter_WSD_Binder_generateLetter" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="generateLetter_WSD">
+    <wsdl:port name="STEPS_PT_UI_LearnerApplication_WSD_generateLetter_WSD_Port" binding="tns:STEPS_PT_UI_LearnerApplication_WSD_generateLetter_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:generateLetter_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

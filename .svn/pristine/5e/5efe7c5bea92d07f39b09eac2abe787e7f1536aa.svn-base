@@ -1,0 +1,10 @@
+#Wed Apr 14 14:10:34 BST 2010
+javax.portlet.title=ReferenceTypeSetter
+javax.portlet.preference.value.Learner.LEARNER=LEARNER
+javax.portlet.preference.value.Provider.PROVIDER=PROVIDER
+javax.portlet.short-title=
+javax.portlet.keywords=
+javax.portlet.preference.description.Provider=
+javax.portlet.preference.description.Learner=
+javax.portlet.preference.name.Provider=ProviderReferenceType
+javax.portlet.preference.name.Learner=LearnerReferenceType

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getPTFGEnvironment_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI_Common.Footer.WSD:getPTFGEnvironment_WSD" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI_Common.Footer.WSD:getPTFGEnvironment_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/STEPS_PT_UI_Common.Footer.WSD:getPTFGEnvironment_WSD" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI_Common.Footer.WSD:getPTFGEnvironment_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="getPTFGEnvironment" type="tns:getPTFGEnvironment"/>
+          <xsd:element name="getPTFGEnvironmentResponse" type="tns:getPTFGEnvironmentResponse"/>
+          <xsd:complexType name="getPTFGEnvironment">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getPTFGEnvironmentResponse">
+            <xsd:sequence>
+              <xsd:element name="environment" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getPTFGEnvironment_WSD_PortType_getPTFGEnvironmentResponse">
+    <wsdl:part name="parameters" element="tns:getPTFGEnvironmentResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getPTFGEnvironment_WSD_PortType_getPTFGEnvironment">
+    <wsdl:part name="parameters" element="tns:getPTFGEnvironment">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getPTFGEnvironment_WSD_PortType">
+    <wsdl:operation name="getPTFGEnvironment">
+      <wsdl:input message="tns:getPTFGEnvironment_WSD_PortType_getPTFGEnvironment">
+    </wsdl:input>
+      <wsdl:output message="tns:getPTFGEnvironment_WSD_PortType_getPTFGEnvironmentResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Common_Footer_WSD_getPTFGEnvironment_WSD_Binder" type="tns:getPTFGEnvironment_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getPTFGEnvironment">
+      <soap:operation soapAction="STEPS_PT_UI_Common_Footer_WSD_getPTFGEnvironment_WSD_Binder_getPTFGEnvironment" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_PT_UI_Common.Footer.WSD.getPTFGEnvironment_WSD">
+    <wsdl:port name="STEPS_PT_UI_Common_Footer_WSD_getPTFGEnvironment_WSD_Port" binding="tns:STEPS_PT_UI_Common_Footer_WSD_getPTFGEnvironment_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI_Common.Footer.WSD:getPTFGEnvironment_WSD/STEPS_PT_UI_Common_Footer_WSD_getPTFGEnvironment_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

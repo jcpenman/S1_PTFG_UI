@@ -1,0 +1,33 @@
+<CONFIG>
+	<CONTEXT alias="2E7C1069-4614-C6EC-E370-E188479D639F.task.app">
+		<folder name="Inbox" description="StepsPTCustomInbox Inbox" alias="2E7C1069-4614-C6EC-E370-E188479D639F.task.app.inbox" isTaskFolder="true">
+			<Mode type="sync">
+	            <page>
+	            	<row>
+	            		<column>
+	            			
+	            			<stepsptcustommyinbox___stepsptcustominboxinboxbar 
+	                            name="Search For"
+	            				description="Search for StepsPTCustomInbox"
+	                            alias="2E7C1069-4614-C6EC-E370-E188479D639F.task.app.inbox.bar">
+	                        </stepsptcustommyinbox___stepsptcustominboxinboxbar>
+	                        
+	                        
+	                        <stepsptcustommyinbox___stepsptcustominboxinboxresults
+	                            name="Task Results"
+	                            description="StepsPTCustomInbox search results"
+	                            alias="2E7C1069-4614-C6EC-E370-E188479D639F.task.app.inbox.result"><relation
+	                            />
+								
+	                            <wiring name="queryString" portlet="2E7C1069-4614-C6EC-E370-E188479D639F.task.app.inbox.bar" property="lastSearchState"/>
+	                            
+	                        </stepsptcustommyinbox___stepsptcustominboxinboxresults>
+	                        
+	                    </column>
+	                </row>
+	                <hobos/>
+	            </page>
+	        </Mode>
+        </folder>
+    </CONTEXT>
+</CONFIG>

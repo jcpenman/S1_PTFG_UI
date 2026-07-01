@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.208:5555/ws/STEPS_PT_UI_Common.Footer.WSD:getPTFGEnvironment_WSD?WSDL" isService="STEPS_PT_UI_Common.Footer.WSD:getPTFGEnvironment_WSD" name="getPTFGEnvironment_WSD" package="caf.war.STEPS_PT_UI_Footer.wsclient.steps_pt_ui_common.footer.wsd.getptfgenvironment_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_PT_UI_Footer/wsclient/steps_pt_ui_common/footer/wsd/getptfgenvironment_wsd/getPTFGEnvironment_WSD.wsdl" wsdlURL="http://192.168.186.208:5555/ws/STEPS_PT_UI_Common.Footer.WSD:getPTFGEnvironment_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_PT_UI_Footer.wsclient.steps_pt_ui_common.footer.wsd.getptfgenvironment_wsd.IgetPTFGEnvironment_WSD_PortType">
+<wsclient annotated="true" managedBean="GetPTFGEnvironment" operation="getPTFGEnvironment"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_PT_UI_Footer\wsclient\steps_pt_ui_common\footer\wsd\getptfgenvironment_wsd\IgetPTFGEnvironment_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_PT_UI_Footer\wsclient\steps_pt_ui_common\footer\wsd\getptfgenvironment_wsd\getPTFGEnvironment_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_PT_UI_Footer\wsclient\steps_pt_ui_common\footer\wsd\getptfgenvironment_wsd\getPTFGEnvironmentResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_PT_UI_Footer\wsclient\steps_pt_ui_common\footer\wsd\getptfgenvironment_wsd\getPTFGEnvironment.java</generatedfile>
+<generatedfile>caf\war\STEPS_PT_UI_Footer\wsclient\steps_pt_ui_common\footer\wsd\getptfgenvironment_wsd\getPTFGEnvironment_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.208:5555/ws/STEPS_PT_UI_Common.Footer.WSD:getPTFGVersion_WSD?WSDL" isService="STEPS_PT_UI_Common.Footer.WSD:getPTFGVersion_WSD" name="getPTFGVersion_WSD" package="caf.war.STEPS_PT_UI_Footer.wsclient.steps_pt_ui_common.footer.wsd.getptfgversion_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/caf/war/STEPS_PT_UI_Footer/wsclient/steps_pt_ui_common/footer/wsd/getptfgversion_wsd/getPTFGVersion_WSD.wsdl" wsdlURL="http://192.168.186.208:5555/ws/STEPS_PT_UI_Common.Footer.WSD:getPTFGVersion_WSD?WSDL">
+<wsproxy className="caf.war.STEPS_PT_UI_Footer.wsclient.steps_pt_ui_common.footer.wsd.getptfgversion_wsd.IgetPTFGVersion_WSD_PortType">
+<wsclient annotated="true" managedBean="GetPTFGVersion" operation="getPTFGVersion"/>
+</wsproxy>
+<generatedfile>caf\war\STEPS_PT_UI_Footer\wsclient\steps_pt_ui_common\footer\wsd\getptfgversion_wsd\IgetPTFGVersion_WSD_PortType.java</generatedfile>
+<generatedfile>caf\war\STEPS_PT_UI_Footer\wsclient\steps_pt_ui_common\footer\wsd\getptfgversion_wsd\getPTFGVersion_WSDHelper.java</generatedfile>
+<generatedfile>caf\war\STEPS_PT_UI_Footer\wsclient\steps_pt_ui_common\footer\wsd\getptfgversion_wsd\getPTFGVersionResponse.java</generatedfile>
+<generatedfile>caf\war\STEPS_PT_UI_Footer\wsclient\steps_pt_ui_common\footer\wsd\getptfgversion_wsd\getPTFGVersion.java</generatedfile>
+<generatedfile>caf\war\STEPS_PT_UI_Footer\wsclient\steps_pt_ui_common\footer\wsd\getptfgversion_wsd\getPTFGVersion_WSD.map</generatedfile>
+</webservice>
+</wsclients>

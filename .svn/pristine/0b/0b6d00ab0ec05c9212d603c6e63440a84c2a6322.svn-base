@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/audit/WSD/getAuditInformation_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getAuditInformation_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/audit/WSD/getAuditInformation_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/audit/WSD/getAuditInformation_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/audit/WSD/getAuditInformation_WSD">
+          
+          <xsd:complexType name="getAuditData">
+            <xsd:sequence>
+              <xsd:element name="reference_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="sort_string" nillable="true" type="xsd:string"/>
+              <xsd:element name="sort_1" nillable="true" type="xsd:string"/>
+              <xsd:element name="sort_2" nillable="true" type="xsd:string"/>
+              <xsd:element name="sort_3" nillable="true" type="xsd:string"/>
+              <xsd:element name="sort_4" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getAuditDataResponse">
+            <xsd:sequence>
+              <xsd:element name="auditDataList" nillable="true" type="tns:ArrayOftreeListDoc"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="treeListDoc">
+            <xsd:sequence>
+              <xsd:element name="rowId" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="parentRowId" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="sort_group_header" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="column_name" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="original_data" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="new_data" nillable="true" type="xsd:string" minOccurs="0"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOftreeListDoc">
+<xsd:sequence>
+			<xsd:element name="ArrayOftreeListDocItem" type="tns:treeListDoc" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getAuditData" type="tns:getAuditData"/>
+			<xsd:element name="getAuditDataResponse" type="tns:getAuditDataResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getAuditInformation_WSD_PortType_getAuditDataResponse">
+    <wsdl:part name="parameters" element="tns:getAuditDataResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getAuditInformation_WSD_PortType_getAuditData">
+    <wsdl:part name="parameters" element="tns:getAuditData">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getAuditInformation_WSD_PortType">
+    <wsdl:operation name="getAuditList">
+      <wsdl:input message="tns:getAuditInformation_WSD_PortType_getAuditData">
+    </wsdl:input>
+      <wsdl:output message="tns:getAuditInformation_WSD_PortType_getAuditDataResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_audit_WSD_getAuditInformation_WSD_Binder" type="tns:getAuditInformation_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getAuditList">
+      <soap:operation soapAction="STEPS_PT_UI_audit_WSD_getAuditInformation_WSD_Binder_getAuditList" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getAuditInformation_WSD">
+    <wsdl:port name="STEPS_PT_UI_audit_WSD_getAuditInformation_WSD_Port" binding="tns:STEPS_PT_UI_audit_WSD_getAuditInformation_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.audit.WSD:getAuditInformation_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

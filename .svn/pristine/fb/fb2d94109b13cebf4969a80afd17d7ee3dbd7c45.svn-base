@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="setHandleWithdrawal_WSD" targetNamespace="http://saas208/STEPS_PT_UI.LearnerDetails.Flow" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:tns="http://saas208/STEPS_PT_UI.LearnerDetails.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas208/STEPS_PT_UI.LearnerDetails.Flow" xmlns:tns="http://saas208/STEPS_PT_UI.LearnerDetails.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="setHandleWithdrawal" type="tns:setHandleWithdrawal"/>
+          <xsd:element name="setHandleWithdrawalResponse" type="tns:setHandleWithdrawalResponse"/>
+          <xsd:complexType name="setHandleWithdrawal">
+            <xsd:sequence>
+              <xsd:element name="learner_application_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="withdrawal_date_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="employee_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="setHandleWithdrawalResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="message_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="setHandleWithdrawal_WSD_PortType_setHandleWithdrawalResponse">
+    <wsdl:part name="parameters" element="tns:setHandleWithdrawalResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="setHandleWithdrawal_WSD_PortType_setHandleWithdrawal">
+    <wsdl:part name="parameters" element="tns:setHandleWithdrawal">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="setHandleWithdrawal_WSD_PortType">
+    <wsdl:operation name="setHandleWithdrawal">
+      <wsdl:input message="tns:setHandleWithdrawal_WSD_PortType_setHandleWithdrawal">
+    </wsdl:input>
+      <wsdl:output message="tns:setHandleWithdrawal_WSD_PortType_setHandleWithdrawalResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_LearnerDetails_Flow_setHandleWithdrawal_WSD_Binder" type="tns:setHandleWithdrawal_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="setHandleWithdrawal">
+      <soap:operation soapAction="STEPS_PT_UI_LearnerDetails_Flow_setHandleWithdrawal_WSD_Binder_setHandleWithdrawal" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_PT_UI.LearnerDetails.WSD.setHandleWithdrawal_WSD">
+    <wsdl:port name="STEPS_PT_UI_LearnerDetails_Flow_setHandleWithdrawal_WSD_Port" binding="tns:STEPS_PT_UI_LearnerDetails_Flow_setHandleWithdrawal_WSD_Binder">
+      <soap:address location="http://saas208:5555/ws/STEPS_PT_UI.LearnerDetails.WSD.setHandleWithdrawal_WSD/STEPS_PT_UI_LearnerDetails_Flow_setHandleWithdrawal_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

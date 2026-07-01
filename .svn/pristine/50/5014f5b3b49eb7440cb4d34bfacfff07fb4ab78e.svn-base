@@ -1,0 +1,459 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='Sptheaderlinksdefaultviewview' />
+  <property name='preferencesBean' value='Sptheaderlinks' />
+  <design-time-attribute name='portlet' value='SPTHeaderLinks' />
+  <design-time-attribute name='convertedFile' value='true' />
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='SPTHeaderLinksForm' />
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow1' />
+      <property name='style' value='margin-top:10px;&#13;&#10;margin-left:20px;&#13;&#10;' />
+      <property name='width' value='100%' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='MyInbox' />
+        <property name='rendered' value='#{!portletSecurityRoles[&quot;SPTAdminSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.tasks.myinbox.search' />
+              <property name='id' value='extendedPortletUrl' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText' />
+            <property name='value' value='My Inbox' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='LearnerApplication' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILASR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink1' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.tasks.la.search' />
+              <property name='id' value='extendedPortletUrl2' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText1' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Learner Application' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='LearnerApplicationQA' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILATLeadSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink4' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.tasks.laqa.search' />
+              <property name='id' value='extendedPortletUrl3' />
+              <property name='resetState' value='true' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText4' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Learner Application QA' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='LearnerCorrespondence' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILASR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink2' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.tasks.lc.search' />
+              <property name='id' value='extendedPortletUrl4' />
+              <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                <property name='id' value='extendedPortletUrl1911' />
+                <property name='portlet' value='spt.pages.tasks.lc.search.inboxbar' />
+                <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedParameter' renderer-type=''>
+                  <property name='name' value='taskType' />
+                  <property name='value' value='LearnerCorrespondence' />
+                </control>
+              </control>
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText2' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Learner Correspondence' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='LearnerCorrespondenceQA' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILATLeadSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink5' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.tasks.lcqa.search' />
+              <property name='id' value='extendedPortletUrl5' />
+              <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                <property name='id' value='extendedPortletUrl19121' />
+                <property name='portlet' value='spt.pages.tasks.lcqa.search.inboxbar' />
+                <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedParameter' renderer-type=''>
+                  <property name='name' value='taskType' />
+                  <property name='value' value='LearnerCorrespondenceQA' />
+                </control>
+              </control>
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText5' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Learner Correspondence QA' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='ProviderCorrespondence' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILASR&quot;] || portletSecurityRoles[&quot;SPTFinSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink3' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.tasks.pc.search' />
+              <property name='id' value='extendedPortletUrl6' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText3' />
+            <property name='styleClass' value='portlet-font' />
+            <property name='value' value='Provider Correspondence' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='ProviderCorrespondenceQA' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILATLeadSR&quot;] || portletSecurityRoles[&quot;SPTFinTLeadSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink6' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.tasks.pcqa.search' />
+              <property name='id' value='extendedPortletUrl7' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText6' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Provider Correspondence QA' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='learnerEnquiry' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink18' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.tasks.lc.search' />
+              <property name='id' value='extendedPortletUrl41' />
+              <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                <property name='id' value='extendedPortletUrl191' />
+                <property name='portlet' value='spt.pages.tasks.lc.search.inboxbar' />
+                <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedParameter' renderer-type=''>
+                  <property name='name' value='taskType' />
+                  <property name='value' value='LearnerEnquiry' />
+                </control>
+              </control>
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText18' />
+            <property name='raw' value='true' />
+            <property name='value' value='Learner Enquiry' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='learnerEnquiryQA' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILATLeadSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink181' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.tasks.lcqa.search' />
+              <property name='id' value='extendedPortletUrl411' />
+              <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+                <property name='id' value='extendedPortletUrl1912' />
+                <property name='portlet' value='spt.pages.tasks.lcqa.search.inboxbar' />
+                <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedParameter' renderer-type=''>
+                  <property name='name' value='taskType' />
+                  <property name='value' value='LearnerEnquiryQA' />
+                </control>
+              </control>
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText181' />
+            <property name='raw' value='true' />
+            <property name='value' value='Learner Enquiry QA' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell1' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILATLeadSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink14' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.tasks.ladqa.search' />
+              <property name='id' value='extendedPortletUrl14' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText14' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Learner Ad Hoc QA' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell2' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILASR&quot;] }' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink15' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.tasks.ladqar.search' />
+              <property name='id' value='extendedPortletUrl15' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText15' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Learner Ad Hoc QA Rework' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell3' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILASR&quot;] || portletSecurityRoles[&quot;SPTFinSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink16' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.tasks.padqar.search' />
+              <property name='id' value='extendedPortletUrl16' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText16' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Provider Ad Hoc QA Rework' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell4' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILATLeadSR&quot;] || portletSecurityRoles[&quot;SPTFinTLeadSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink17' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.tasks.padqa.search' />
+              <property name='id' value='extendedPortletUrl17' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText17' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Provider Ad Hoc QA' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow2' />
+      <property name='width' value='100%' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow' />
+      <property name='style' value='margin-left:20px;' />
+      <property name='width' value='100%' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='LearnerSearch' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILASR&quot;] || portletSecurityRoles[&quot;SPTEDMSR&quot;] || portletSecurityRoles[&quot;SPTFinSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink8' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.search.learner' />
+              <property name='id' value='extendedPortletUrl1' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText8' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Learner Search' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='ProviderSearch' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILASR&quot;] || portletSecurityRoles[&quot;SPTEDMSR&quot;] || portletSecurityRoles[&quot;SPTFinSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink11' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.search.provider' />
+              <property name='id' value='extendedPortletUrl11' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText11' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Provider Search' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='MaintainQA' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILATLeadSR&quot;] || portletSecurityRoles[&quot;SPTFinTLeadSR&quot;]}' />
+        <property name='style' value='margin-right:20px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink7' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.maintainqa' />
+              <property name='id' value='extendedPortletUrl8' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText7' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Maintain QA' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='MaintainCT' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTFinTLeadSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink9' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.maintainct' />
+              <property name='id' value='extendedPortletUrl9' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText9' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Maintain Payment Dates' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='MaintainCL' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTILATLeadSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink10' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.maintaincl' />
+              <property name='id' value='extendedPortletUrl10' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText10' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Maintain Course Levels' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='Registration' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTEDMSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink12' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.registration' />
+              <property name='id' value='extendedPortletUrl12' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText12' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Registration' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='Configuration' />
+        <property name='rendered' value='#{portletSecurityRoles[&quot;SPTAdminSR&quot;]}' />
+        <property name='style' value='margin-right:20px;&#13;&#10;margin-bottom:10px;' />
+        <control component-type='com.webmethods.caf.faces.component.portleturl.PortletUrlLink' renderer-type='com.webmethods.caf.faces.portleturl.Link'>
+          <property name='id' value='portletUrlLink13' />
+          <property name='value' value='%com.webmethods.caf.faces.link.properties.value.suggested' />
+          <facet name='href'>
+            <control component-type='com.webmethods.caf.faces.component.portleturl.ExtendedPortletUrl' renderer-type=''>
+              <property name='baseUrl' value='spt.pages.configuration' />
+              <property name='id' value='extendedPortletUrl13' />
+            </control>
+          </facet>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText13' />
+            <property name='styleClass' value='banner-link' />
+            <property name='value' value='Configuration' />
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+</view>

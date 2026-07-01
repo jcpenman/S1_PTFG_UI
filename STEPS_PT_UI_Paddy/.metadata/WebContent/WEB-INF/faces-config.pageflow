@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pageflow:Pageflow xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:pageflow="http://www.sybase.com/suade/pageflow" id="pf12157018734541" configfile="/STEPS_PT_UI_Paddy/WebContent/WEB-INF/faces-config.xml">
+  <nodes xsi:type="pageflow:PFPage" name="Summary/*" x="122" y="178" id="pf12169968983310" referenceLink="//@navigationRule.0/@fromViewId|" outlinks="pf12169968983311" path="Summary/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Summary/default.view" x="338" y="178" id="pf12169968983312" referenceLink="//@navigationRule.0/@navigationCase.0/@toViewId|" inlinks="pf12169968983311" path="/Summary/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerDetails/*" x="122" y="562" id="pf12173456862313" referenceLink="//@navigationRule.1/@fromViewId|" outlinks="pf12173456862314" path="LearnerDetails/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerDetails/default.view" x="338" y="562" id="pf12173456862355" referenceLink="//@navigationRule.1/@navigationCase.0/@toViewId|" inlinks="pf12173456862314" path="/LearnerDetails/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerApplication/*" x="122" y="946" id="pf12185455479200" referenceLink="//@navigationRule.2/@fromViewId|" outlinks="pf12185455479201" path="LearnerApplication/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerApplication/default.view" x="338" y="946" id="pf12185455479202" referenceLink="//@navigationRule.2/@navigationCase.0/@toViewId|" inlinks="pf12185455479201" path="/LearnerApplication/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerRegistration/*" x="122" y="1330" id="pf12196551063300" referenceLink="//@navigationRule.3/@fromViewId|" outlinks="pf12196551063301" path="LearnerRegistration/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerRegistration/default.view" x="338" y="1330" id="pf12196551063302" referenceLink="//@navigationRule.3/@navigationCase.0/@toViewId|" inlinks="pf12196551063301" path="/LearnerRegistration/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerNavigation/*" x="122" y="1714" id="pf12205467554300" referenceLink="//@navigationRule.4/@fromViewId|" outlinks="pf12205467554311" path="LearnerNavigation/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerNavigation/default.view" x="338" y="1714" id="pf12205467554312" referenceLink="//@navigationRule.4/@navigationCase.0/@toViewId|" inlinks="pf12205467554311" path="/LearnerNavigation/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="DisplayPortlet/*" x="122" y="2482" id="pf12205467554313" referenceLink="//@navigationRule.5/@fromViewId|" outlinks="pf12205467554314" path="DisplayPortlet/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="DisplayPortlet/default.view" x="338" y="2482" id="pf12205467554345" referenceLink="//@navigationRule.5/@navigationCase.0/@toViewId|" inlinks="pf12205467554314" path="/DisplayPortlet/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="DummyPage/*" x="122" y="2098" id="pf12205467554346" referenceLink="/0/@navigationRule.6/@fromViewId|" path="DummyPage/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="DummyPage/default.view" x="122" y="2866" id="pf12205467554348" referenceLink="/0/@navigationRule.6/@navigationCase.0/@toViewId|" path="/DummyPage/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="PreferencePortlet/*" x="122" y="3250" id="pf12215706751370" referenceLink="//@navigationRule.6/@fromViewId|" outlinks="pf12215706751371" path="PreferencePortlet/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="PreferencePortlet/default.view" x="338" y="3250" id="pf12215706751372" referenceLink="//@navigationRule.6/@navigationCase.0/@toViewId|" inlinks="pf12215706751371" path="/PreferencePortlet/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerShells/*" x="122" y="3634" id="pf12248490570310" referenceLink="//@navigationRule.7/@fromViewId|" outlinks="pf12248490570311" path="LearnerShells/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="LearnerShells/default.view" x="338" y="3634" id="pf12248490570312" referenceLink="//@navigationRule.7/@navigationCase.0/@toViewId|" inlinks="pf12248490570311" path="/LearnerShells/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderNavigation/*" x="122" y="4018" id="pf12320345958700" referenceLink="//@navigationRule.8/@fromViewId|" outlinks="pf12320345958701" path="ProviderNavigation/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ProviderNavigation/default.view" x="338" y="4018" id="pf12320345958702" referenceLink="//@navigationRule.8/@navigationCase.0/@toViewId|" inlinks="pf12320345958701" path="/ProviderNavigation/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="PreviousApplications/*" x="122" y="4402" id="pf14074065730470" referenceLink="//@navigationRule.9/@fromViewId|" outlinks="pf14074065730471" path="PreviousApplications/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="PreviousApplications/default.view" x="338" y="4402" id="pf14074065730472" referenceLink="//@navigationRule.9/@navigationCase.0/@toViewId|" inlinks="pf14074065730471" path="/PreviousApplications/default.view"/>
+  <links id="pf12169968983311" target="pf12169968983312" source="pf12169968983310" outcome="default"/>
+  <links id="pf12173456862314" target="pf12173456862355" source="pf12173456862313" outcome="default"/>
+  <links id="pf12185455479201" target="pf12185455479202" source="pf12185455479200" outcome="default"/>
+  <links id="pf12196551063301" target="pf12196551063302" source="pf12196551063300" outcome="default"/>
+  <links id="pf12205467554311" target="pf12205467554312" source="pf12205467554300" outcome="default"/>
+  <links id="pf12205467554314" target="pf12205467554345" source="pf12205467554313" outcome="default"/>
+  <links id="pf12215706751371" target="pf12215706751372" source="pf12215706751370" outcome="default"/>
+  <links id="pf12248490570311" target="pf12248490570312" source="pf12248490570310" outcome="default"/>
+  <links id="pf12320345958701" target="pf12320345958702" source="pf12320345958700" outcome="default"/>
+  <links id="pf14074065730471" target="pf14074065730472" source="pf14074065730470" outcome="default"/>
+</pageflow:Pageflow>

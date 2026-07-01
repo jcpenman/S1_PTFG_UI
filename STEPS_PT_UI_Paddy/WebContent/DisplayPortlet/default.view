@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='DisplayPortletDefaultviewView' />
+  <property name='preferencesBean' value='DisplayPortlet' />
+  <design-time-attribute name='portlet' value='DisplayPortlet' />
+  <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+    <property name='id' value='blockPanel' />
+    <control component-type='com.webmethods.caf.faces.component.portlet.PortletInclude' renderer-type='com.webmethods.caf.faces.render.html.output.PortletIncludeRenderer'>
+      <property name='id' value='portletInclude' />
+      <property name='portlet' value='#{DisplayPortletDefaultviewView.displayPortlet.portletReceive}' />
+    </control>
+  </control>
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='redisplay' value='false' />
+  </control>
+</view>

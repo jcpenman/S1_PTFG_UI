@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<wm-portlet-app version="1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.webmethods.com/schema/wm-portlet-app.xsd">
+	<wm-portlet>
+		<portlet-name>MaintainQA</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name>Integration Server URL</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+	<wm-portlet>
+		<portlet-name>MaintainCL</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name>Integration Server URL</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+
+	<wm-portlet>
+		<portlet-name>MaintainCT</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name>Integration Server URL</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+	<wm-portlet>
+		<portlet-name>MaintainCT</portlet-name>
+	</wm-portlet>
+	<wm-portlet>
+		<portlet-name>ProviderSearch</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name>Integration Server URL</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+	<wm-portlet>
+		<portlet-name>LearnerSearch</portlet-name>
+	</wm-portlet>
+	<wm-portlet>
+		<portlet-name>SPTHeaderLinks</portlet-name>
+	</wm-portlet>
+
+
+	<wm-portlet>
+		<portlet-name>ConfigurationPortlet</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name>Integration Server URL</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>LearnerSearchDisplayPortletAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>LearnerApplicationDisplayPortletAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>LearnerApplicationQADisplayPortletAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+
+			<preference>
+				<name>LearnerCorresDisplayPortletAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>LearnerCorresQADisplayPortletAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>LearnerAHQADisplayPortletAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>LearnerAHQAReworkDisplayPortletAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>ProviderSearchDisplayPortletAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+
+
+			<preference>
+				<name>ProviderCorresDisplayPortletAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>ProviderCorresQADisplayPortletAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+
+
+			<preference>
+				<name>ProviderAHQADisplayPortletAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>ProviderAHQAReworkDisplayPortletAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>ShowDebug</name>
+				<display-name>Show Debug</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference></portlet-preferences>
+	</wm-portlet>
+
+
+
+	<wm-portlet>
+		<portlet-name>BooleanSetter</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>True</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>config</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+			<preference>
+				<name>False</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>config</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference></portlet-preferences></wm-portlet>
+	<wm-portlet>
+		<portlet-name>ILA500StandardData</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>ReferenceID</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>ReferenceIDType</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>ShowDebug</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference></portlet-preferences></wm-portlet>
+	<wm-portlet>
+		<portlet-name>ILA500Logo</portlet-name>
+	</wm-portlet></wm-portlet-app>
+

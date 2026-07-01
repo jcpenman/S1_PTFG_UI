@@ -1,0 +1,221 @@
+
+<!-- Task definition file -->
+<CONFIG taskId="2E7C1069-4614-C6EC-E370-E188479D639F" displayName="StepsPTCustomInbox" clientBeanName="StepsPTCustomInbox" ruleContextBeanName="StepsPTCustomInboxRuleContext">
+
+
+    <!-- Setup rules storage -->
+    <CONTEXT alias="task.rules.storage">
+        <folder name="StepsPTCustomInbox Rules" alias="2E7C1069-4614-C6EC-E370-E188479D639F.rules.storage">
+            <folder name="Assignment" alias="2E7C1069-4614-C6EC-E370-E188479D639F.routing.rules.storage"/>
+            <folder name="Filters" alias="2E7C1069-4614-C6EC-E370-E188479D639F.filter.rules.storage"/>
+            <folder name="Change Rules" alias="2E7C1069-4614-C6EC-E370-E188479D639F.change.rules.storage"/>
+            <folder name="Schedule" alias="2E7C1069-4614-C6EC-E370-E188479D639F.schedule.rules.storage"/>
+            <folder name="Delegation" alias="2E7C1069-4614-C6EC-E370-E188479D639F.delegation.rules.storage"/>
+            <folder name="Rule Editing Context Storage" alias="2E7C1069-4614-C6EC-E370-E188479D639F.context.storage"/>
+        </folder>
+    </CONTEXT>
+    
+    <!-- saved search storage -->
+    <CONTEXT alias="folder.search.saved">
+    	<folder name="StepsPTCustomInbox Saved Searches" alias="2E7C1069-4614-C6EC-E370-E188479D639F.saved.search.storage">
+    		<folder name="Global Searches" alias="2E7C1069-4614-C6EC-E370-E188479D639F.saved.search.global.storage"/>
+    	</folder>
+    </CONTEXT>
+
+	<!-- subscription storage -->
+	<CONTEXT alias="task.subscriptions.storage">
+		<Mode type="sync">
+	        <folder name="StepsPTCustomInbox Subscriptions" alias="2E7C1069-4614-C6EC-E370-E188479D639F.subscriptions.storage">
+			</folder>
+		</Mode>    
+    </CONTEXT>
+
+    <!-- setup test task application -->
+    <CONTEXT alias="task.definition.storage">
+        <wm_xt_task_definition 
+        	name="2E7C1069-4614-C6EC-E370-E188479D639F"
+        	description="StepsPTCustomInbox" 
+        	alias="2E7C1069-4614-C6EC-E370-E188479D639F,2E7C1069-4614-C6EC-E370-E188479D639F.definition" 
+        	audit_options="65535" 
+        	task_data_impl_class="com.webmethods.caf.taskclient.StepsPTCustomInbox$TaskData"
+            isEnabled="true" 
+            distr_rules_folder_uri="2E7C1069-4614-C6EC-E370-E188479D639F.routing.rules.storage" 
+            distr_filter_folder_uri="2E7C1069-4614-C6EC-E370-E188479D639F.filter.rules.storage" 
+            trigger_rules_folder_uri="2E7C1069-4614-C6EC-E370-E188479D639F.change.rules.storage" 
+            schedule_rules_folder_uri="2E7C1069-4614-C6EC-E370-E188479D639F.schedule.rules.storage"
+            delegation_rules_folder_uri="2E7C1069-4614-C6EC-E370-E188479D639F.delegation.rules.storage" 
+            task_client_name="StepsPTCustomInbox"
+            subscriptions_folder="2E7C1069-4614-C6EC-E370-E188479D639F.subscriptions.storage"
+			task_app_name="stepsptcustommyinbox"
+			task_type_id="2E7C1069-4614-C6EC-E370-E188479D639F"
+         view_task_portlet_uri="/portlet/StepsPTCustomMyInbox___stepsptcustominboxview"/>
+    </CONTEXT>
+
+    <!-- Setup Rule editing contexts -->
+    <CONTEXT alias="folder.rule.contexts">
+        <wm_task_rule_editing_context 
+        	name="StepsPTCustomInbox Assignment" 
+        	alias="2E7C1069-4614-C6EC-E370-E188479D639F.distrib.rule.editing.context" 
+        	ruleType="distribution"
+            taskDefinitionURI="2E7C1069-4614-C6EC-E370-E188479D639F.definition" 
+            rulesStorageFolder="2E7C1069-4614-C6EC-E370-E188479D639F.routing.rules.storage"/>
+            
+        <wm_task_rule_editing_context 
+        	name="StepsPTCustomInbox Filters" 
+        	alias="2E7C1069-4614-C6EC-E370-E188479D639F.distrib.filter.rule.editing.context" 
+        	ruleType="distribution.filter"
+            taskDefinitionURI="2E7C1069-4614-C6EC-E370-E188479D639F.definition" 
+            rulesStorageFolder="2E7C1069-4614-C6EC-E370-E188479D639F.filter.rules.storage"/>
+
+        <wm_task_rule_editing_context 
+        	name="StepsPTCustomInbox Change Rules" 
+        	alias="2E7C1069-4614-C6EC-E370-E188479D639F.trigger.rule.editing.context" 
+        	ruleType="trigger"
+            taskDefinitionURI="2E7C1069-4614-C6EC-E370-E188479D639F.definition" 
+            rulesStorageFolder="2E7C1069-4614-C6EC-E370-E188479D639F.change.rules.storage"/>
+        
+        <wm_task_rule_editing_context 
+        	name="StepsPTCustomInbox Schedule" 
+        	alias="2E7C1069-4614-C6EC-E370-E188479D639F.schedule.rule.editing.context" 
+        	ruleType="schedule"
+            taskDefinitionURI="2E7C1069-4614-C6EC-E370-E188479D639F.definition" 
+            rulesStorageFolder="2E7C1069-4614-C6EC-E370-E188479D639F.schedule.rules.storage"/>
+
+        <wm_task_rule_editing_context 
+        	name="StepsPTCustomInbox Delegation" 
+        	alias="2E7C1069-4614-C6EC-E370-E188479D639F.delegation.rule.editing.context" 
+        	ruleType="delegation"
+            taskDefinitionURI="2E7C1069-4614-C6EC-E370-E188479D639F.definition" 
+            rulesStorageFolder="2E7C1069-4614-C6EC-E370-E188479D639F.delegation.rules.storage"/>
+
+    </CONTEXT>
+
+    <!-- include task rules file -->
+	<include include="/WEB-INF/tasks/2E7C1069-4614-C6EC-E370-E188479D639F/taskRules.xml"/>
+
+	<!-- Publish Task pages -->
+	<CONTEXT alias="webm.apps.workflow">
+		<folder name="StepsPTCustomInbox" description="" alias="2E7C1069-4614-C6EC-E370-E188479D639F.task.app" isTaskFolder="true"/>
+    </CONTEXT>
+
+	<CONTEXT alias="2E7C1069-4614-C6EC-E370-E188479D639F.task.app">
+	    <!-- Setup Rule Admins -->
+        <folder name="Manage Assignments" alias="2E7C1069-4614-C6EC-E370-E188479D639F.distribution.rules.admin.page">
+          <page>
+            <row>
+              <column>
+          	    <wm_ruleadmin name="Manage Assignments"
+	  		  	    alias="2E7C1069-4614-C6EC-E370-E188479D639F.distribution.rules.admin"
+              		ruleFolderURI="2E7C1069-4614-C6EC-E370-E188479D639F.routing.rules.storage"
+                    ruleTextResourceBundle="com.webmethods.portal.portlet.wm_ruleadmin.resources.RuleadminResources"
+                    viewRulesTextKey="text.taskrule.viewrules"
+                    evalOrderTextKey="text.taskrule.evalorder"
+                    addRuleTextKey="text.taskrule.addrule"
+                    modifyRuleTextKey="text.taskrule.modifyrule"
+                    cloneRuleTextKey="text.taskrule.clonerule"
+                    ruleEditingContextURI="2E7C1069-4614-C6EC-E370-E188479D639F.distrib.rule.editing.context">
+                </wm_ruleadmin>
+            	<wm_task_search___returnurlbutton name="Return Button" alias="2E7C1069-4614-C6EC-E370-E188479D639F.distribution.rules.return">
+                  <layout name="titlebar" value="false"/> 
+                  <layout name="border" value="false"/>            			
+            	</wm_task_search___returnurlbutton>
+              </column>
+            </row>
+            <hobos/>
+          </page>
+        </folder>
+        <folder name="Manage Filters" alias="2E7C1069-4614-C6EC-E370-E188479D639F.distribution.filter.rules.admin.page">
+          <page>
+            <row>
+              <column>
+          		<wm_ruleadmin name="Manage Filters"
+					alias="2E7C1069-4614-C6EC-E370-E188479D639F.distribution.filter.rules.admin"
+		            ruleFolderURI="2E7C1069-4614-C6EC-E370-E188479D639F.filter.rules.storage"
+        		    ruleTextResourceBundle="com.webmethods.portal.portlet.wm_ruleadmin.resources.RuleadminResources"
+		            viewRulesTextKey="text.taskrule.viewrules"
+		            evalOrderTextKey="text.taskrule.evalorder"
+		            addRuleTextKey="text.taskrule.addrule"
+		            modifyRuleTextKey="text.taskrule.modifyrule"
+		            cloneRuleTextKey="text.taskrule.clonerule"
+		            ruleEditingContextURI="2E7C1069-4614-C6EC-E370-E188479D639F.distrib.filter.rule.editing.context">
+        		</wm_ruleadmin>        
+            	<wm_task_search___returnurlbutton name="Return Button" alias="2E7C1069-4614-C6EC-E370-E188479D639F.distribution.filter.rules.return">
+                  <layout name="titlebar" value="false"/> 
+                  <layout name="border" value="false"/>            			
+            	</wm_task_search___returnurlbutton>
+              </column>
+            </row>
+            <hobos/>
+          </page>
+        </folder>
+        <folder name="Manage Change Rules" alias="2E7C1069-4614-C6EC-E370-E188479D639F.trigger.rules.admin.page">
+          <page>
+            <row>
+              <column>
+		        <wm_ruleadmin name="Manage Change Rules"
+					alias="2E7C1069-4614-C6EC-E370-E188479D639F.trigger.rules.admin"
+		            ruleFolderURI="2E7C1069-4614-C6EC-E370-E188479D639F.change.rules.storage"
+		            ruleTextResourceBundle="com.webmethods.portal.portlet.wm_ruleadmin.resources.RuleadminResources"
+		            viewRulesTextKey="text.taskrule.viewrules"
+		            evalOrderTextKey="text.taskrule.evalorder"
+		            addRuleTextKey="text.taskrule.addrule"
+		            modifyRuleTextKey="text.taskrule.modifyrule"
+		            cloneRuleTextKey="text.taskrule.clonerule"
+		            ruleEditingContextURI="2E7C1069-4614-C6EC-E370-E188479D639F.trigger.rule.editing.context">
+		        </wm_ruleadmin>
+            	<wm_task_search___returnurlbutton name="Return Button" alias="2E7C1069-4614-C6EC-E370-E188479D639F.trigger.rules.return">
+                  <layout name="titlebar" value="false"/> 
+                  <layout name="border" value="false"/>            			
+            	</wm_task_search___returnurlbutton>
+              </column>
+            </row>
+            <hobos/>
+          </page>
+        </folder>
+        <folder name="Manage Schedules" alias="2E7C1069-4614-C6EC-E370-E188479D639F.schedule.rules.admin.page">
+          <page>
+            <row>
+              <column>
+		        <wm_ruleadmin name="Manage Schedules"
+					alias="2E7C1069-4614-C6EC-E370-E188479D639F.schedule.rules.admin"
+		            ruleFolderURI="2E7C1069-4614-C6EC-E370-E188479D639F.schedule.rules.storage"
+		            ruleTextResourceBundle="com.webmethods.portal.portlet.wm_ruleadmin.resources.RuleadminResources"
+		            viewRulesTextKey="text.taskrule.viewrules"
+		            evalOrderTextKey="text.taskrule.evalorder"
+		            addRuleTextKey="text.taskrule.addrule"
+		            modifyRuleTextKey="text.taskrule.modifyrule"
+		            cloneRuleTextKey="text.taskrule.clonerule"
+		            ruleEditingContextURI="2E7C1069-4614-C6EC-E370-E188479D639F.schedule.rule.editing.context">
+		        </wm_ruleadmin>
+            	<wm_task_search___returnurlbutton name="Return Button" alias="2E7C1069-4614-C6EC-E370-E188479D639F.schedule.rules.return">
+                  <layout name="titlebar" value="false"/> 
+                  <layout name="border" value="false"/>            			
+            	</wm_task_search___returnurlbutton>
+              </column>
+            </row>
+            <hobos/>
+          </page>
+        </folder>
+        <wm_ruleadmin name="Manage Delegations" 
+			alias="2E7C1069-4614-C6EC-E370-E188479D639F.delegation.rules.admin"
+            ruleFolderURI="2E7C1069-4614-C6EC-E370-E188479D639F.delegation.rules.storage"
+            ruleTextResourceBundle="com.webmethods.portal.portlet.wm_ruleadmin.resources.RuleadminResources"
+            viewRulesTextKey="text.taskrule.viewrules"
+            evalOrderTextKey="text.taskrule.evalorder"
+            addRuleTextKey="text.taskrule.addrule"
+            modifyRuleTextKey="text.taskrule.modifyrule"
+            cloneRuleTextKey="text.taskrule.clonerule"
+            ruleEditingContextURI="2E7C1069-4614-C6EC-E370-E188479D639F.delegation.rule.editing.context">
+        </wm_ruleadmin>
+    </CONTEXT>
+
+	<!-- Start Task -->
+	<include include="/WEB-INF/tasks/2E7C1069-4614-C6EC-E370-E188479D639F/taskStart.xml"/>
+	
+	<!-- Custom Task Details -->
+	<include include="/WEB-INF/tasks/2E7C1069-4614-C6EC-E370-E188479D639F/taskDetails.xml"/>
+	
+	<!-- Custom Inbox Page -->
+	<include include="/WEB-INF/tasks/2E7C1069-4614-C6EC-E370-E188479D639F/taskInbox.xml"/>
+	
+</CONFIG>

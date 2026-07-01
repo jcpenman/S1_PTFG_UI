@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.CaseworkerNote.WSD:updateCaseWorkerNote_WSD" name="updateCaseWorkerNote_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.caseworkernote.wsd.updatecaseworkernote_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/caseworkernote/wsd/updatecaseworkernote_wsd/updateCaseWorkerNote_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.CaseworkerNote.WSD:updateCaseWorkerNote_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.caseworkernote.wsd.updatecaseworkernote_wsd.IupdateCaseWorkerNote_WSD_PortType">
+<wsclient managedBean="UpdateCWNote" operation="updateCWNote"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.CaseworkerNote.WSD:insertCaseWorkerNote_WSD" name="insertCaseWorkerNote_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.caseworkernote.wsd.insertcaseworkernote_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/caseworkernote/wsd/insertcaseworkernote_wsd/insertCaseWorkerNote_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.CaseworkerNote.WSD:insertCaseWorkerNote_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.caseworkernote.wsd.insertcaseworkernote_wsd.IinsertCaseWorkerNote_WSD_PortType">
+<wsclient managedBean="InsertCWNote" operation="insertCWNote"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.CaseworkerNote.WSD:IdDescriptionForNoteType_WSD" name="IdDescriptionForNoteType_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.caseworkernote.wsd.iddescriptionfornotetype_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/caseworkernote/wsd/iddescriptionfornotetype_wsd/IdDescriptionForNoteType_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.CaseworkerNote.WSD:IdDescriptionForNoteType_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.caseworkernote.wsd.iddescriptionfornotetype_wsd.IdDescriptionForNoteType_WSD_PortType">
+<wsclient managedBean="IdDescriptionForNoteType" operation="IdDescriptionForNoteType"/>
+</wsproxy>
+</webservice>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.CaseworkerNote.WSD:getCaseWorkerNotes_WSD" name="getCaseWorkerNotes_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.caseworkernote.wsd.getcaseworkernotes_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/caseworkernote/wsd/getcaseworkernotes_wsd/getCaseWorkerNotes_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.CaseworkerNote.WSD:getCaseWorkerNotes_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.caseworkernote.wsd.getcaseworkernotes_wsd.IgetCaseWorkerNotes_WSD_PortType">
+<wsclient managedBean="GetCWNote" operation="getCWNote"/>
+</wsproxy>
+</webservice>
+</wsclients>

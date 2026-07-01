@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<wm_xt_skin
+	name='StepsSkin'
+	cssPreview='color:#0d5b7e;background-color:#bbd9f2;'
+	alias='skin.StepsSkin'
+	description='Steps Skin'
+	clientsideResourcePath='/ui/skins/StepsSkin/'
+	version='1.0'
+	serversideResourcePath='/ui/skins/StepsSkin/'
+></wm_xt_skin>

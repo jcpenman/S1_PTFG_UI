@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<wm-portlet-app version="1.0">
+	<wm-portlet>
+		<portlet-name>RequestLock</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>EditMode</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>session</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+			<preference>
+				<name>ExecuteLock</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+			<preference>
+				<name>SuppressMessages</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+
+
+
+			<preference>
+				<name>ReferenceID</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>ReferenceIDType</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>ShowDebug</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>RequestLockOnLoad</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+			<preference>
+				<name>TaskViewAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>Context</name>
+				<display-name>Portlet Context</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>EditModeRequested</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+			<preference>
+				<name>NavigationPortletAlias</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference></portlet-preferences>
+	</wm-portlet>
+	<wm-portlet>
+		<portlet-name>EditRequest</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>CanRequestEdit</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+			<preference>
+				<name>EditModeRequested</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>session</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+			<preference>
+				<name>ShowDebug</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+
+
+	<wm-portlet>
+		<portlet-name>EditRequestWithAdHocQA</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>EditModeRequested</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>session</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+			<preference>
+				<name>CanRequestEdit</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+			<preference>
+				<name>ShowDebug</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>ReferenceID</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>session</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>AdHocQAType</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+
+	<wm-portlet>
+		<portlet-name>BooleanSetter</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>True</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>False</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+		</portlet-preferences>
+	</wm-portlet>
+
+
+
+
+
+	<wm-portlet>
+		<portlet-name>DelayedLogout</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>true</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference></portlet-preferences></wm-portlet>
+	<wm-portlet>
+		<portlet-name>DropLock</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>IntegrationServerURL</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>ReferenceID</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>ShowDebug</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+			<preference>
+				<name>DropLockOnUnload</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference>
+			<preference>
+				<name>ExecuteDropLock</name>
+				<display-name></display-name>
+				<description></description>
+				<scope>user</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>Boolean</type>
+			</preference></portlet-preferences></wm-portlet>
+	<wm-portlet>
+		<portlet-name>ReferenceTypeSetter</portlet-name>
+		<portlet-preferences>
+			<preference>
+				<name>Provider</name>
+				<display-name>ProviderReferenceType</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference>
+			<preference>
+				<name>Learner</name>
+				<display-name>LearnerReferenceType</display-name>
+				<description></description>
+				<scope>content</scope>
+				<property-editor type="text"></property-editor>
+				<hidden>false</hidden>
+				<required>false</required>
+				<type>String</type>
+			</preference></portlet-preferences></wm-portlet></wm-portlet-app>
+

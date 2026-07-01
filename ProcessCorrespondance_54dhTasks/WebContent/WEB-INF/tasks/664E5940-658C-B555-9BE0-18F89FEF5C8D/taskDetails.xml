@@ -1,0 +1,17 @@
+<CONFIG>
+	<CONTEXT alias="664E5940-658C-B555-9BE0-18F89FEF5C8D.task.app">
+		<folder name="Details" description="Provider Correspondence Details" alias="664E5940-658C-B555-9BE0-18F89FEF5C8D.task.app.details.page" isTaskFolder="false">
+            <page>
+            	<row>
+            		<column>
+            			<wm_task_search___taskviews name="Task View" alias="664E5940-658C-B555-9BE0-18F89FEF5C8D.task.app.details.portlet">
+                            <layout name="titlebar" value="false"/>
+                            <layout name="border" value="false"/>            			
+            			</wm_task_search___taskviews> 
+                    </column>
+                </row>
+                <hobos/>
+            </page>
+        </folder>
+    </CONTEXT>
+</CONFIG>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerShells/WSD/unattachedFiles_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="unattachedFiles_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerShells/WSD/unattachedFiles_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerShells/WSD/unattachedFiles_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerShells/WSD/unattachedFiles_WSD">
+          
+          <xsd:complexType name="unattachedFiles">
+            <xsd:sequence>
+              <xsd:element name="directory" nillable="true" type="xsd:string"/>
+              <xsd:element name="studentid" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="unattachedFilesResponse">
+            <xsd:sequence>
+              <xsd:element name="myFiles" nillable="true" type="tns:ArrayOfmyFiles"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="myFiles">
+            <xsd:sequence>
+              <xsd:element name="name" nillable="true" type="xsd:string"/>
+              <xsd:element name="created" nillable="true" type="xsd:string"/>
+              <xsd:element name="fullName" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfmyFiles">
+<xsd:sequence>
+			<xsd:element name="ArrayOfmyFilesItem" type="tns:myFiles" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="unattachedFiles" type="tns:unattachedFiles"/>
+			<xsd:element name="unattachedFilesResponse" type="tns:unattachedFilesResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="unattachedFiles_WSD_PortType_unattachedFilesResponse">
+    <wsdl:part name="parameters" element="tns:unattachedFilesResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="unattachedFiles_WSD_PortType_unattachedFiles">
+    <wsdl:part name="parameters" element="tns:unattachedFiles">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="unattachedFiles_WSD_PortType">
+    <wsdl:operation name="unattachedFiles">
+      <wsdl:input message="tns:unattachedFiles_WSD_PortType_unattachedFiles">
+    </wsdl:input>
+      <wsdl:output message="tns:unattachedFiles_WSD_PortType_unattachedFilesResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_LearnerShells_WSD_unattachedFiles_WSD_Binder" type="tns:unattachedFiles_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="unattachedFiles">
+      <soap:operation soapAction="STEPS_PT_UI_LearnerShells_WSD_unattachedFiles_WSD_Binder_unattachedFiles" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="unattachedFiles_WSD">
+    <wsdl:port name="STEPS_PT_UI_LearnerShells_WSD_unattachedFiles_WSD_Port" binding="tns:STEPS_PT_UI_LearnerShells_WSD_unattachedFiles_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.LearnerShells.WSD:unattachedFiles_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

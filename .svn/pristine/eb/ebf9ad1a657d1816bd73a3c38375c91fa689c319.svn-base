@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='StepsPTCustomInboxViewDefaultviewView' />
+  <property name='preferencesBean' value='StepsPTCustomInboxView' />
+  <design-time-attribute name='portlet' value='StepsPTCustomInboxView' />
+  <design-time-attribute name='taskTypeID' value='2E7C1069-4614-C6EC-E370-E188479D639F' />
+  <design-time-attribute name='taskPortletType' value='taskView' />
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='taskViewForm' />
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+      <property name='id' value='taskDataSubGroup' />
+      <property name='label' value='Task Data: TODO: add your task data fields here' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='for' value=':taskViewForm:optionalPanel' />
+      <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;toggle.task.info&quot;]}' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.HideablePanel' renderer-type='com.webmethods.caf.faces.panel.HideablePanel'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='id' value='optionalPanel' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+        <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.panel.label&quot;]}' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.name.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.taskInfo.name}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.desc.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.taskInfo.description}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.created.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.taskInfo.createdDate}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='escape' value='false' />
+            <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.createdby.label&quot;]}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.taskInfo.createdBy}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.lastmod.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.taskInfo.lastModifiedDate}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='escape' value='false' />
+            <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.lastmodby.label&quot;]}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.taskInfo.lastModifiedBy}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.expires.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.taskInfo.expireDate}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.status.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.taskInfo.status}' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.PropertySubmit' renderer-type='com.webmethods.caf.faces.panel.PropertySubmit'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{StepsPTCustomInboxViewDefaultviewView.submitTask}' />
+          <property name='disabled' value='#{not StepsPTCustomInboxViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='rendered' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.autoAccept || StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.submit&quot;]}' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+          <property name='action' value='#{StepsPTCustomInboxViewDefaultviewView.cancelView}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.return&quot;]}' />
+        </control>
+      </facet>
+      <facet name='previous'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.acceptTask}' />
+          <property name='disabled' value='#{not StepsPTCustomInboxViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='rendered' value='#{!StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.autoAccept &amp;&amp; !StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.accept&quot;]}' />
+        </control>
+      </facet>
+      <facet name='next'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.unacceptTask}' />
+          <property name='disabled' value='#{not StepsPTCustomInboxViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='rendered' value='#{!StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.autoAccept &amp;&amp; StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.release&quot;]}' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{StepsPTCustomInboxViewDefaultviewView.completeTask}' />
+        <property name='disabled' value='#{not StepsPTCustomInboxViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+        <property name='rendered' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.autoAccept || StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.taskInfo.currentUserAccepted}' />
+        <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.complete&quot;]}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+        <property name='disabled' value='#{not StepsPTCustomInboxViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+        <property name='for' value=':assignToForm:assignedPrincipalPicker' />
+        <property name='id' value='toggleAssignedPrincipalPicker' />
+        <property name='rendered' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.adhocRouting}' />
+        <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;toggle.action.assignto&quot;]}' />
+        <property name='way' value='show' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='globalOnly' value='true' />
+    </control>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='assignToForm' />
+    <property name='rendered' value='#{StepsPTCustomInboxViewDefaultviewView.stepsPTCustomInbox.adhocRouting}' />
+    <control component-type='com.webmethods.caf.faces.panel.PrincipalPickerModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='applyButtonAction' value='#{StepsPTCustomInboxViewDefaultviewView.assignToPrincipals}' />
+      <property name='groupSearchAllowed' value='false' />
+      <property name='id' value='assignedPrincipalPicker' />
+      <property name='lazy' value='' />
+      <property name='progressDelay' value='' />
+      <property name='refreshOnShow' value='' />
+      <property name='suppressInputs' value='' />
+      <property name='targetValue' value='#{StepsPTCustomInboxViewDefaultviewView.principalList}' />
+      <property name='twoPass' value='' />
+    </control>
+  </control>
+</view>

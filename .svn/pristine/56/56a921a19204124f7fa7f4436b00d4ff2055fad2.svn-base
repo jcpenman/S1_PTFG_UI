@@ -1,0 +1,221 @@
+
+<!-- Task definition file -->
+<CONFIG taskId="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0" displayName="Provider Correspondence QA" clientBeanName="ProviderCorrespondenceQA" ruleContextBeanName="ProviderCorrespondenceQARuleContext">
+
+
+    <!-- Setup rules storage -->
+    <CONTEXT alias="task.rules.storage">
+        <folder name="Provider Correspondence QA Rules" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.rules.storage">
+            <folder name="Assignment" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.routing.rules.storage"/>
+            <folder name="Filters" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.filter.rules.storage"/>
+            <folder name="Change Rules" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.change.rules.storage"/>
+            <folder name="Schedule" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.schedule.rules.storage"/>
+            <folder name="Delegation" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.delegation.rules.storage"/>
+            <folder name="Rule Editing Context Storage" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.context.storage"/>
+        </folder>
+    </CONTEXT>
+    
+    <!-- saved search storage -->
+    <CONTEXT alias="folder.search.saved">
+    	<folder name="Provider Correspondence QA Saved Searches" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.saved.search.storage">
+    		<folder name="Global Searches" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.saved.search.global.storage"/>
+    	</folder>
+    </CONTEXT>
+
+	<!-- subscription storage -->
+	<CONTEXT alias="task.subscriptions.storage">
+		<Mode type="sync">
+	        <folder name="Provider Correspondence QA Subscriptions" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.subscriptions.storage">
+			</folder>
+		</Mode>    
+    </CONTEXT>
+
+    <!-- setup test task application -->
+    <CONTEXT alias="task.definition.storage">
+        <wm_xt_task_definition 
+        	name="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0"
+        	description="Provider Correspondence QA" 
+        	alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0,0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.definition" 
+        	audit_options="65535" 
+        	task_data_impl_class="com.webmethods.caf.taskclient.ProviderCorrespondenceQA$TaskData"
+            isEnabled="true" 
+            distr_rules_folder_uri="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.routing.rules.storage" 
+            distr_filter_folder_uri="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.filter.rules.storage" 
+            trigger_rules_folder_uri="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.change.rules.storage" 
+            schedule_rules_folder_uri="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.schedule.rules.storage"
+            delegation_rules_folder_uri="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.delegation.rules.storage" 
+            task_client_name="ProviderCorrespondenceQA"
+            subscriptions_folder="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.subscriptions.storage"
+			task_app_name="processcorrespondance_54dhtasks"
+			task_type_id="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0"
+         view_task_portlet_uri="/portlet/ProcessCorrespondance_54dhTasks___providercorrespondenceqaview" queue_task_portlet_uri="/portlet/processcorrespondance_54dhtasks___providercorrespondenceqataskstart"/>
+    </CONTEXT>
+
+    <!-- Setup Rule editing contexts -->
+    <CONTEXT alias="folder.rule.contexts">
+        <wm_task_rule_editing_context 
+        	name="Provider Correspondence QA Assignment" 
+        	alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.distrib.rule.editing.context" 
+        	ruleType="distribution"
+            taskDefinitionURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.definition" 
+            rulesStorageFolder="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.routing.rules.storage"/>
+            
+        <wm_task_rule_editing_context 
+        	name="Provider Correspondence QA Filters" 
+        	alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.distrib.filter.rule.editing.context" 
+        	ruleType="distribution.filter"
+            taskDefinitionURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.definition" 
+            rulesStorageFolder="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.filter.rules.storage"/>
+
+        <wm_task_rule_editing_context 
+        	name="Provider Correspondence QA Change Rules" 
+        	alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.trigger.rule.editing.context" 
+        	ruleType="trigger"
+            taskDefinitionURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.definition" 
+            rulesStorageFolder="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.change.rules.storage"/>
+        
+        <wm_task_rule_editing_context 
+        	name="Provider Correspondence QA Schedule" 
+        	alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.schedule.rule.editing.context" 
+        	ruleType="schedule"
+            taskDefinitionURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.definition" 
+            rulesStorageFolder="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.schedule.rules.storage"/>
+
+        <wm_task_rule_editing_context 
+        	name="Provider Correspondence QA Delegation" 
+        	alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.delegation.rule.editing.context" 
+        	ruleType="delegation"
+            taskDefinitionURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.definition" 
+            rulesStorageFolder="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.delegation.rules.storage"/>
+
+    </CONTEXT>
+
+    <!-- include task rules file -->
+	<include include="/WEB-INF/tasks/0ACD325B-E1ED-A864-FA67-E87BFFD60BF0/taskRules.xml"/>
+
+	<!-- Publish Task pages -->
+	<CONTEXT alias="webm.apps.workflow">
+		<folder name="Provider Correspondence QA" description="" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.task.app" isTaskFolder="true"/>
+    </CONTEXT>
+
+	<CONTEXT alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.task.app">
+	    <!-- Setup Rule Admins -->
+        <folder name="Manage Assignments" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.distribution.rules.admin.page">
+          <page>
+            <row>
+              <column>
+          	    <wm_ruleadmin name="Manage Assignments"
+	  		  	    alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.distribution.rules.admin"
+              		ruleFolderURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.routing.rules.storage"
+                    ruleTextResourceBundle="com.webmethods.portal.portlet.wm_ruleadmin.resources.RuleadminResources"
+                    viewRulesTextKey="text.taskrule.viewrules"
+                    evalOrderTextKey="text.taskrule.evalorder"
+                    addRuleTextKey="text.taskrule.addrule"
+                    modifyRuleTextKey="text.taskrule.modifyrule"
+                    cloneRuleTextKey="text.taskrule.clonerule"
+                    ruleEditingContextURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.distrib.rule.editing.context">
+                </wm_ruleadmin>
+            	<wm_task_search___returnurlbutton name="Return Button" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.distribution.rules.return">
+                  <layout name="titlebar" value="false"/> 
+                  <layout name="border" value="false"/>            			
+            	</wm_task_search___returnurlbutton>
+              </column>
+            </row>
+            <hobos/>
+          </page>
+        </folder>
+        <folder name="Manage Filters" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.distribution.filter.rules.admin.page">
+          <page>
+            <row>
+              <column>
+          		<wm_ruleadmin name="Manage Filters"
+					alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.distribution.filter.rules.admin"
+		            ruleFolderURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.filter.rules.storage"
+        		    ruleTextResourceBundle="com.webmethods.portal.portlet.wm_ruleadmin.resources.RuleadminResources"
+		            viewRulesTextKey="text.taskrule.viewrules"
+		            evalOrderTextKey="text.taskrule.evalorder"
+		            addRuleTextKey="text.taskrule.addrule"
+		            modifyRuleTextKey="text.taskrule.modifyrule"
+		            cloneRuleTextKey="text.taskrule.clonerule"
+		            ruleEditingContextURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.distrib.filter.rule.editing.context">
+        		</wm_ruleadmin>        
+            	<wm_task_search___returnurlbutton name="Return Button" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.distribution.filter.rules.return">
+                  <layout name="titlebar" value="false"/> 
+                  <layout name="border" value="false"/>            			
+            	</wm_task_search___returnurlbutton>
+              </column>
+            </row>
+            <hobos/>
+          </page>
+        </folder>
+        <folder name="Manage Change Rules" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.trigger.rules.admin.page">
+          <page>
+            <row>
+              <column>
+		        <wm_ruleadmin name="Manage Change Rules"
+					alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.trigger.rules.admin"
+		            ruleFolderURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.change.rules.storage"
+		            ruleTextResourceBundle="com.webmethods.portal.portlet.wm_ruleadmin.resources.RuleadminResources"
+		            viewRulesTextKey="text.taskrule.viewrules"
+		            evalOrderTextKey="text.taskrule.evalorder"
+		            addRuleTextKey="text.taskrule.addrule"
+		            modifyRuleTextKey="text.taskrule.modifyrule"
+		            cloneRuleTextKey="text.taskrule.clonerule"
+		            ruleEditingContextURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.trigger.rule.editing.context">
+		        </wm_ruleadmin>
+            	<wm_task_search___returnurlbutton name="Return Button" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.trigger.rules.return">
+                  <layout name="titlebar" value="false"/> 
+                  <layout name="border" value="false"/>            			
+            	</wm_task_search___returnurlbutton>
+              </column>
+            </row>
+            <hobos/>
+          </page>
+        </folder>
+        <folder name="Manage Schedules" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.schedule.rules.admin.page">
+          <page>
+            <row>
+              <column>
+		        <wm_ruleadmin name="Manage Schedules"
+					alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.schedule.rules.admin"
+		            ruleFolderURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.schedule.rules.storage"
+		            ruleTextResourceBundle="com.webmethods.portal.portlet.wm_ruleadmin.resources.RuleadminResources"
+		            viewRulesTextKey="text.taskrule.viewrules"
+		            evalOrderTextKey="text.taskrule.evalorder"
+		            addRuleTextKey="text.taskrule.addrule"
+		            modifyRuleTextKey="text.taskrule.modifyrule"
+		            cloneRuleTextKey="text.taskrule.clonerule"
+		            ruleEditingContextURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.schedule.rule.editing.context">
+		        </wm_ruleadmin>
+            	<wm_task_search___returnurlbutton name="Return Button" alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.schedule.rules.return">
+                  <layout name="titlebar" value="false"/> 
+                  <layout name="border" value="false"/>            			
+            	</wm_task_search___returnurlbutton>
+              </column>
+            </row>
+            <hobos/>
+          </page>
+        </folder>
+        <wm_ruleadmin name="Manage Delegations" 
+			alias="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.delegation.rules.admin"
+            ruleFolderURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.delegation.rules.storage"
+            ruleTextResourceBundle="com.webmethods.portal.portlet.wm_ruleadmin.resources.RuleadminResources"
+            viewRulesTextKey="text.taskrule.viewrules"
+            evalOrderTextKey="text.taskrule.evalorder"
+            addRuleTextKey="text.taskrule.addrule"
+            modifyRuleTextKey="text.taskrule.modifyrule"
+            cloneRuleTextKey="text.taskrule.clonerule"
+            ruleEditingContextURI="0ACD325B-E1ED-A864-FA67-E87BFFD60BF0.delegation.rule.editing.context">
+        </wm_ruleadmin>
+    </CONTEXT>
+
+	<!-- Start Task -->
+	<include include="/WEB-INF/tasks/0ACD325B-E1ED-A864-FA67-E87BFFD60BF0/taskStart.xml"/>
+	
+	<!-- Custom Task Details -->
+	<include include="/WEB-INF/tasks/0ACD325B-E1ED-A864-FA67-E87BFFD60BF0/taskDetails.xml"/>
+	
+	<!-- Custom Inbox Page -->
+	<include include="/WEB-INF/tasks/0ACD325B-E1ED-A864-FA67-E87BFFD60BF0/taskInbox.xml"/>
+	
+</CONFIG>

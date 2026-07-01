@@ -1,0 +1,17 @@
+<CONFIG>
+	<CONTEXT alias="41980F48-93E7-8E9B-AF58-3781AC402679.task.app">
+		<folder name="Details" description="Learner Application Details" alias="41980F48-93E7-8E9B-AF58-3781AC402679.task.app.details.page" isTaskFolder="false">
+            <page>
+            	<row>
+            		<column>
+            			<wm_task_search___taskviews name="Task View" alias="41980F48-93E7-8E9B-AF58-3781AC402679.task.app.details.portlet">
+                            <layout name="titlebar" value="false"/>
+                            <layout name="border" value="false"/>            			
+            			</wm_task_search___taskviews> 
+                    </column>
+                </row>
+                <hobos/>
+            </page>
+        </folder>
+    </CONTEXT>
+</CONFIG>

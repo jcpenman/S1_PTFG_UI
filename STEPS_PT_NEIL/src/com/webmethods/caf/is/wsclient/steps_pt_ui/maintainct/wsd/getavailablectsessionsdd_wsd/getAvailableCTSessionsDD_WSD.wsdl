@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getAvailableCTSessionsDD_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/MaintainCT/WSD/getAvailableCTSessionsDD_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/MaintainCT/WSD/getAvailableCTSessionsDD_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/MaintainCT/WSD/getAvailableCTSessionsDD_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/MaintainCT/WSD/getAvailableCTSessionsDD_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+          
+          <xsd:complexType name="getAvailableCTSessionsDD">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getAvailableCTSessionsDDResponse">
+            <xsd:sequence>
+              <xsd:element name="session_codes" nillable="true" type="tns:ArrayOfstring"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfstring"><xsd:sequence>
+			<xsd:element name="ArrayOfstringItem" type="xsd:string" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getAvailableCTSessionsDD" type="tns:getAvailableCTSessionsDD"/>
+			<xsd:element name="getAvailableCTSessionsDDResponse" type="tns:getAvailableCTSessionsDDResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getAvailableCTSessionsDD_WSD_PortType_getAvailableCTSessionsDD">
+    <wsdl:part name="parameters" element="tns:getAvailableCTSessionsDD">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getAvailableCTSessionsDD_WSD_PortType_getAvailableCTSessionsDDResponse">
+    <wsdl:part name="parameters" element="tns:getAvailableCTSessionsDDResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getAvailableCTSessionsDD_WSD_PortType">
+    <wsdl:operation name="getAvailableCTSessionsDD">
+      <wsdl:input message="tns:getAvailableCTSessionsDD_WSD_PortType_getAvailableCTSessionsDD">
+    </wsdl:input>
+      <wsdl:output message="tns:getAvailableCTSessionsDD_WSD_PortType_getAvailableCTSessionsDDResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_MaintainCT_WSD_getAvailableCTSessionsDD_WSD_Binder" type="tns:getAvailableCTSessionsDD_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getAvailableCTSessionsDD">
+      <soap:operation soapAction="STEPS_PT_UI_MaintainCT_WSD_getAvailableCTSessionsDD_WSD_Binder_getAvailableCTSessionsDD" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getAvailableCTSessionsDD_WSD">
+    <wsdl:port name="STEPS_PT_UI_MaintainCT_WSD_getAvailableCTSessionsDD_WSD_Port" binding="tns:STEPS_PT_UI_MaintainCT_WSD_getAvailableCTSessionsDD_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.MaintainCT.WSD:getAvailableCTSessionsDD_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

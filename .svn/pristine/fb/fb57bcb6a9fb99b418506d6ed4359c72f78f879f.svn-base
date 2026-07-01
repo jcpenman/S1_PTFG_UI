@@ -1,0 +1,50 @@
+#saas_Steps_error_dialog-mask {background-color: #FFFFFF; position:absolute; top:0px; left:0px; height:1200px; width:1920px}
+
+#saas_Steps_error_dialog {position:absolute; width:500px; padding:0px; z-index:1200; background:#fff; border:1px solid #CCCCCC}
+/* removed height to retain border - height:340px; */
+#saas_Steps_error_dialog-header {display:block; position:relative; width:500px; height:50px}
+#saas_Steps_error_dialog-title {float:left}
+
+
+#saas_Steps_error_dialog-subtitle {display:block; height:30px; position: relative; left:10px; padding-left:30px; padding-top:10px; padding-right:30px; padding-bottom:10px; font-family: arial; font-size:18px;  font-weight: bold}
+
+#saas_Steps_error_dialog-content-bg {display:block; position: relative; height:200px; width:480px}
+
+/*
+	Removed padding to prevent error message overflowing
+	#saas_Steps_error_dialog-content {display:block; position: relative; left:10px; height:205px; padding-left:30px; padding-right:30px; width:480px; font-size:14px; font-family: arial; font-weight: bold; overflow: auto }
+*/
+#saas_Steps_error_dialog-content {display:block; position: relative; left:10px; height:200px; padding-right:30px; width:480px; font-size:14px; font-family: arial; font-weight: bold; overflow: auto }
+
+#saas_Steps_error_dialog-bg-bottom {display:block; position: relative; height:35px; width:500px}
+#saas_Steps_error_dialog-close {float:right; height:40px; width:100px}
+
+
+.subtitle_saas_Steps {border-top:none; border-bottom:none}
+
+.errorbg_saas_Steps {background:#fff url(/wm_cafshared/ui/img/error_bg.jpg) bottom right no-repeat; border-top:none}
+.error_saas_Steps {border-top:none}
+.errorheader_saas_Steps {background:url(/wm_cafshared/ui/img/error_title.gif) no-repeat; color:#6f2c2c; border-bottom:none}
+
+.warningbg_saas_Steps {background:#fff url(/wm_cafshared/ui/img/warning_bg.jpg) bottom right no-repeat; border-top:none}
+.warning_saas_Steps {border-top:none}
+.warningheader_saas_Steps {background:url(/wm_cafshared/ui/img/warning_title.gif) no-repeat; color:#957c17; border-bottom:none}
+
+.successbg_saas_Steps {background:#fff url(/wm_cafshared/ui/img/success_bg.jpg) bottom right no-repeat; border-top:none}
+.success_saas_Steps {border-top:none}
+.successheader_saas_Steps {background:url(/wm_cafshared/ui/img/success_title.gif) repeat-x; color:#3c7f51; border-bottom:none}
+
+.promptbg_saas_Steps {background:#fff url(/wm_cafshared/ui/img/prompt_bg.jpg) bottom right no-repeat; border-top:none}
+.prompt_saas_Steps {border-top:none}
+.promptheader_saas_Steps {background:url(/wm_cafshared/ui/img/prompt_title.gif) repeat-x; color:#355468; border-bottom:none}
+
+
+.errorbgbottom_saas_Steps {background:#FFFFFF}
+
+.closebuttonmouseout_saas_Steps {background: url(/wm_cafshared/ui/img/close1.gif) no-repeat; background-position-x: 50%; background-position-y: 50%}
+.closebuttonmouseover_saas_Steps {background: url(/wm_cafshared/ui/img/close2.gif) no-repeat; background-position-x: 50%; background-position-y: 50%}
+
+
+
+
+				

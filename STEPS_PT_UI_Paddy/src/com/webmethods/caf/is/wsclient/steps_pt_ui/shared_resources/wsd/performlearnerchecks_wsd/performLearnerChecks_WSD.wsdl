@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Shared_Resources/WSD/performLearnerChecks_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="performLearnerChecks_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Shared_Resources/WSD/performLearnerChecks_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Shared_Resources/WSD/performLearnerChecks_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Shared_Resources/WSD/performLearnerChecks_WSD">
+          <xsd:complexType name="performLearnerChecks">
+            <xsd:sequence>
+              <xsd:element name="learner_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="learner_application_id" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="performLearnerChecksResponse">
+            <xsd:sequence>
+              <xsd:element name="isAgeValid" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="isResidencyValid" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="isCourseStartValid" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="isIncomeValid" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="isIncomeEvidenceValid" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="performLearnerChecks" type="tns:performLearnerChecks"/>
+			<xsd:element name="performLearnerChecksResponse" type="tns:performLearnerChecksResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="performLearnerChecks_WSD_PortType_performLearnerChecks">
+    <wsdl:part name="parameters" element="tns:performLearnerChecks">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="performLearnerChecks_WSD_PortType_performLearnerChecksResponse">
+    <wsdl:part name="parameters" element="tns:performLearnerChecksResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="performLearnerChecks_WSD_PortType">
+    <wsdl:operation name="performLearnerChecks">
+      <wsdl:input message="tns:performLearnerChecks_WSD_PortType_performLearnerChecks">
+    </wsdl:input>
+      <wsdl:output message="tns:performLearnerChecks_WSD_PortType_performLearnerChecksResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Shared_Resources_WSD_performLearnerChecks_WSD_Binder" type="tns:performLearnerChecks_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="performLearnerChecks">
+      <soap:operation soapAction="STEPS_PT_UI_Shared_Resources_WSD_performLearnerChecks_WSD_Binder_performLearnerChecks" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="performLearnerChecks_WSD">
+    <wsdl:port name="STEPS_PT_UI_Shared_Resources_WSD_performLearnerChecks_WSD_Port" binding="tns:STEPS_PT_UI_Shared_Resources_WSD_performLearnerChecks_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.Shared_Resources.WSD:performLearnerChecks_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

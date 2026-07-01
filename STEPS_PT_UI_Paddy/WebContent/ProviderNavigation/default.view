@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='ProviderNavigationDefaultviewView' />
+  <property name='preferencesBean' value='ProviderNavigation' />
+  <design-time-attribute name='portlet' value='ProviderNavigation' />
+  <design-time-attribute name='convertedFile' value='true' />
+  <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+    <property name='id' value='staticRow1' />
+    <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+      <property name='id' value='staticCell2' />
+      <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+        <property name='defaultFocus' value='_first' />
+        <property name='id' value='providerNavigationForm' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='id' value='propertyGroup' />
+          <property name='label' value='Errors' />
+          <property name='rendered' value='#{ProviderNavigationDefaultviewView.getProviderName.result.error_boolean==&apos;true&apos;}' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Get Provider Name Errors' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='#{ProviderNavigationDefaultviewView.getProviderName.result.error_text}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='id' value='propertyGroup1' />
+          <property name='label' value='#{ProviderNavigationDefaultviewView.getProviderName.result.provider_name_out}' />
+          <facet name='label'>
+            <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+              <property name='for' value='providerNavigationForm:debugPanel' />
+              <property name='id' value='oneWayToggleButton' />
+              <property name='rendered' value='#{ProviderNavigationDefaultviewView.providerNavigation.showDebug==&apos;true&apos;}' />
+              <property name='value' value='Show Debug Info' />
+            </control>
+          </facet>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='staticCell' />
+            <property name='style' value='margin-top:10px;&#13;&#10;margin-bottom:10px;' />
+            <property name='width' value='100%' />
+            <control component-type='javax.faces.HtmlCommandLink' renderer-type='com.webmethods.caf.faces.Link'>
+              <property name='action' value='#{ProviderNavigationDefaultviewView.navigateProviderDetails}' signature='java.lang.String action()' />
+              <property name='id' value='htmlCommandLink' />
+              <property name='value' value='Provider Details' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='staticCell1' />
+            <property name='rendered' value='#{!portletSecurityRoles[&quot;SPTEDMSR&quot;]}' />
+            <property name='style' value='margin-top:10px;&#13;&#10;margin-bottom:10px;' />
+            <property name='width' value='100%' />
+            <control component-type='javax.faces.HtmlCommandLink' renderer-type='com.webmethods.caf.faces.Link'>
+              <property name='action' value='#{ProviderNavigationDefaultviewView.navigateProviderPayment}' signature='java.lang.String action()' />
+              <property name='id' value='htmlCommandLink1' />
+              <property name='value' value='Provider Payment Information' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='staticCell2' />
+            <property name='style' value='margin-top:10px;&#13;&#10;margin-bottom:10px;' />
+            <property name='width' value='100%' />
+            <control component-type='javax.faces.HtmlCommandLink' renderer-type='com.webmethods.caf.faces.Link'>
+              <property name='action' value='#{ProviderNavigationDefaultviewView.navigateProviderEDM}' signature='java.lang.String action()' />
+              <property name='id' value='htmlCommandLink2' />
+              <property name='value' value='Provider EDM' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='staticCell5' />
+            <property name='rendered' value='#{!portletSecurityRoles[&quot;SPTEDMSR&quot;]}' />
+            <property name='style' value='margin-top:10px;&#13;&#10;margin-bottom:10px;' />
+            <property name='width' value='100%' />
+            <control component-type='javax.faces.HtmlCommandLink' renderer-type='com.webmethods.caf.faces.Link'>
+              <property name='action' value='#{ProviderNavigationDefaultviewView.navigateProviderDebt}' signature='java.lang.String action()' />
+              <property name='id' value='htmlCommandLink5' />
+              <property name='value' value='Provider Debt' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='staticCell3' />
+            <property name='style' value='margin-top:10px;&#13;&#10;margin-bottom:10px;' />
+            <property name='width' value='100%' />
+            <control component-type='javax.faces.HtmlCommandLink' renderer-type='com.webmethods.caf.faces.Link'>
+              <property name='action' value='#{ProviderNavigationDefaultviewView.navigateProviderNotes}' signature='java.lang.String action()' />
+              <property name='id' value='htmlCommandLink3' />
+              <property name='value' value='Provider Notes' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='staticCell4' />
+            <property name='style' value='margin-top:10px;&#13;&#10;margin-bottom:10px;' />
+            <property name='width' value='100%' />
+            <control component-type='javax.faces.HtmlCommandLink' renderer-type='com.webmethods.caf.faces.Link'>
+              <property name='action' value='#{ProviderNavigationDefaultviewView.navigateProviderAuditLog}' signature='java.lang.String action()' />
+              <property name='id' value='htmlCommandLink4' />
+              <property name='value' value='Provider Audit Log' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.HideablePanel' renderer-type='com.webmethods.caf.faces.panel.HideablePanel'>
+          <property name='id' value='debugPanel' />
+          <property name='visible' value='false' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Provider_id' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='#{ProviderNavigationDefaultviewView.providerNavigation.provider_id}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Portlet Provide' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='#{ProviderNavigationDefaultviewView.providerNavigation.portletProvide}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Edit Mode' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='#{ProviderNavigationDefaultviewView.providerNavigation.editMode}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Alias Provider Details' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='#{ProviderNavigationDefaultviewView.providerNavigation.aliasProviderDetails}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Alias Provider Payment' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='#{ProviderNavigationDefaultviewView.providerNavigation.aliasProviderPayment}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Alias Provider EDM' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='#{ProviderNavigationDefaultviewView.providerNavigation.aliasProviderEDM}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Alias Provider Notes' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='#{ProviderNavigationDefaultviewView.providerNavigation.aliasProviderNotes}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Alias Provider Audit Log' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='#{ProviderNavigationDefaultviewView.providerNavigation.aliasProviderAuditLog}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Alias Provider Debt' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='#{ProviderNavigationDefaultviewView.providerNavigation.aliasProviderDebt}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine' />
+            <property name='label' value='Show Debug' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='value' value='#{ProviderNavigationDefaultviewView.providerNavigation.showDebug}' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='redisplay' value='false' />
+  </control>
+</view>

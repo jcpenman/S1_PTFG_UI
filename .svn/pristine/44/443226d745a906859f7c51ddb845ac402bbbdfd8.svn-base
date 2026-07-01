@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/updateEDM_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="updateEDM_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/updateEDM_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/updateEDM_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/EDM/WSD/updateEDM_WSD">
+          <xsd:complexType name="updateEDM">
+            <xsd:sequence>
+              <xsd:element name="learner_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="object_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="session_year_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="document_type_code_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="updateEDMResponse">
+            <xsd:sequence>
+              <xsd:element name="genericInsUpdDelDocument" nillable="true" type="tns:genericInsUpdDelDoc"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="genericInsUpdDelDoc">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="row_count" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="updateEDM" type="tns:updateEDM"/>
+			<xsd:element name="updateEDMResponse" type="tns:updateEDMResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="updateEDM_WSD_PortType_updateEDM">
+    <wsdl:part name="parameters" element="tns:updateEDM">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="updateEDM_WSD_PortType_updateEDMResponse">
+    <wsdl:part name="parameters" element="tns:updateEDMResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="updateEDM_WSD_PortType">
+    <wsdl:operation name="updateEDM">
+      <wsdl:input message="tns:updateEDM_WSD_PortType_updateEDM">
+    </wsdl:input>
+      <wsdl:output message="tns:updateEDM_WSD_PortType_updateEDMResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_EDM_WSD_updateEDM_WSD_Binder" type="tns:updateEDM_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="updateEDM">
+      <soap:operation soapAction="STEPS_PT_UI_EDM_WSD_updateEDM_WSD_Binder_updateEDM" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="updateEDM_WSD">
+    <wsdl:port name="STEPS_PT_UI_EDM_WSD_updateEDM_WSD_Port" binding="tns:STEPS_PT_UI_EDM_WSD_updateEDM_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.EDM.WSD:updateEDM_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

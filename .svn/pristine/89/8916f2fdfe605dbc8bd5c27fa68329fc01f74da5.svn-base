@@ -1,0 +1,33 @@
+<CONFIG>
+	<CONTEXT alias="EC7D6645-E2B1-A107-CF16-49500844321D.task.app">
+		<folder name="Inbox" description="Learner Correspondence QA Inbox" alias="EC7D6645-E2B1-A107-CF16-49500844321D.task.app.inbox" isTaskFolder="true">
+			<Mode type="sync">
+	            <page>
+	            	<row>
+	            		<column>
+	            			
+	            			<processcorrespondance_54dhtasks___learnercorrespondenceqainboxbar 
+	                            name="Search For"
+	            				description="Search for Learner Correspondence QA"
+	                            alias="EC7D6645-E2B1-A107-CF16-49500844321D.task.app.inbox.bar">
+	                        </processcorrespondance_54dhtasks___learnercorrespondenceqainboxbar>
+	                        
+	                        
+	                        <processcorrespondance_54dhtasks___learnercorrespondenceqainboxresults
+	                            name="Task Results"
+	                            description="Learner Correspondence QA search results"
+	                            alias="EC7D6645-E2B1-A107-CF16-49500844321D.task.app.inbox.result"><relation
+	                            />
+								
+	                            <wiring name="queryString" portlet="EC7D6645-E2B1-A107-CF16-49500844321D.task.app.inbox.bar" property="lastSearchState"/>
+	                            
+	                        </processcorrespondance_54dhtasks___learnercorrespondenceqainboxresults>
+	                        
+	                    </column>
+	                </row>
+	                <hobos/>
+	            </page>
+	        </Mode>
+        </folder>
+    </CONTEXT>
+</CONFIG>

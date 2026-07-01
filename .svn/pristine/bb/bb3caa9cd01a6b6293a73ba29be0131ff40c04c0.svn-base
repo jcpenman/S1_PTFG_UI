@@ -1,0 +1,2075 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='ProviderrecorddataDefaultviewView' />
+  <property name='preferencesBean' value='Providerrecorddata' />
+  <design-time-attribute name='portlet' value='providerrecorddata' />
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='providerdetailsForm' />
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='errorhandling' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell197' />
+        <property name='width' value='90%' />
+        <control component-type='com.webmethods.caf.faces.output.IncludeStylesheet' renderer-type='com.webmethods.caf.faces.output.IncludeStylesheet'>
+          <property name='id' value='includeStylesheet' />
+          <property name='value' value='../../../../../../../../../../wm_cafshared/ui/css/dialog_box.css' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.output.IncludeScript' renderer-type='com.webmethods.caf.faces.output.IncludeScript'>
+          <property name='id' value='includeScript' />
+          <property name='value' value='../../../../../../../../../../wm_cafshared/ui/js/dialog_box.js' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow64' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell37' />
+        <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+          <design-time-attribute name='controlGetterMethod' value='getNavbutton1' />
+          <property name='id' value='navbutton1' />
+          <property name='label' value='Provider Details' />
+          <property name='onclick' value='var providerdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;providerdetailsblockpanel&quot;]}&apos;);&#13;&#10;var providerdetailsbp2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;providerdetailsblockpanel2&quot;]}&apos;);&#13;&#10;var maincontactdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;maincontactdetailsblockpanel&quot;]}&apos;);&#13;&#10;var financecontactdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;financecontactdetailsblockpanel&quot;]}&apos;);&#13;&#10;var providerdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton1&quot;]}&apos;);&#13;&#10;var providerdetailsnavbutton2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton2&quot;]}&apos;);&#13;&#10;var maincontactdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton3&quot;]}&apos;);&#13;&#10;var financecontactdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton4&quot;]}&apos;);&#13;&#10;&#13;&#10;providerdetailsbp.setVisible(true);&#13;&#10;providerdetailsbp2.setVisible(false);&#13;&#10;maincontactdetailsbp.setVisible(false);&#13;&#10;financecontactdetailsbp.setVisible(false);&#13;&#10;providerdetailsnavbutton.setDisabled(true);&#13;&#10;providerdetailsnavbutton2.setDisabled(false);&#13;&#10;maincontactdetailsnavbutton.setDisabled(false);&#13;&#10;financecontactdetailsnavbutton.setDisabled(false);&#13;&#10;' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell163' />
+        <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+          <property name='id' value='navbutton2' />
+          <property name='label' value='Bank, General &amp; Reports' />
+          <property name='onclick' value='var providerdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;providerdetailsblockpanel&quot;]}&apos;);&#13;&#10;var providerdetailsbp2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;providerdetailsblockpanel2&quot;]}&apos;);&#13;&#10;var maincontactdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;maincontactdetailsblockpanel&quot;]}&apos;);&#13;&#10;var financecontactdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;financecontactdetailsblockpanel&quot;]}&apos;);&#13;&#10;var providerdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton1&quot;]}&apos;);&#13;&#10;var providerdetailsnavbutton2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton2&quot;]}&apos;);&#13;&#10;var maincontactdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton3&quot;]}&apos;);&#13;&#10;var financecontactdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton4&quot;]}&apos;);&#13;&#10;&#13;&#10;providerdetailsbp.setVisible(false);&#13;&#10;providerdetailsbp2.setVisible(true);&#13;&#10;maincontactdetailsbp.setVisible(false);&#13;&#10;financecontactdetailsbp.setVisible(false);&#13;&#10;providerdetailsnavbutton.setDisabled(false);&#13;&#10;providerdetailsnavbutton2.setDisabled(true);&#13;&#10;maincontactdetailsnavbutton.setDisabled(false);&#13;&#10;financecontactdetailsnavbutton.setDisabled(false);&#13;&#10;' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell164' />
+        <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+          <property name='id' value='navbutton3' />
+          <property name='label' value='Main Contact Details' />
+          <property name='onclick' value='var providerdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;providerdetailsblockpanel&quot;]}&apos;);&#13;&#10;var providerdetailsbp2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;providerdetailsblockpanel2&quot;]}&apos;);&#13;&#10;var maincontactdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;maincontactdetailsblockpanel&quot;]}&apos;);&#13;&#10;var financecontactdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;financecontactdetailsblockpanel&quot;]}&apos;);&#13;&#10;var providerdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton1&quot;]}&apos;);&#13;&#10;var providerdetailsnavbutton2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton2&quot;]}&apos;);&#13;&#10;var maincontactdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton3&quot;]}&apos;);&#13;&#10;var financecontactdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton4&quot;]}&apos;);&#13;&#10;&#13;&#10;providerdetailsbp.setVisible(false);&#13;&#10;providerdetailsbp2.setVisible(false);&#13;&#10;maincontactdetailsbp.setVisible(true);&#13;&#10;financecontactdetailsbp.setVisible(false);&#13;&#10;providerdetailsnavbutton.setDisabled(false);&#13;&#10;providerdetailsnavbutton2.setDisabled(false);&#13;&#10;maincontactdetailsnavbutton.setDisabled(true);&#13;&#10;financecontactdetailsnavbutton.setDisabled(false);&#13;&#10;' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell165' />
+        <control component-type='com.webmethods.caf.faces.output.HtmlButton' renderer-type='javax.faces.Button'>
+          <property name='id' value='navbutton4' />
+          <property name='label' value='Finance Contact Details' />
+          <property name='onclick' value='var providerdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;providerdetailsblockpanel&quot;]}&apos;);&#13;&#10;var providerdetailsbp2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;providerdetailsblockpanel2&quot;]}&apos;);&#13;&#10;var maincontactdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;maincontactdetailsblockpanel&quot;]}&apos;);&#13;&#10;var financecontactdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;financecontactdetailsblockpanel&quot;]}&apos;);&#13;&#10;var providerdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton1&quot;]}&apos;);&#13;&#10;var providerdetailsnavbutton2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton2&quot;]}&apos;);&#13;&#10;var maincontactdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton3&quot;]}&apos;);&#13;&#10;var financecontactdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton4&quot;]}&apos;);&#13;&#10;&#13;&#10;providerdetailsbp.setVisible(false);&#13;&#10;providerdetailsbp2.setVisible(false);&#13;&#10;maincontactdetailsbp.setVisible(false);&#13;&#10;financecontactdetailsbp.setVisible(true);&#13;&#10;providerdetailsnavbutton.setDisabled(false);&#13;&#10;providerdetailsnavbutton2.setDisabled(false);&#13;&#10;maincontactdetailsnavbutton.setDisabled(false);&#13;&#10;financecontactdetailsnavbutton.setDisabled(true);&#13;&#10;' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell172' />
+        <property name='width' value='35px' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell175' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='height' value='40px' />
+      <property name='id' value='staticRow65' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell38' />
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <design-time-attribute name='controlGetterMethod' value='getProviderdetailsblockpanel' />
+      <property name='id' value='providerdetailsblockpanel' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow12' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell36' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+            <design-time-attribute name='rolledUp' value='false' />
+            <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTFinSR&quot;] || ProviderrecorddataDefaultviewView.providerrecorddata.editMode != &apos;true&apos;}' />
+            <property name='id' value='propertySubGroup' />
+            <facet name='label'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText' />
+                <property name='style' value='font-family: ariel;&#13;&#10;font-size: 14px;&#13;&#10;font-weight: bold;' />
+                <property name='value' value='Provider Details' />
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow54' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell160' />
+                <property name='width' value='80%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText56' />
+                  <property name='raw' value='true' />
+                  <property name='style' value='width:100%' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='align' value='right' />
+                <property name='id' value='staticCell162' />
+                <property name='width' value='100%' />
+                <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                  <property name='action' value='#{ProviderrecorddataDefaultviewView.updateProviderAction}' />
+                  <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTFinSR&quot;] || ProviderrecorddataDefaultviewView.providerrecorddata.editMode != &apos;true&apos;}' />
+                  <property name='id' value='button' />
+                  <property name='refresh' value='providerdetailsblockpanel,jsbp' />
+                  <property name='value' value='Save Changes' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow' />
+              <property name='width' value='50%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell24' />
+                <property name='width' value='10%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell' />
+                <property name='width' value='38%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell1' />
+                <property name='width' value='48%' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow11' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell25' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell22' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText14' />
+                  <property name='value' value='Name' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell23' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText11' />
+                  <property name='maxlength' value='50' />
+                  <property name='size' value='50' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.provider_name}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow1' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell26' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell2' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText5' />
+                  <property name='value' value='Reference No.' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell3' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.providerrecorddata.reference_id}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow2' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell4' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell5' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText4' />
+                  <property name='value' value='Type' />
+                </control>
+                <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+                  <property name='id' value='providertypeid' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.prov_type_id}' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell6' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+                  <property name='disabledClass' value='disabled' />
+                  <property name='enabledClass' value='enabled' />
+                  <property name='id' value='typedropdown' />
+                  <property name='onchange' value='var currenttype = CAF.model(&apos;#{activePageBean.clientIds[&quot;providertypeid&quot;]}&apos;);&#13;&#10;var typedropdown = CAF.model(&apos;#{activePageBean.clientIds[&quot;typedropdown&quot;]}&apos;);&#13;&#10;var newval = typedropdown.getValue();&#13;&#10;currenttype.setValue(newval);' />
+                  <control component-type='javax.faces.SelectItems' renderer-type=''>
+                    <property name='id' value='selectItems' />
+                    <property name='value' value='#{ProviderrecorddataDefaultviewView.typeResultProvider}' />
+                  </control>
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow3' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell7' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell8' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText6' />
+                  <property name='value' value='House No / Name' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell9' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText2' />
+                  <property name='maxlength' value='32' />
+                  <property name='size' value='32' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.provider_house}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow4' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell10' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell11' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText7' />
+                  <property name='value' value='Address Line 1' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell12' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText3' />
+                  <property name='maxlength' value='65' />
+                  <property name='size' value='65' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.provider_addr_l1}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow5' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell13' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell14' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText8' />
+                  <property name='value' value='Address Line 2' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell15' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText4' />
+                  <property name='maxlength' value='65' />
+                  <property name='size' value='65' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.provider_addr_l2}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow6' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell16' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell17' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText9' />
+                  <property name='value' value='Address Line 3' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell18' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText5' />
+                  <property name='maxlength' value='32' />
+                  <property name='size' value='32' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.provider_addr_l3}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow7' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell19' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell20' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText10' />
+                  <property name='value' value='Address Line 4' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell21' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText6' />
+                  <property name='maxlength' value='32' />
+                  <property name='size' value='32' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.provider_addr_l4}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow60' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell173' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell174' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText2' />
+                  <property name='value' value='Post Code' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell176' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText42' />
+                  <property name='maxlength' value='8' />
+                  <property name='size' value='8' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.provider_post_code}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow8' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell27' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell28' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText11' />
+                  <property name='value' value='Telephone No.' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell29' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText7' />
+                  <property name='maxlength' value='15' />
+                  <property name='size' value='15' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.provider_tel_no}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow9' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell30' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell31' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText12' />
+                  <property name='value' value='Fax No.' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell32' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText8' />
+                  <property name='maxlength' value='15' />
+                  <property name='size' value='15' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.provider_fax_no}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow10' />
+              <property name='width' value='50%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell33' />
+                <property name='width' value='10%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell34' />
+                <property name='width' value='38%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell35' />
+                <property name='width' value='48%' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow51' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell151' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell152' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText21' />
+                  <property name='value' value='Status' />
+                </control>
+                <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+                  <property name='id' value='providerstatusid' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.prov_status_id}' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell153' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+                  <property name='disabledClass' value='disabled' />
+                  <property name='enabledClass' value='enabled' />
+                  <property name='id' value='statusdropdown' />
+                  <property name='onchange' value='var currentstatus = CAF.model(&apos;#{activePageBean.clientIds[&quot;providerstatusid&quot;]}&apos;);&#13;&#10;var statusdropdown = CAF.model(&apos;#{activePageBean.clientIds[&quot;statusdropdown&quot;]}&apos;);&#13;&#10;var newval = statusdropdown.getValue();&#13;&#10;currentstatus.setValue(newval);' />
+                  <control component-type='javax.faces.SelectItems' renderer-type=''>
+                    <property name='id' value='selectItems1' />
+                    <property name='value' value='#{ProviderrecorddataDefaultviewView.statusResultProvider}' />
+                  </control>
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow52' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell154' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell155' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText23' />
+                  <property name='value' value='Hold Payments' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell156' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='javax.faces.Checkbox'>
+                  <property name='id' value='check1' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.suspend_payments}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow53' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell157' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell158' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText46' />
+                  <property name='value' value='Hold Letters' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell159' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='javax.faces.Checkbox'>
+                  <property name='id' value='htmlInputText40' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.suspend_letters}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow63' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell183' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell184' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText53' />
+                  <property name='value' value='Outstanding Amount' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell185' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText16' />
+                  <property name='maxlength' value='17' />
+                  <property name='size' value='17' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.outstanding_amount}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow56' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell166' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell167' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText47' />
+                  <property name='value' value='Next Payment Date' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell168' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlSelectBooleanCheckbox' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getNextPaymentDate.result.payment_date}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow66' />
+              <property name='width' value='50%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell186' />
+                <property name='width' value='10%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell190' />
+                <property name='width' value='38%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell191' />
+                <property name='width' value='48%' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='providerdetailsblockpanel2' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow21' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='id' value='staticCell63' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow69' />
+            <property name='width' value='100%' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell195' />
+              <property name='width' value='80%' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell196' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+            <design-time-attribute name='rolledUp' value='false' />
+            <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTFinSR&quot;] || ProviderrecorddataDefaultviewView.providerrecorddata.editMode != &apos;true&apos;}' />
+            <property name='id' value='propertySubGroup4' />
+            <facet name='label'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText24' />
+                <property name='style' value='font-size: 14px;&#13;&#10;font-weight: bold;' />
+                <property name='value' value='Bank Details' />
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow14' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell42' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell43' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText13' />
+                  <property name='value' value='Sort Code' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell44' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='disabled' value='' />
+                  <property name='id' value='htmlInputText9' />
+                  <property name='maxlength' value='6' />
+                  <property name='readonly' value='' />
+                  <property name='size' value='6' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.bank_sort_code}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow15' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell45' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell46' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText15' />
+                  <property name='value' value='Account No.' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell47' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='disabled' value='' />
+                  <property name='id' value='htmlInputText10' />
+                  <property name='maxlength' value='8' />
+                  <property name='readonly' value='' />
+                  <property name='size' value='8' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.bank_account_no}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow24' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell74' />
+                <property name='width' value='40%' />
+                <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                  <property name='action' value='#{ProviderrecorddataDefaultviewView.updateProviderAction}' />
+                  <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTFinSR&quot;] || ProviderrecorddataDefaultviewView.providerrecorddata.editMode != &apos;true&apos;}' />
+                  <property name='id' value='button3' />
+                  <property name='refresh' value='providerdetailsblockpanel2,jsbp' />
+                  <property name='value' value='Save Changes' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.HorizontalRule' renderer-type='com.webmethods.caf.faces.output.HorizontalRule'>
+              <property name='id' value='horizontalRule' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow50' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell68' />
+                <property name='width' value='20%' />
+                <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                  <property name='action' value='#{ProviderrecorddataDefaultviewView.bankValidationAction}' />
+                  <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTFinSR&quot;]}' />
+                  <property name='id' value='htmlInputText17' />
+                  <property name='refresh' value='bankvalidationresult,jsbp' />
+                  <property name='value' value='Validate Bank Details' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell150' />
+                <property name='width' value='73%' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='a' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell64' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell65' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText20' />
+                  <property name='value' value='Validation Result' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='bankvalidationresult' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='bankvalidationmsg' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.grangeChecker.result.resultMsg}' />
+                </control>
+                <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+                  <property name='id' value='bankvalidationresultcode' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.grangeChecker.result.resultCode}' />
+                </control>
+                <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+                  <property name='id' value='script1' />
+                  <property name='value' value='var validationresult = CAF.model(&apos;#{activePageBean.clientIds[&quot;bankvalidationresultcode&quot;]}&apos;).getValue();&#13;&#10;var validationmessage = CAF.model(&apos;#{activePageBean.clientIds[&quot;bankvalidationmsg&quot;]}&apos;).id;&#13;&#10;if(validationresult != 1) {&#13;&#10;&#9;document.getElementById(validationmessage).style.backgroundColor = &quot;#FF0000&quot;;&#13;&#10;} else {&#13;&#10;&#9;document.getElementById(validationmessage).style.backgroundColor = &quot;#00FF00&quot;;&#13;&#10;}' />
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow55' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='id' value='staticCell66' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+            <design-time-attribute name='rolledUp' value='false' />
+            <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTFinSR&quot;] || ProviderrecorddataDefaultviewView.providerrecorddata.editMode != &apos;true&apos;}' />
+            <property name='id' value='propertySubGroup2' />
+            <facet name='label'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText54' />
+                <property name='style' value='font-size: 14px;&#13;&#10;font-weight: bold;' />
+                <property name='value' value='General' />
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow16' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell48' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell49' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText16' />
+                  <property name='value' value='Record Creation Date' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell50' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText12' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.record_creation_date}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow17' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell51' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell52' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText17' />
+                  <property name='value' value='Date Last Changed' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell53' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText13' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.last_updated_on}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow57' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell169' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell170' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText55' />
+                  <property name='value' value='Last Changed By' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell171' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText51' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.last_updated_by}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow59' />
+              <property name='width' value='50%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell187' />
+                <property name='width' value='10%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell188' />
+                <property name='width' value='38%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell189' />
+                <property name='width' value='48%' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow58' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='id' value='staticCell112' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+            <design-time-attribute name='rolledUp' value='false' />
+            <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTFinSR&quot;] || ProviderrecorddataDefaultviewView.providerrecorddata.editMode != &apos;true&apos;}' />
+            <property name='id' value='propertySubGroup6' />
+            <facet name='label'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText22' />
+                <property name='style' value='font-size: 14px;&#13;&#10;font-weight: bold;' />
+                <property name='value' value='Reports' />
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow18' />
+              <property name='width' value='50%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell54' />
+                <property name='width' value='10%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell55' />
+                <property name='width' value='38%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell56' />
+                <property name='width' value='48%' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow19' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell57' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell58' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText18' />
+                  <property name='value' value='Last Payment Report Date' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell59' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText14' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getLastReportDates.result.last_payment_report_date}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow20' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell60' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell61' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText19' />
+                  <property name='value' value='Last Status Report Date' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell62' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText15' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getLastReportDates.result.last_status_report_date}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='javax.faces.HtmlPanelGroup' renderer-type='javax.faces.Group'>
+              <property name='id' value='sendReportPanelGroup' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+                <property name='id' value='sendReportRow' />
+                <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                  <property name='id' value='sendReportCell' />
+                  <property name='width' value='60%' />
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='id' value='htmlOutputText81' />
+                    <property name='style' value='font-size:14px;' />
+                    <property name='value' value='Send Provider Payments Report' />
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+                    <property name='id' value='propertyGroup2' />
+                    <property name='label' value='PTFG Provider Payments Report' />
+                    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+                      <property name='id' value='staticRow510' />
+                      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                        <property name='align' value='left' />
+                        <property name='id' value='staticCell210' />
+                        <property name='width' value='70%' />
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                          <property name='id' value='htmlOutputText57' />
+                          <property name='raw' value='true' />
+                          <property name='value' value='Send ALL the provider payments quarterly reports' />
+                        </control>
+                      </control>
+                      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                        <property name='align' value='right' />
+                        <property name='id' value='staticCell41' />
+                        <property name='width' value='30%' />
+                        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                          <property name='action' value='#{ProviderrecorddataDefaultviewView.sendPaymentReports.refresh}' />
+                          <property name='id' value='sendReportButton' />
+                          <property name='refresh' value='providerdetailsForm:errorModalCell' />
+                          <property name='value' value='Send' />
+                          <property name='width' value='button9' />
+                        </control>
+                      </control>
+                    </control>
+                  </control>
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+                <property name='id' value='errorModalRow' />
+                <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                  <property name='id' value='errorModalCell' />
+                  <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+                    <design-time-attribute name='rolledUp' value='false' />
+                    <design-time-attribute name='controlGetterMethod' value='getProviderSuccessModal' />
+                    <property name='id' value='providerErrorModal' />
+                    <property name='width' value='30%' />
+                    <facet name='title'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                        <property name='id' value='errorModalTitle' />
+                        <property name='raw' value='true' />
+                        <property name='value' value='Provider Payments Error' />
+                      </control>
+                    </facet>
+                    <facet name='cancel'>
+                      <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+                        <property name='for' value='providerdetailsForm:providerErrorModal' />
+                        <property name='id' value='oneWayErrorToggleButton' />
+                        <property name='value' value='OK' />
+                        <property name='way' value='hide' />
+                      </control>
+                    </facet>
+                    <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                      <property name='id' value='errorPropertyLine' />
+                      <property name='label' value='Error' />
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                        <property name='id' value='errorMessage' />
+                        <property name='value' value='#{ProviderrecorddataDefaultviewView.sendPaymentReports.result.error_message}' />
+                      </control>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                        <property name='id' value='htmlOutputText58' />
+                        <property name='raw' value='true' />
+                        <property name='rendered' value='#{empty ProviderrecorddataDefaultviewView.sendPaymentReports.result.error_message}' />
+                        <property name='value' value='Contact Support with details of any error message.' />
+                      </control>
+                    </control>
+                  </control>
+                  <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+                    <property name='id' value='evaluateResult' />
+                    <property name='immediate' value='' />
+                    <property name='value' value='#{ProviderrecorddataDefaultviewView.sendPaymentReports.result.error_boolean}' />
+                  </control>
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+                <design-time-attribute name='rolledUp' value='false' />
+                <design-time-attribute name='controlGetterMethod' value='getProviderSuccessModal' />
+                <property name='id' value='providerSuccessModal' />
+                <property name='width' value='30%' />
+                <facet name='title'>
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='id' value='successModalTitle' />
+                    <property name='raw' value='true' />
+                    <property name='value' value='Provider Payments Success' />
+                  </control>
+                </facet>
+                <facet name='cancel'>
+                  <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+                    <property name='for' value='providerdetailsForm:providerSuccessModal' />
+                    <property name='id' value='oneWaySuccessToggleButton' />
+                    <property name='value' value='OK' />
+                    <property name='way' value='hide' />
+                  </control>
+                </facet>
+                <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+                  <property name='id' value='propertyLine51' />
+                  <property name='label' value='Success' />
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='id' value='successMessage' />
+                    <property name='value' value='The Provider Reports have been sent successfully, any problems have been notified by email.' />
+                  </control>
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+                <property name='id' value='sendReportScript' />
+                <property name='value' value='// get the button client-side model&#13;&#10;var b = CAF.model(&apos;#{caf:cid(&quot;sendReportButton&quot;)}&apos;);&#13;&#10;// function for action complete callbacks&#13;&#10;var toggleModalFn = function( id) {&#13;&#10;&#9;// get the result of the WSC error_boolean return variable from hidden input&#13;&#10;&#9;var result = CAF.model(&apos;#{caf:cid(&quot;evaluateResult&quot;)}&apos;).getValue(); &#13;&#10;&#9;if (result == &quot;false&quot;) {&#13;&#10;&#9;&#9;CAF.model(&apos;#{caf:cid(&quot;providerSuccessModal&quot;)}&apos;).show();&#13;&#10;&#9;} else {&#13;&#10;&#9;&#9;CAF.model(&apos;#{caf:cid(&quot;providerErrorModal&quot;)}&apos;).show();&#13;&#10;&#9;}&#13;&#10;}&#13;&#10;// 2nd arg is identifier key for the listener function. Ensures that the listener function is only registered once.&#13;&#10;b.addActionCompleteListener( toggleModalFn, &quot;toggleModalFnKey&quot;);&#9;&#9;' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.HorizontalRule' renderer-type='com.webmethods.caf.faces.output.HorizontalRule'>
+              <property name='id' value='horizontalRule1' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow23' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell69' />
+                <property name='width' value='60%' />
+                <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+                  <property name='id' value='finReportsSubGroup' />
+                  <property name='label' value='Financial Reports Email Recipients' />
+                  <facet name='label'>
+                    <control component-type='com.webmethods.caf.faces.table.AddRowButton' renderer-type='com.webmethods.caf.faces.table.AddRowButton'>
+                      <property name='for' value='providerdetailsForm:finReportsAsyncTable' />
+                      <property name='id' value='addRowButton' />
+                      <property name='label' value='Add Row' />
+                    </control>
+                  </facet>
+                  <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+                    <design-time-attribute name='controlGetterMethod' value='getFinReportsAsyncTable' />
+                    <property name='footerClass' value='portlet-section-footer' />
+                    <property name='headerClass' value='portlet-section-subheader' />
+                    <property name='id' value='finReportsAsyncTable' />
+                    <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+                    <property name='rows' value='10' />
+                    <property name='selectedRowClass' value='portlet-section-selected' />
+                    <property name='value' value='#{ProviderrecorddataDefaultviewView.providerContEmailsProvider}' />
+                    <property name='var' value='providerContEmail' />
+                    <property name='width' value='30%' />
+                    <facet name='header'>
+                      <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                        <property name='id' value='htmlOutputText' />
+                        <property name='raw' value='true' />
+                      </control>
+                    </facet>
+                    <facet name='footer'>
+                      <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+                        <property name='id' value='prevNext' />
+                        <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                          <property name='id' value='blockPanel' />
+                          <property name='style' value='text-align:center;' />
+                          <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                            <property name='id' value='dataTotal' />
+                          </control>
+                        </control>
+                      </control>
+                    </facet>
+                    <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                      <property name='id' value='emailColumn' />
+                      <property name='label' value='Email_address' />
+                      <property name='sort' value='#{providerContEmail.email_address}' />
+                      <property name='width' value='60%' />
+                      <facet name='header'>
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                          <property name='id' value='htmlOutputText1' />
+                          <property name='raw' value='true' />
+                          <property name='value' value='EMAIL ADDRESS' />
+                        </control>
+                      </facet>
+                      <control component-type='com.webmethods.caf.faces.table.SelectRowOnClick' renderer-type='com.webmethods.caf.faces.table.SelectRowOnClick'>
+                        <property name='id' value='selectRowOnClick' />
+                      </control>
+                      <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                        <validator validator-id='com.webmethods.caf.faces.validator.Email'>
+                        </validator>
+                        <property name='id' value='emailAddress' />
+                        <property name='required' value='true' />
+                        <property name='value' value='#{ProviderrecorddataDefaultviewView.providerContEmailsProvider.email_address}' />
+                        <property name='width' value='input20' />
+                      </control>
+                    </control>
+                    <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                      <property name='allowToggle' value='false' />
+                      <property name='id' value='feeReportColumn' />
+                      <property name='label' value='Fee_report' />
+                      <property name='width' value='20%' />
+                      <facet name='header'>
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                          <property name='id' value='htmlOutputText3' />
+                          <property name='raw' value='true' />
+                          <property name='value' value='FEE REPORT' />
+                        </control>
+                      </facet>
+                      <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                        <validator validator-id='com.webmethods.caf.faces.validator.ExactRegExp'>
+                          <property name='customErrorMsg' value='Please insert either N or Y' />
+                          <property name='pattern' value='[NY]' />
+                          <property name='showCAFErrorMsg' value='false' />
+                        </validator>
+                        <property name='id' value='feeReport' />
+                        <property name='required' value='true' />
+                        <property name='value' value='#{ProviderrecorddataDefaultviewView.providerContEmailsProvider.fee_report}' />
+                        <property name='width' value='input2' />
+                      </control>
+                    </control>
+                    <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                      <property name='allowToggle' value='false' />
+                      <property name='id' value='statusColumn' />
+                      <property name='label' value='Status_report' />
+                      <property name='width' value='20%' />
+                      <facet name='header'>
+                        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                          <property name='id' value='htmlOutputText5' />
+                          <property name='raw' value='true' />
+                          <property name='value' value='STATUS REPORT' />
+                        </control>
+                      </facet>
+                      <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                        <validator validator-id='com.webmethods.caf.faces.validator.ExactRegExp'>
+                          <property name='customErrorMsg' value='Please insert either N or Y' />
+                          <property name='pattern' value='[NY]' />
+                          <property name='showCAFErrorMsg' value='false' />
+                        </validator>
+                        <property name='id' value='statusReport' />
+                        <property name='required' value='true' />
+                        <property name='value' value='#{ProviderrecorddataDefaultviewView.providerContEmailsProvider.status_report}' />
+                        <property name='width' value='input2' />
+                      </control>
+                    </control>
+                    <control component-type='com.webmethods.caf.faces.table.HiddenColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                      <property name='id' value='provIDColumn' />
+                      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+                        <property name='id' value='provIdHidden' />
+                        <property name='value' value='#{ProviderrecorddataDefaultviewView.providerContEmailsProvider.provID}' />
+                      </control>
+                    </control>
+                    <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                      <property name='id' value='updateColumn' />
+                      <control component-type='com.webmethods.caf.faces.command.async.Link' renderer-type='com.webmethods.caf.faces.command.async.Link'>
+                        <design-time-attribute name='controlGetterMethod' value='getHtmlCommandButton' />
+                        <property name='action' value='#{ProviderrecorddataDefaultviewView.emailAddressUpdate}' />
+                        <property name='id' value='emailUpdateLink' />
+                        <property name='refresh' value='providerdetailsForm:jsbp, providerdetailsForm:finReportsSubGroup' />
+                        <property name='value' value='UPDATE' />
+                      </control>
+                    </control>
+                    <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+                      <property name='id' value='htmlTableColumn' />
+                      <control component-type='com.webmethods.caf.faces.table.RemoveRowButton' renderer-type='com.webmethods.caf.faces.table.RemoveRowButton'>
+                        <property name='for' value='providerdetailsForm:finReportsAsyncTable' />
+                        <property name='id' value='removeRowButton' />
+                        <property name='label' value='Delete Row' />
+                        <property name='removeLastRow' value='false' />
+                        <property name='row' value='_this' />
+                      </control>
+                    </control>
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+                    <property name='id' value='removeListener' />
+                    <property name='value' value='// get the table client-side model&#13;&#10;var t = CAF.model(&apos;#{caf:cid(&quot;finReportsAsyncTable&quot;)}&apos;);&#13;&#10;// function for selection callbacks&#13;&#10;var rowSelectedFn = function( tableid, rowId, eventType) {&#13;&#10;&#9;if (&quot;remove&quot; == eventType) {&#13;&#10;&#9;&#9;// get provID from rowId&#13;&#10;&#9;&#9;var provId = rowId.split(&quot;:__row&quot;);&#13;&#10;&#9;&#9;if (provId[1].indexOf(&quot;new&quot;) == -1) {&#13;&#10;&#9;&#9;&#9;// raise the hidden command passing the parameter if row is NOT new&#13;&#10;&#9;&#9;&#9;CAF.model(&apos;#{caf:cid(&quot;deleteRowHiddenCmd&quot;)}&apos;).go({&#13;&#10;&#9;&#9;&#9;&#9;&#9;&quot;id&quot;:provId[1]&#13;&#10;&#9;&#9;&#9;});&#9;&#13;&#10;&#9;&#9;}&#13;&#10;&#9;}&#13;&#10;}&#13;&#10;// 2nd arg is identifier key for the listener function. Ensures that the listener function is only registered once.&#13;&#10;t.addRowChangeListener( rowSelectedFn, &quot;customSelectFnKey&quot;);&#9;&#9;&#13;&#10;&#9;&#9;&#9;&#13;&#10;&#9;&#9;&#9;&#13;&#10;&#9;&#9;&#9;' />
+                  </control>
+                  <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+                    <property name='action' value='#{ProviderrecorddataDefaultviewView.deleteProviderEmail}' />
+                    <property name='id' value='deleteRowHiddenCmd' />
+                    <property name='refresh' value='providerdetailsForm:jsbp' />
+                  </control>
+                </control>
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='maincontactdetailsblockpanel' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow25' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='id' value='staticCell75' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+            <design-time-attribute name='rolledUp' value='false' />
+            <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTFinSR&quot;] || ProviderrecorddataDefaultviewView.providerrecorddata.editMode != &apos;true&apos;}' />
+            <property name='id' value='propertySubGroup1' />
+            <facet name='label'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText34' />
+                <property name='style' value='font-family: ariel;&#13;&#10;font-size: 14px;&#13;&#10;font-weight: bold;' />
+                <property name='value' value='Main Contact Details' />
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow67' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell161' />
+                <property name='width' value='80%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='align' value='center' />
+                <property name='id' value='staticCell192' />
+                <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                  <property name='action' value='#{ProviderrecorddataDefaultviewView.updateProviderAction}' />
+                  <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTFinSR&quot;] || ProviderrecorddataDefaultviewView.providerrecorddata.editMode != &apos;true&apos;}' />
+                  <property name='id' value='button1' />
+                  <property name='refresh' value='maincontactdetailsblockpanel,jsbp' />
+                  <property name='value' value='Save Changes' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow26' />
+              <property name='width' value='50%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell76' />
+                <property name='width' value='10%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell77' />
+                <property name='width' value='38%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell78' />
+                <property name='width' value='48%' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow27' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell79' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell80' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText1' />
+                  <property name='value' value='Name' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell81' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText20' />
+                  <property name='maxlength' value='50' />
+                  <property name='size' value='50' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.main_contact_name}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow28' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell82' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell83' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText25' />
+                  <property name='value' value='Position' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell84' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText21' />
+                  <property name='maxlength' value='30' />
+                  <property name='size' value='30' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.main_contact_position}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow30' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell88' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell89' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText27' />
+                  <property name='value' value='House No / Name' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell90' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText23' />
+                  <property name='maxlength' value='32' />
+                  <property name='size' value='32' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.main_contact_house}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow31' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell91' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell92' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText3' />
+                  <property name='value' value='Address Line 1' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell93' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText24' />
+                  <property name='maxlength' value='65' />
+                  <property name='size' value='65' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.main_contact_addr_l1}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow32' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell94' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell95' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText29' />
+                  <property name='value' value='Address Line 2' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell96' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText25' />
+                  <property name='maxlength' value='65' />
+                  <property name='size' value='65' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.main_contact_addr_l2}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow33' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell97' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell98' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText30' />
+                  <property name='value' value='Address Line 3' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell99' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText26' />
+                  <property name='maxlength' value='32' />
+                  <property name='size' value='32' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.main_contact_addr_l3}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow34' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell100' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell101' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText31' />
+                  <property name='value' value='Address Line 4' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell102' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText27' />
+                  <property name='maxlength' value='32' />
+                  <property name='size' value='32' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.main_contact_addr_l4}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow61' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell177' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell178' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText28' />
+                  <property name='value' value='Post Code' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell179' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText43' />
+                  <property name='maxlength' value='8' />
+                  <property name='size' value='8' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.main_contact_post_code}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow35' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell103' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell104' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText32' />
+                  <property name='value' value='Telephone No.' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell105' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText28' />
+                  <property name='maxlength' value='15' />
+                  <property name='size' value='15' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.main_contact_tel_no}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow36' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell106' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell107' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText33' />
+                  <property name='value' value='Fax No.' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell108' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText29' />
+                  <property name='maxlength' value='15' />
+                  <property name='size' value='15' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.main_contact_fax_no}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow29' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell85' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell86' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText26' />
+                  <property name='value' value='Email Address' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell87' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText22' />
+                  <property name='maxlength' value='80' />
+                  <property name='onchange' value='var email = CAF.model(&apos;#{activePageBean.clientIds[&apos;maincontactemail&apos;]}&apos;);&#13;&#10;email.refresh();' />
+                  <property name='size' value='80' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.main_contact_email}' />
+                </control>
+                <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                  <design-time-attribute name='rolledUp' value='false' />
+                  <property name='id' value='maincontactemail' />
+                  <property name='name' value='a' />
+                  <control component-type='javax.faces.Parameter' renderer-type=''>
+                    <property name='name' value='href' />
+                    <property name='value' value='mailto:#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.fin_contact_email}' />
+                  </control>
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='id' value='htmlOutputText49' />
+                    <property name='value' value='Send' />
+                  </control>
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow37' />
+              <property name='width' value='50%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell109' />
+                <property name='width' value='10%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell110' />
+                <property name='width' value='38%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell111' />
+                <property name='width' value='48%' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='financecontactdetailsblockpanel' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='height' value='596px' />
+        <property name='id' value='staticRow22' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='id' value='staticCell113' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+            <design-time-attribute name='rolledUp' value='false' />
+            <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTFinSR&quot;] || ProviderrecorddataDefaultviewView.providerrecorddata.editMode != &apos;true&apos;}' />
+            <property name='id' value='propertySubGroup5' />
+            <facet name='label'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText45' />
+                <property name='style' value='font-family: ariel;&#13;&#10;font-size: 14px;&#13;&#10;font-weight: bold;' />
+                <property name='value' value='Finance Contact Details' />
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow68' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell193' />
+                <property name='width' value='80%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='align' value='center' />
+                <property name='id' value='staticCell194' />
+                <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                  <property name='action' value='#{ProviderrecorddataDefaultviewView.updateProviderAction}' />
+                  <property name='disabled' value='#{!portletSecurityRoles[&quot;SPTFinSR&quot;] || ProviderrecorddataDefaultviewView.providerrecorddata.editMode != &apos;true&apos;}' />
+                  <property name='id' value='button2' />
+                  <property name='refresh' value='financecontactdetailsblockpanel,jsbp' />
+                  <property name='value' value='Save Changes' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='id' value='staticRow38' />
+              <property name='width' value='50%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell114' />
+                <property name='width' value='10%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell115' />
+                <property name='width' value='38%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell116' />
+                <property name='width' value='48%' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow39' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell117' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell118' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText35' />
+                  <property name='value' value='Name' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell119' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText30' />
+                  <property name='maxlength' value='50' />
+                  <property name='size' value='50' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.fin_contact_name}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow40' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell120' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell121' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText36' />
+                  <property name='value' value='Position' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell122' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText31' />
+                  <property name='maxlength' value='30' />
+                  <property name='size' value='30' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.fin_contact_position}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow42' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell126' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell127' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText38' />
+                  <property name='value' value='House No / Name' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell128' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText33' />
+                  <property name='maxlength' value='32' />
+                  <property name='size' value='32' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.fin_contact_house}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow43' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell129' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell130' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText39' />
+                  <property name='value' value='Address Line 1' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell131' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText34' />
+                  <property name='maxlength' value='65' />
+                  <property name='size' value='65' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.fin_contact_addr_l1}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow44' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell132' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell133' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText40' />
+                  <property name='value' value='Address Line 2' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell134' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText35' />
+                  <property name='maxlength' value='65' />
+                  <property name='size' value='65' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.fin_contact_addr_l2}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow45' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell135' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell136' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText41' />
+                  <property name='value' value='Address Line 3' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell137' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText36' />
+                  <property name='maxlength' value='32' />
+                  <property name='size' value='32' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.fin_contact_addr_l3}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow46' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell138' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell139' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText42' />
+                  <property name='value' value='Address Line 4' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell140' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText37' />
+                  <property name='maxlength' value='32' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.fin_contact_addr_l4}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow62' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell180' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell181' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText48' />
+                  <property name='value' value='Post Code' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell182' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText44' />
+                  <property name='maxlength' value='8' />
+                  <property name='size' value='8' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.fin_contact_post_code}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow47' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell141' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell142' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText43' />
+                  <property name='value' value='Telephone No.' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell143' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText38' />
+                  <property name='maxlength' value='15' />
+                  <property name='size' value='15' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.fin_contact_tel_no}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow48' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell144' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell145' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText44' />
+                  <property name='value' value='Fax No.' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell146' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText39' />
+                  <property name='maxlength' value='15' />
+                  <property name='size' value='15' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.fin_contact_fax_no}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow41' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell123' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell124' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText37' />
+                  <property name='value' value='Email Address' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell125' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlInputText32' />
+                  <property name='maxlength' value='80' />
+                  <property name='onchange' value='var email = CAF.model(&apos;#{activePageBean.clientIds[&apos;fincontactemail&apos;]}&apos;);&#13;&#10;email.refresh();' />
+                  <property name='size' value='80' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.fin_contact_email}' />
+                </control>
+                <control component-type='com.webmethods.caf.faces.output.Custom' renderer-type='com.webmethods.caf.faces.output.Custom'>
+                  <property name='id' value='fincontactemail' />
+                  <property name='name' value='a' />
+                  <control component-type='javax.faces.Parameter' renderer-type=''>
+                    <property name='name' value='href' />
+                    <property name='value' value='mailto:#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.fin_contact_email}' />
+                  </control>
+                  <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                    <property name='id' value='htmlOutputText50' />
+                    <property name='value' value='Send' />
+                  </control>
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow70' />
+              <property name='width' value='100%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell198' />
+                <property name='width' value='5%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell199' />
+                <property name='width' value='20%' />
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText52' />
+                  <property name='value' value='SecureZip Password' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell200' />
+                <property name='width' value='73%' />
+                <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                  <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                    <property name='customErrorMsg' value='You must enter a password 14 characters long containing at least one number, one uppercase and lowercase letter &amp; one special character' />
+                    <property name='pattern' value='^(((?=.*[0-9])(?=.*[a-z])(?=.*[A-Z]).{14,14})?)$' />
+                    <property name='showCAFErrorMsg' value='false' />
+                  </validator>
+                  <property name='id' value='htmlInputText1' />
+                  <property name='maxlength' value='14' />
+                  <property name='onchange' value='var email = CAF.model(&apos;#{activePageBean.clientIds[&apos;fincontactemail&apos;]}&apos;);&#13;&#10;email.refresh();' />
+                  <property name='required' value='true' />
+                  <property name='requiredMessage' value='You must provide a SecureZip password' />
+                  <property name='size' value='14' />
+                  <property name='value' value='#{ProviderrecorddataDefaultviewView.getProviderRecordData.result.getProviderRecordDataDoc.securezip_password}' />
+                  <property name='width' value='input20' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+              <property name='height' value='40px' />
+              <property name='id' value='staticRow49' />
+              <property name='width' value='50%' />
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell147' />
+                <property name='width' value='10%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell148' />
+                <property name='width' value='38%' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+                <property name='id' value='staticCell149' />
+                <property name='width' value='48%' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+      <property name='id' value='script' />
+      <property name='value' value='var currenttype = CAF.model(&apos;#{activePageBean.clientIds[&quot;providertypeid&quot;]}&apos;);&#13;&#10;var currenttypeid = currenttype.getValue();&#13;&#10;var currentstatus = CAF.model(&apos;#{activePageBean.clientIds[&quot;providerstatusid&quot;]}&apos;);&#13;&#10;var currentstatusid = currentstatus.getValue();&#13;&#10;var typedropdown = CAF.model(&apos;#{activePageBean.clientIds[&quot;typedropdown&quot;]}&apos;);&#13;&#10;var statusdropdown = CAF.model(&apos;#{activePageBean.clientIds[&quot;statusdropdown&quot;]}&apos;);&#13;&#10;typedropdown.setValue(currenttypeid);&#13;&#10;statusdropdown.setValue(currentstatusid);&#13;&#10;&#13;&#10;var providerdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;providerdetailsblockpanel&quot;]}&apos;);&#13;&#10;var providerdetailsbp2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;providerdetailsblockpanel2&quot;]}&apos;);&#13;&#10;var maincontactdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;maincontactdetailsblockpanel&quot;]}&apos;);&#13;&#10;var financecontactdetailsbp = CAF.model(&apos;#{activePageBean.clientIds[&quot;financecontactdetailsblockpanel&quot;]}&apos;);&#13;&#10;var providerdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton1&quot;]}&apos;);&#13;&#10;var providerdetailsnavbutton2 = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton2&quot;]}&apos;);&#13;&#10;var maincontactdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton3&quot;]}&apos;);&#13;&#10;var financecontactdetailsnavbutton = CAF.model(&apos;#{activePageBean.clientIds[&quot;navbutton4&quot;]}&apos;);&#13;&#10;&#13;&#10;providerdetailsbp.setVisible(true);&#13;&#10;providerdetailsbp2.setVisible(false);&#13;&#10;maincontactdetailsbp.setVisible(false);&#13;&#10;financecontactdetailsbp.setVisible(false);&#13;&#10;providerdetailsnavbutton.setDisabled(true);&#13;&#10;providerdetailsnavbutton2.setDisabled(false);&#13;&#10;maincontactdetailsnavbutton.setDisabled(false);&#13;&#10;financecontactdetailsnavbutton.setDisabled(false);&#13;&#10;' />
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='jsbp' />
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <design-time-attribute name='controlGetterMethod' value='getErrorscript' />
+        <property name='id' value='errorscript' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='script4' />
+        <property name='value' value='Event.waitUntilLoaded( function() {&#13;&#10;&#9;saas_Steps_showDialog();&#13;&#10;});' />
+      </control>
+    </control>
+  </control>
+</view>

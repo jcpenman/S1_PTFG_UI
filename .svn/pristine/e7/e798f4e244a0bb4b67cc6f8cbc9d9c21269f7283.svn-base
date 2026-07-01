@@ -1,0 +1,269 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='LearnerApplicationViewDefaultviewView' />
+  <property name='preferencesBean' value='LearnerApplicationView' />
+  <design-time-attribute name='portlet' value='LearnerApplicationView' />
+  <design-time-attribute name='taskTypeID' value='41980F48-93E7-8E9B-AF58-3781AC402679' />
+  <design-time-attribute name='taskPortletType' value='taskView' />
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='taskViewForm' />
+    <control component-type='com.webmethods.caf.faces.panel.PropertySubmit' renderer-type='com.webmethods.caf.faces.panel.PropertySubmit'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='propertySubmit' />
+      <property name='rendered' value='false' />
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{LearnerApplicationViewDefaultviewView.submitTask}' />
+          <property name='disabled' value='#{not LearnerApplicationViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='id' value='button' />
+          <property name='rendered' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.autoAccept || LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.submit&quot;]}' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+          <property name='action' value='#{LearnerApplicationViewDefaultviewView.cancelView}' />
+          <property name='id' value='htmlCommandButton5' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.return&quot;]}' />
+        </control>
+      </facet>
+      <facet name='previous'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.acceptTask}' />
+          <property name='disabled' value='#{not LearnerApplicationViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='id' value='button1' />
+          <property name='rendered' value='#{!LearnerApplicationViewDefaultviewView.learnerApplication.autoAccept &amp;&amp; !LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.accept&quot;]}' />
+        </control>
+      </facet>
+      <facet name='next'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.unacceptTask}' />
+          <property name='disabled' value='#{not LearnerApplicationViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='id' value='button2' />
+          <property name='rendered' value='#{!LearnerApplicationViewDefaultviewView.learnerApplication.autoAccept &amp;&amp; LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.release&quot;]}' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{LearnerApplicationViewDefaultviewView.completeTask}' />
+        <property name='disabled' value='#{not LearnerApplicationViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+        <property name='id' value='htmlCommandButton4' />
+        <property name='rendered' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.autoAccept || LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.currentUserAccepted}' />
+        <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.complete&quot;]}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+        <property name='disabled' value='#{not LearnerApplicationViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+        <property name='for' value=':assignToForm:assignedPrincipalPicker' />
+        <property name='id' value='toggleAssignedPrincipalPicker' />
+        <property name='rendered' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.adhocRouting}' />
+        <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;toggle.action.assignto&quot;]}' />
+        <property name='way' value='show' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.DisableablePanel' renderer-type='com.webmethods.caf.faces.panel.DisableablePanel'>
+      <property name='disabled' value='' />
+      <property name='id' value='disableablePanel' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow3' />
+        <property name='width' value='100%' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='staticCell3' />
+          <property name='width' value='100%' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText3' />
+            <property name='style' value='font-size: 18px;' />
+            <property name='value' value='Learner Application Workflow' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.DisableablePanel' renderer-type='com.webmethods.caf.faces.panel.DisableablePanel'>
+        <property name='disabled' value='#{!LearnerApplicationViewDefaultviewView.learnerApplicationView.editMode||!LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.currentUserAccepted}' />
+        <property name='id' value='TaskViewButtonsPanel' />
+        <property name='style' value='margin-top:5px;' />
+        <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+          <property name='action' value='#{LearnerApplicationViewDefaultviewView.releaseToOthers}' />
+          <property name='disabled' value='' />
+          <property name='id' value='htmlCommandButton3' />
+          <property name='value' value='Release To Others' />
+        </control>
+        <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+          <property name='action' value='#{LearnerApplicationViewDefaultviewView.cancelView}' />
+          <property name='id' value='htmlCommandButton2' />
+          <property name='value' value='Return To MyInbox' />
+        </control>
+        <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+          <property name='action' value='#{LearnerApplicationViewDefaultviewView.pend}' />
+          <property name='id' value='htmlCommandButton' />
+          <property name='value' value='Pend' />
+        </control>
+        <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+          <property name='action' value='#{LearnerApplicationViewDefaultviewView.completeWorkItem}' />
+          <property name='id' value='htmlCommandButton1' />
+          <property name='value' value='Complete' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow' />
+        <property name='rendered' value='#{!LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.currentUserAccepted}' />
+        <property name='style' value='margin-top:5px;' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='id' value='staticCell' />
+          <property name='rendered' value='' />
+          <property name='style' value='color: #FF0000;&#13;&#10;font-size: 14px;' />
+          <property name='width' value='100%' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText1' />
+            <property name='value' value='This task is already accepted by user  ' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText2' />
+            <property name='value' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.lastAcceptedBy}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText' />
+            <property name='value' value='.  All task actions are disabled.' />
+          </control>
+        </control>
+      </control>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='blockPanel' />
+        <property name='rendered' value='#{LearnerApplicationViewDefaultviewView.learnerApplicationView.showDebug}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow1' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell1' />
+          <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+            <property name='action' value='#{LearnerApplicationViewDefaultviewView.disableTaskButtons}' />
+            <property name='disabled' value='' />
+            <property name='id' value='DisableButtonsControl' />
+            <property name='refresh' value='taskViewForm:TaskViewButtonsPanel' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow2' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell2' />
+          <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+            <property name='action' value='#{LearnerApplicationViewDefaultviewView.enableTaskButtons}' />
+            <property name='disabled' value='' />
+            <property name='id' value='EnableButtonsControl' />
+            <property name='refresh' value='taskViewForm:TaskViewButtonsPanel' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='for' value=':taskViewForm:optionalPanel' />
+      <property name='rendered' value='false' />
+      <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;toggle.task.info&quot;]}' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.HideablePanel' renderer-type='com.webmethods.caf.faces.panel.HideablePanel'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='optionalPanel' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.panel.label&quot;]}' />
+        <property name='rendered' value='false' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.name.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.name}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.desc.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.description}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.created.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.createdDate}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='escape' value='false' />
+            <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.createdby.label&quot;]}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.createdBy}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.lastmod.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.lastModifiedDate}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='escape' value='false' />
+            <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.lastmodby.label&quot;]}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.lastModifiedBy}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.expires.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.expireDate}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.status.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.taskInfo.status}' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='globalOnly' value='true' />
+    </control>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='assignToForm' />
+    <property name='rendered' value='#{LearnerApplicationViewDefaultviewView.learnerApplication.adhocRouting}' />
+    <control component-type='com.webmethods.caf.faces.panel.PrincipalPickerModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='applyButtonAction' value='#{LearnerApplicationViewDefaultviewView.assignToPrincipals}' />
+      <property name='groupSearchAllowed' value='false' />
+      <property name='id' value='assignedPrincipalPicker' />
+      <property name='lazy' value='' />
+      <property name='progressDelay' value='' />
+      <property name='refreshOnShow' value='' />
+      <property name='suppressInputs' value='' />
+      <property name='targetValue' value='#{LearnerApplicationViewDefaultviewView.principalList}' />
+      <property name='twoPass' value='' />
+    </control>
+  </control>
+</view>

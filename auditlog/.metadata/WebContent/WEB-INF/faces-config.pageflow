@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pageflow:Pageflow xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:pageflow="http://www.sybase.com/suade/pageflow" id="pf12463554877220" configfile="/auditlog/WebContent/WEB-INF/faces-config.xml">
+  <nodes xsi:type="pageflow:PFPage" name="Auditinformation/*" x="122" y="178" id="pf12475840311220" referenceLink="//@navigationRule.0/@fromViewId|" outlinks="pf12475840311221" path="Auditinformation/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Auditinformation/default.view" x="338" y="178" id="pf12475840311232" referenceLink="//@navigationRule.0/@navigationCase.0/@toViewId|" inlinks="pf12475840311221" path="/Auditinformation/default.view"/>
+  <links id="pf12475840311221" target="pf12475840311232" source="pf12475840311220" outcome="default"/>
+</pageflow:Pageflow>

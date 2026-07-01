@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerRegistration/WSD/getGeneratedReference_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getGeneratedReference_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerRegistration/WSD/getGeneratedReference_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerRegistration/WSD/getGeneratedReference_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerRegistration/WSD/getGeneratedReference_WSD">
+          <xsd:complexType name="getGeneratedReference">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getGeneratedReferenceResponse">
+            <xsd:sequence>
+              <xsd:element name="generatedReference" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="getGeneratedReference" type="tns:getGeneratedReference"/>
+			<xsd:element name="getGeneratedReferenceResponse" type="tns:getGeneratedReferenceResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getGeneratedReference_WSD_PortType_getGeneratedReferenceResponse">
+    <wsdl:part name="parameters" element="tns:getGeneratedReferenceResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getGeneratedReference_WSD_PortType_getGeneratedReference">
+    <wsdl:part name="parameters" element="tns:getGeneratedReference">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getGeneratedReference_WSD_PortType">
+    <wsdl:operation name="getGeneratedReference">
+      <wsdl:input message="tns:getGeneratedReference_WSD_PortType_getGeneratedReference">
+    </wsdl:input>
+      <wsdl:output message="tns:getGeneratedReference_WSD_PortType_getGeneratedReferenceResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_LearnerRegistration_WSD_getGeneratedReference_WSD_Binder" type="tns:getGeneratedReference_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getGeneratedReference">
+      <soap:operation soapAction="STEPS_PT_UI_LearnerRegistration_WSD_getGeneratedReference_WSD_Binder_getGeneratedReference" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getGeneratedReference_WSD">
+    <wsdl:port name="STEPS_PT_UI_LearnerRegistration_WSD_getGeneratedReference_WSD_Port" binding="tns:STEPS_PT_UI_LearnerRegistration_WSD_getGeneratedReference_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.LearnerRegistration.WSD:getGeneratedReference_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

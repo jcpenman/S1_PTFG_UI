@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Shared_Resources/WSD/requestLock_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="requestLock_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Shared_Resources/WSD/requestLock_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Shared_Resources/WSD/requestLock_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Shared_Resources/WSD/requestLock_WSD">
+          <xsd:complexType name="requestLockInput">
+            <xsd:sequence>
+              <xsd:element name="reference_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="employee_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="reference_id_type_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="requestLockOutput">
+            <xsd:sequence>
+              <xsd:element name="LockInfo" nillable="true" type="tns:LockInfo"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="LockInfo">
+            <xsd:sequence>
+              <xsd:element name="locked_by_requester" nillable="true" type="xsd:string"/>
+              <xsd:element name="owner" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="requestLockInput" type="tns:requestLockInput"/>
+			<xsd:element name="requestLockOutput" type="tns:requestLockOutput"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="requestLock_WSD_PortType_requestLockInput">
+    <wsdl:part name="parameters" element="tns:requestLockInput">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="requestLock_WSD_PortType_requestLockOutput">
+    <wsdl:part name="parameters" element="tns:requestLockOutput">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="requestLock_WSD_PortType">
+    <wsdl:operation name="requestLock">
+      <wsdl:input message="tns:requestLock_WSD_PortType_requestLockInput">
+    </wsdl:input>
+      <wsdl:output message="tns:requestLock_WSD_PortType_requestLockOutput">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Shared_Resources_WSD_requestLock_WSD_Binder" type="tns:requestLock_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="requestLock">
+      <soap:operation soapAction="STEPS_PT_UI_Shared_Resources_WSD_requestLock_WSD_Binder_requestLock" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="requestLock_WSD">
+    <wsdl:port name="STEPS_PT_UI_Shared_Resources_WSD_requestLock_WSD_Port" binding="tns:STEPS_PT_UI_Shared_Resources_WSD_requestLock_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.Shared_Resources.WSD:requestLock_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

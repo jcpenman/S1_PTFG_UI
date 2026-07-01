@@ -1,0 +1,164 @@
+/**
+ * 
+ */
+package com.webmethods.caf.provideradhocqaview;
+
+/**
+ * @author Neil
+ *
+ */
+
+import javax.portlet.PortletPreferences;
+
+public class ProviderAdHocQAView  extends   com.webmethods.caf.faces.bean.BaseFacesPreferencesBean {
+
+	private com.webmethods.caf.Ila500adhocqa ila500adhocqa = null;
+	/**
+	 * List of portlet preference names
+	 */
+	public static final String[] PREFERENCES_NAMES = new String[] {
+		"taskID", "cancelUrl", "finishUrl", "ProviderID", "ReferenceTypeID", "ShowDebug", "EditMode"
+	};
+	/**
+	 * Create new preferences bean with list of preference names
+	 */
+	public ProviderAdHocQAView() {
+		super(PREFERENCES_NAMES);
+	}
+	
+	/**
+	 * Call this method in order to persist
+	 * Portlet preferences
+	 */
+	public void storePreferences() throws Exception {
+		updatePreferences();
+		PortletPreferences preferences = getPreferences();
+		preferences.store();
+	}
+
+	public com.webmethods.caf.Ila500adhocqa getIla500adhocqa()  {
+		if (ila500adhocqa == null) {
+		    ila500adhocqa = (com.webmethods.caf.Ila500adhocqa)resolveExpression("#{Ila500adhocqa}");
+		}
+		return ila500adhocqa;
+	}
+
+	/**
+	 * The algorithm for this 'smart' preference getter is:
+	 * 1) Check the Request Map (skip this step if it isn't a 'smart' preference)
+	 * 2) Check the Member variable
+	 * 3) Fall back to the PortletPreferences
+	 */
+	public String getTaskID() throws Exception {
+		return (String) getPreferenceValue("taskID", String.class);
+	}
+
+	/**
+	 * Invoke {@link #storePreferences} to persist these changes
+	 */
+	public void setTaskID(String taskID) throws Exception {
+		setPreferenceValue("taskID", taskID);
+	}
+
+	/**
+	 * The algorithm for this 'smart' preference getter is:
+	 * 1) Check the Request Map (skip this step if it isn't a 'smart' preference)
+	 * 2) Check the Member variable
+	 * 3) Fall back to the PortletPreferences
+	 */
+	public String getCancelUrl() throws Exception {
+		return (String) getPreferenceValue("cancelUrl", String.class);
+	}
+
+	/**
+	 * Invoke {@link #storePreferences} to persist these changes
+	 */
+	public void setCancelUrl(String cancelUrl) throws Exception {
+		setPreferenceValue("cancelUrl", cancelUrl);
+	}
+
+	/**
+	 * The algorithm for this 'smart' preference getter is:
+	 * 1) Check the Request Map (skip this step if it isn't a 'smart' preference)
+	 * 2) Check the Member variable
+	 * 3) Fall back to the PortletPreferences
+	 */
+	public String getFinishUrl() throws Exception {
+		return (String) getPreferenceValue("finishUrl", String.class);
+	}
+
+	/**
+	 * Invoke {@link #storePreferences} to persist these changes
+	 */
+	public void setFinishUrl(String finishUrl) throws Exception {
+		setPreferenceValue("finishUrl", finishUrl);
+	}
+
+	/**
+	 * The algorithm for this 'smart' preference getter is:
+	 * 1) Check the Request Map (skip this step if it isn't a 'smart' preference)
+	 * 2) Check the Member variable
+	 * 3) Fall back to the PortletPreferences
+	 */
+	public String getProviderID() throws Exception {
+		return (String) getPreferenceValue("ProviderID", String.class);
+	}
+
+	/**
+	 * Invoke {@link #storePreferences} to persist these changes
+	 */
+	public void setProviderID(String providerID) throws Exception {
+		setPreferenceValue("ProviderID", providerID);
+	}
+
+	/**
+	 * The algorithm for this 'smart' preference getter is:
+	 * 1) Check the Request Map (skip this step if it isn't a 'smart' preference)
+	 * 2) Check the Member variable
+	 * 3) Fall back to the PortletPreferences
+	 */
+	public Boolean getEditMode() throws Exception {
+		return (Boolean) getPreferenceValue("EditMode", Boolean.class);
+	}
+
+	/**
+	 * Invoke {@link #storePreferences} to persist these changes
+	 */
+	public void setEditMode(Boolean editMode) throws Exception {
+		setPreferenceValue("EditMode", editMode);
+	}
+
+	/**
+	 * The algorithm for this 'smart' preference getter is:
+	 * 1) Check the Request Map (skip this step if it isn't a 'smart' preference)
+	 * 2) Check the Member variable
+	 * 3) Fall back to the PortletPreferences
+	 */
+	public Boolean getShowDebug() throws Exception {
+		return (Boolean) getPreferenceValue("ShowDebug", Boolean.class);
+	}
+
+	/**
+	 * Invoke {@link #storePreferences} to persist these changes
+	 */
+	public void setShowDebug(Boolean showDebug) throws Exception {
+		setPreferenceValue("ShowDebug", showDebug);
+	}
+
+	/**
+	 * The algorithm for this 'smart' preference getter is:
+	 * 1) Check the Request Map (skip this step if it isn't a 'smart' preference)
+	 * 2) Check the Member variable
+	 * 3) Fall back to the PortletPreferences
+	 */
+	public String getReferenceTypeID() throws Exception {
+		return (String) getPreferenceValue("ReferenceTypeID", String.class);
+	}
+
+	/**
+	 * Invoke {@link #storePreferences} to persist these changes
+	 */
+	public void setReferenceTypeID(String referenceTypeID) throws Exception {
+		setPreferenceValue("ReferenceTypeID", referenceTypeID);
+	}
+}

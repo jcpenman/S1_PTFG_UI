@@ -1,0 +1,9 @@
+#Task App Properties
+#Thu May 07 14:25:04 BST 2009
+41980F48-93E7-8E9B-AF58-3781AC402679.taskInboxResultsPortlet=LearnerApplicationInboxResults
+41980F48-93E7-8E9B-AF58-3781AC402679.taskStartPortlet=LearnerApplicationTaskStart
+41980F48-93E7-8E9B-AF58-3781AC402679.taskViewPortlet=LearnerApplicationView
+A8F71658-E953-C566-065B-ED93D2AA172E.taskInboxBarPortlet=LearnerApplicationQAInboxBar
+A8F71658-E953-C566-065B-ED93D2AA172E.taskInboxResultsPortlet=LearnerApplicationQAInboxResults
+A8F71658-E953-C566-065B-ED93D2AA172E.taskViewPortlet=LearnerApplicationQAView
+41980F48-93E7-8E9B-AF58-3781AC402679.taskInboxBarPortlet=LearnerApplicationInboxBar

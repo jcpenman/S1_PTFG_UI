@@ -1,0 +1,229 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='ProviderCorrespondenceQATaskStartDefaultviewView' />
+  <property name='preferencesBean' value='ProviderCorrespondenceQATaskStart' />
+  <design-time-attribute name='portlet' value='ProviderCorrespondenceQATaskStart' />
+  <design-time-attribute name='taskTypeID' value='0ACD325B-E1ED-A864-FA67-E87BFFD60BF0' />
+  <design-time-attribute name='taskPortletType' value='taskStart' />
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='taskStartForm' />
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='id' value='statusDialog' />
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='statusDialog' />
+          <property name='value' value='#{ProviderCorrespondenceQATaskStart.portletResourcesProvider[&quot;start.dialog.button.ok&quot;]}' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='statusPanel' />
+        <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+          <design-time-attribute name='rolledUp' value='true' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputLink' renderer-type='javax.faces.Link'>
+          <design-time-attribute name='rolledUp' value='true' />
+          <property name='rendered' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskInfo.taskURL != null}' />
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskInfo.taskURL}' />
+          <control component-type='javax.faces.HtmlOutputFormat' renderer-type='javax.faces.Format'>
+            <property name='value' value='#{ProviderCorrespondenceQATaskStart.portletResourcesProvider[&quot;start.dialog.link.text&quot;]}' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <property name='label' value='correspondence' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Il Ref Num' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.correspondence.ilRefNum}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Lp ID' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.correspondence.lpID}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Session Code' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.correspondence.sessionCode}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Batch Type Code' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.correspondence.batchTypeCode}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Document Type' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.correspondence.documentType}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Rel Type' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.correspondence.relType}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='User ID' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.correspondence.userID}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Qa ID' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.correspondence.qaID}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Route To Finance' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.correspondence.routeToFinance}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Received Date' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.correspondence.receivedDate}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.PropertySubmit' renderer-type='com.webmethods.caf.faces.panel.PropertySubmit'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.queueNewTask}' />
+          <property name='id' value='startTaskCommandButton' />
+          <property name='onclick' value='CAF.model(&quot;#{ProviderCorrespondenceQATaskStartDefaultviewView.clientIds[&quot;statusDialog&quot;]}&quot;).show()' />
+          <property name='refresh' value='statusPanel' />
+          <property name='value' value='#{ProviderCorrespondenceQATaskStart.portletResourcesProvider[&quot;start.dialog.button.start&quot;]}' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+          <property name='action' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.doReturnURL}' />
+          <property name='rendered' value='#{not empty ProviderCorrespondenceQATaskStart.returnUrl}' />
+          <property name='value' value='#{ProviderCorrespondenceQATaskStart.portletResourcesProvider[&quot;start.dialog.button.return&quot;]}' />
+        </control>
+      </facet>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <property name='label' value='taskData' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='User ID' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.userID}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Qa ID' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.qaID}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Task Type' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.taskType}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Date Received' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.dateReceived}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Due Date' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.dueDate}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Name' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.name}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Task Status' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.taskStatus}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Route From' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.routeFrom}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Route To' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.routeTo}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='DOB' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.dob}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Postcode' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.postcode}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Route To Finance' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.routeToFinance}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Qa Approved' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.qaApproved}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Reference ID' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{ProviderCorrespondenceQATaskStartDefaultviewView.providerCorrespondenceQA.taskData.taskData.referenceID}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

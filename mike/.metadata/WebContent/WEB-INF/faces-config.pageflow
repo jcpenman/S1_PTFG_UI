@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pageflow:Pageflow xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:pageflow="http://www.sybase.com/suade/pageflow" id="pf12149844977650" configfile="/mike/WebContent/WEB-INF/faces-config.xml">
+  <nodes xsi:type="pageflow:PFPage" name="Edm/*" x="122" y="178" id="pf12150893379940" referenceLink="//@navigationRule.0/@fromViewId|" outlinks="pf12150893379941" path="Edm/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Edm/default.view" x="338" y="178" id="pf12150893379942" referenceLink="//@navigationRule.0/@navigationCase.0/@toViewId|" inlinks="pf12150893379941" path="/Edm/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="Navigation/*" x="122" y="562" id="pf12175073835570" referenceLink="//@navigationRule.1/@fromViewId|" outlinks="pf12175073835571" path="Navigation/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Navigation/default.view" x="338" y="562" id="pf12175073835572" referenceLink="//@navigationRule.1/@navigationCase.0/@toViewId|" inlinks="pf12175073835571" path="/Navigation/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="Documentregister/*" x="122" y="946" id="pf12199275069741" referenceLink="//@navigationRule.4/@fromViewId|" outlinks="pf12199275069742 pf12342661343690" path="Documentregister/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Documentregister/default.view" x="338" y="946" id="pf12199275069743" referenceLink="//@navigationRule.4/@navigationCase.0/@toViewId|" inlinks="pf12199275069742 pf12342661343690" path="/Documentregister/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="Documentregisterportlet/*" x="122" y="1330" id="pf12199275069744" referenceLink="//@navigationRule.3/@fromViewId|" outlinks="pf12199275069745" path="Documentregisterportlet/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Documentregisterportlet/default.view" x="338" y="1330" id="pf12199275069746" referenceLink="//@navigationRule.3/@navigationCase.0/@toViewId|" inlinks="pf12199275069745" path="/Documentregisterportlet/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="Caseworkernotes/*" x="122" y="1714" id="pf12342661343701" referenceLink="//@navigationRule.5/@fromViewId|" outlinks="pf12342661343702" path="Caseworkernotes/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="Caseworkernotes/default.view" x="338" y="1714" id="pf12342661343703" referenceLink="//@navigationRule.5/@navigationCase.0/@toViewId|" inlinks="pf12342661343702" path="/Caseworkernotes/default.view"/>
+  <links id="pf12150893379941" target="pf12150893379942" source="pf12150893379940" outcome="default"/>
+  <links id="pf12175073835571" target="pf12175073835572" source="pf12175073835570" outcome="default"/>
+  <links id="pf12199275069742" target="pf12199275069743" source="pf12199275069741" outcome="default"/>
+  <links id="pf12199275069745" target="pf12199275069746" source="pf12199275069744" outcome="default"/>
+  <links id="pf12342661343690" target="pf12199275069743" source="pf12199275069741" outcome="default"/>
+  <links id="pf12342661343702" target="pf12342661343703" source="pf12342661343701" outcome="default"/>
+</pageflow:Pageflow>

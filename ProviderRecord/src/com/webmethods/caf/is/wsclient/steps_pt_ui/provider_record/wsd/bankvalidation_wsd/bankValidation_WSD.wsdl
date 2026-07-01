@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/bankValidation_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="bankValidation_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/bankValidation_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/bankValidation_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/bankValidation_WSD">
+          <xsd:complexType name="grangeChecker">
+            <xsd:sequence>
+              <xsd:element name="args" nillable="true" type="tns:args" minOccurs="0"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="args">
+            <xsd:sequence>
+              <xsd:element name="sort" nillable="true" type="xsd:string"/>
+              <xsd:element name="account" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="grangeCheckerResponse">
+            <xsd:sequence>
+              <xsd:element name="resultMsg" nillable="true" type="xsd:string"/>
+              <xsd:element name="resultCode" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="grangeChecker" type="tns:grangeChecker"/>
+			<xsd:element name="grangeCheckerResponse" type="tns:grangeCheckerResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="bankValidation_WSD_PortType_grangeChecker">
+    <wsdl:part name="parameters" element="tns:grangeChecker">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="bankValidation_WSD_PortType_grangeCheckerResponse">
+    <wsdl:part name="parameters" element="tns:grangeCheckerResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="bankValidation_WSD_PortType">
+    <wsdl:operation name="grangeChecker">
+      <wsdl:input message="tns:bankValidation_WSD_PortType_grangeChecker">
+    </wsdl:input>
+      <wsdl:output message="tns:bankValidation_WSD_PortType_grangeCheckerResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Provider_Record_WSD_bankValidation_WSD_Binder" type="tns:bankValidation_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="grangeChecker">
+      <soap:operation soapAction="STEPS_PT_UI_Provider_Record_WSD_bankValidation_WSD_Binder_grangeChecker" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="bankValidation_WSD">
+    <wsdl:port name="STEPS_PT_UI_Provider_Record_WSD_bankValidation_WSD_Port" binding="tns:STEPS_PT_UI_Provider_Record_WSD_bankValidation_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.Provider_Record.WSD:bankValidation_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://gv37eda/STEPS_PT_UI/Search/WSD/TaskProviderSearchQuery" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="TaskProviderSearchQuery" targetNamespace="http://gv37eda/STEPS_PT_UI/Search/WSD/TaskProviderSearchQuery">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://gv37eda/STEPS_PT_UI/Search/WSD/TaskProviderSearchQuery" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://gv37eda/STEPS_PT_UI/Search/WSD/TaskProviderSearchQuery">
+          
+          <xsd:complexType name="TaskProviderSearchQuery">
+            <xsd:sequence>
+              <xsd:element name="ProviderID" nillable="true" type="xsd:string"/>
+              <xsd:element name="ProviderName" nillable="true" type="xsd:string"/>
+              <xsd:element name="MaxResults" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="TaskProviderSearchQueryResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="FinalList" nillable="true" type="tns:ArrayOfTaskProviderSearchResultsList"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="TaskProviderSearchResultsList">
+            <xsd:sequence>
+              <xsd:element name="rowID" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="parentRowID" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="nodeName" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="reference_id" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="no_tasks" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="name" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="TaskID" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="assignedToList" nillable="true" type="tns:ArrayOfstring" minOccurs="0"/>
+              <xsd:element name="acceptedByList" nillable="true" type="tns:ArrayOfstring" minOccurs="0"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfstring">
+<xsd:sequence>
+			<xsd:element name="ArrayOfstringItem" type="xsd:string" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfTaskProviderSearchResultsList">
+<xsd:sequence>
+			<xsd:element name="ArrayOfTaskProviderSearchResultsListItem" type="tns:TaskProviderSearchResultsList" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+          <xsd:complexType name="svcException">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="TaskProviderSearchQuery" type="tns:TaskProviderSearchQuery"/>
+			<xsd:element name="TaskProviderSearchQueryResponse" type="tns:TaskProviderSearchQueryResponse"/>
+			<xsd:element name="svcException" type="tns:svcException"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="TaskProviderSearchQuery_PortType_TaskProviderSearchQueryResponse">
+    <wsdl:part name="parameters" element="tns:TaskProviderSearchQueryResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="TaskProviderSearchQuery_PortType_TaskProviderSearchQuery">
+    <wsdl:part name="parameters" element="tns:TaskProviderSearchQuery">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="svcException">
+  </wsdl:message>
+  <wsdl:portType name="TaskProviderSearchQuery_PortType">
+    <wsdl:operation name="TaskProviderSearchQuery">
+      <wsdl:input message="tns:TaskProviderSearchQuery_PortType_TaskProviderSearchQuery">
+    </wsdl:input>
+      <wsdl:output message="tns:TaskProviderSearchQuery_PortType_TaskProviderSearchQueryResponse">
+    </wsdl:output>
+      <wsdl:fault name="svcException" message="tns:svcException">
+    </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Search_WSD_TaskProviderSearchQuery_Binder" type="tns:TaskProviderSearchQuery_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="TaskProviderSearchQuery">
+      <soap:operation soapAction="STEPS_PT_UI_Search_WSD_TaskProviderSearchQuery_Binder_TaskProviderSearchQuery" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+      <wsdl:fault name="svcException">
+        <soap:fault name="svcException" use="literal"/>
+      </wsdl:fault>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="TaskProviderSearchQuery">
+    <wsdl:port name="STEPS_PT_UI_Search_WSD_TaskProviderSearchQuery_Port" binding="tns:STEPS_PT_UI_Search_WSD_TaskProviderSearchQuery_Binder">
+      <soap:address location="http://gv37eda:5555/ws/STEPS_PT_UI.Search.WSD:TaskProviderSearchQuery"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

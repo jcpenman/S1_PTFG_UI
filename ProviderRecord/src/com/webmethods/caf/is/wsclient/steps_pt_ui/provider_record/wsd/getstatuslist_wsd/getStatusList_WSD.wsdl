@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/getStatusList_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getStatusList_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/getStatusList_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/getStatusList_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/getStatusList_WSD">
+          
+          <xsd:complexType name="getStatusArray">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getStatusArrayResponse">
+            <xsd:sequence>
+              <xsd:element name="getStatusArrayDoc" nillable="true" type="tns:ArrayOfgetStatusArrayDoc"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getStatusArrayDoc">
+            <xsd:sequence>
+              <xsd:element name="id" nillable="true" type="xsd:string"/>
+              <xsd:element name="description" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfgetStatusArrayDoc">
+<xsd:sequence>
+			<xsd:element name="ArrayOfgetStatusArrayDocItem" type="tns:getStatusArrayDoc" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getStatusArray" type="tns:getStatusArray"/>
+			<xsd:element name="getStatusArrayResponse" type="tns:getStatusArrayResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getStatusList_WSD_PortType_getStatusArrayResponse">
+    <wsdl:part name="parameters" element="tns:getStatusArrayResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getStatusList_WSD_PortType_getStatusArray">
+    <wsdl:part name="parameters" element="tns:getStatusArray">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getStatusList_WSD_PortType">
+    <wsdl:operation name="getStatusArray">
+      <wsdl:input message="tns:getStatusList_WSD_PortType_getStatusArray">
+    </wsdl:input>
+      <wsdl:output message="tns:getStatusList_WSD_PortType_getStatusArrayResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Provider_Record_WSD_getStatusList_WSD_Binder" type="tns:getStatusList_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getStatusArray">
+      <soap:operation soapAction="STEPS_PT_UI_Provider_Record_WSD_getStatusList_WSD_Binder_getStatusArray" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getStatusList_WSD">
+    <wsdl:port name="STEPS_PT_UI_Provider_Record_WSD_getStatusList_WSD_Port" binding="tns:STEPS_PT_UI_Provider_Record_WSD_getStatusList_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.Provider_Record.WSD:getStatusList_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

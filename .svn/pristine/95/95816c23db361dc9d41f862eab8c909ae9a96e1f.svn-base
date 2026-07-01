@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getPTFGVersion_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI_Common.Footer.WSD:getPTFGVersion_WSD" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI_Common.Footer.WSD:getPTFGVersion_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/STEPS_PT_UI_Common.Footer.WSD:getPTFGVersion_WSD" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI_Common.Footer.WSD:getPTFGVersion_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="getPTFGVersion" type="tns:getPTFGVersion"/>
+          <xsd:element name="getPTFGVersionResponse" type="tns:getPTFGVersionResponse"/>
+          <xsd:complexType name="getPTFGVersion">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getPTFGVersionResponse">
+            <xsd:sequence>
+              <xsd:element name="specification" nillable="true" type="xsd:string"/>
+              <xsd:element name="implementation" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getPTFGVersion_WSD_PortType_getPTFGVersion">
+    <wsdl:part name="parameters" element="tns:getPTFGVersion">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getPTFGVersion_WSD_PortType_getPTFGVersionResponse">
+    <wsdl:part name="parameters" element="tns:getPTFGVersionResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getPTFGVersion_WSD_PortType">
+    <wsdl:operation name="getPTFGVersion">
+      <wsdl:input message="tns:getPTFGVersion_WSD_PortType_getPTFGVersion">
+    </wsdl:input>
+      <wsdl:output message="tns:getPTFGVersion_WSD_PortType_getPTFGVersionResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Common_Footer_WSD_getPTFGVersion_WSD_Binder" type="tns:getPTFGVersion_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getPTFGVersion">
+      <soap:operation soapAction="STEPS_PT_UI_Common_Footer_WSD_getPTFGVersion_WSD_Binder_getPTFGVersion" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_PT_UI_Common.Footer.WSD.getPTFGVersion_WSD">
+    <wsdl:port name="STEPS_PT_UI_Common_Footer_WSD_getPTFGVersion_WSD_Port" binding="tns:STEPS_PT_UI_Common_Footer_WSD_getPTFGVersion_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI_Common.Footer.WSD:getPTFGVersion_WSD/STEPS_PT_UI_Common_Footer_WSD_getPTFGVersion_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

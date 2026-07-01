@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/getTypeList_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getTypeList_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/getTypeList_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/getTypeList_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/getTypeList_WSD">
+          
+          <xsd:complexType name="getTypeArray">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getTypeArrayResponse">
+            <xsd:sequence>
+              <xsd:element name="getTypeArrayDoc" nillable="true" type="tns:ArrayOfgetTypeArrayDoc"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getTypeArrayDoc">
+            <xsd:sequence>
+              <xsd:element name="id" nillable="true" type="xsd:string"/>
+              <xsd:element name="description" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfgetTypeArrayDoc">
+<xsd:sequence>
+			<xsd:element name="ArrayOfgetTypeArrayDocItem" type="tns:getTypeArrayDoc" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getTypeArray" type="tns:getTypeArray"/>
+			<xsd:element name="getTypeArrayResponse" type="tns:getTypeArrayResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getTypeList_WSD_PortType_getTypeArray">
+    <wsdl:part name="parameters" element="tns:getTypeArray">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getTypeList_WSD_PortType_getTypeArrayResponse">
+    <wsdl:part name="parameters" element="tns:getTypeArrayResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getTypeList_WSD_PortType">
+    <wsdl:operation name="getTypeArray">
+      <wsdl:input message="tns:getTypeList_WSD_PortType_getTypeArray">
+    </wsdl:input>
+      <wsdl:output message="tns:getTypeList_WSD_PortType_getTypeArrayResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Provider_Record_WSD_getTypeList_WSD_Binder" type="tns:getTypeList_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getTypeArray">
+      <soap:operation soapAction="STEPS_PT_UI_Provider_Record_WSD_getTypeList_WSD_Binder_getTypeArray" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getTypeList_WSD">
+    <wsdl:port name="STEPS_PT_UI_Provider_Record_WSD_getTypeList_WSD_Port" binding="tns:STEPS_PT_UI_Provider_Record_WSD_getTypeList_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.Provider_Record.WSD:getTypeList_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

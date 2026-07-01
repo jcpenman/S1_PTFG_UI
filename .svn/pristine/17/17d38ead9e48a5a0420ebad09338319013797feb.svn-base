@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/getNextPaymentDate_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getNextPaymentDate_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/getNextPaymentDate_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/getNextPaymentDate_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/getNextPaymentDate_WSD">
+          <xsd:complexType name="getNextPaymentDate">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getNextPaymentDateResponse">
+            <xsd:sequence>
+              <xsd:element name="payment_date" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="getNextPaymentDate" type="tns:getNextPaymentDate"/>
+			<xsd:element name="getNextPaymentDateResponse" type="tns:getNextPaymentDateResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getNextPaymentDate_WSD_PortType_getNextPaymentDate">
+    <wsdl:part name="parameters" element="tns:getNextPaymentDate">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getNextPaymentDate_WSD_PortType_getNextPaymentDateResponse">
+    <wsdl:part name="parameters" element="tns:getNextPaymentDateResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getNextPaymentDate_WSD_PortType">
+    <wsdl:operation name="getNextPaymentDate">
+      <wsdl:input message="tns:getNextPaymentDate_WSD_PortType_getNextPaymentDate">
+    </wsdl:input>
+      <wsdl:output message="tns:getNextPaymentDate_WSD_PortType_getNextPaymentDateResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Provider_Record_WSD_getNextPaymentDate_WSD_Binder" type="tns:getNextPaymentDate_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getNextPaymentDate">
+      <soap:operation soapAction="STEPS_PT_UI_Provider_Record_WSD_getNextPaymentDate_WSD_Binder_getNextPaymentDate" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getNextPaymentDate_WSD">
+    <wsdl:port name="STEPS_PT_UI_Provider_Record_WSD_getNextPaymentDate_WSD_Port" binding="tns:STEPS_PT_UI_Provider_Record_WSD_getNextPaymentDate_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.Provider_Record.WSD:getNextPaymentDate_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

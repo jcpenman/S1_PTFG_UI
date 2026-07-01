@@ -1,0 +1,367 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='MaintainCTDefaultviewView' />
+  <property name='preferencesBean' value='MaintainCT' />
+  <design-time-attribute name='portlet' value='MaintainCT' />
+  <design-time-attribute name='convertedFile' value='true' />
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <design-time-attribute name='rolledUp' value='false' />
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='MaintainCTForm' />
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='staticRow' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='staticCell' />
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText8' />
+          <property name='style' value='font-size:20px;' />
+          <property name='value' value='Maintain Payment Dates' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='id' value='propertyGroup1' />
+          <property name='label' value='PTFG Maintain Fee Payment Dates' />
+          <facet name='label'>
+            <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+              <property name='disabledClass' value='disabled' />
+              <property name='enabledClass' value='enabled' />
+              <property name='id' value='htmlSelectOneMenu' />
+              <property name='value' value='#{MaintainCTDefaultviewView.getCourseTypes.parameters.getCourseTypes.session_code}' />
+              <property name='width' value='input20' />
+              <control component-type='javax.faces.SelectItem' renderer-type=''>
+                <property name='id' value='allSelectItem' />
+                <property name='itemLabel' value='All' />
+              </control>
+              <control component-type='javax.faces.SelectItems' renderer-type=''>
+                <property name='value' value='#{MaintainCTDefaultviewView.sessionCodesProvider}' />
+              </control>
+            </control>
+          </facet>
+          <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+            <property name='footerClass' value='portlet-section-footer' />
+            <property name='headerClass' value='portlet-section-subheader' />
+            <property name='id' value='asyncTable' />
+            <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+            <property name='rows' value='10' />
+            <property name='selectedRowClass' value='portlet-section-selected' />
+            <property name='value' value='#{MaintainCTDefaultviewView.courseTypesProvider}' />
+            <property name='var' value='courseType' />
+            <property name='width' value='100%' />
+            <facet name='footer'>
+              <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+                <property name='id' value='prevNext' />
+                <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                  <property name='id' value='blockPanel' />
+                  <property name='style' value='text-align:center;' />
+                  <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                    <property name='id' value='dataTotal' />
+                  </control>
+                </control>
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.table.HiddenColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='id' value='htmlTableColumn1' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText' />
+                <property name='value' value='#{courseType.course_type_id}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='align' value='left' />
+              <property name='id' value='htmlTableColumn2' />
+              <property name='label' value='Course_type_desc' />
+              <property name='sort' value='#{courseType.course_type_desc}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText2' />
+                  <property name='value' value='Fee Payment Date Description' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <validator validator-id='javax.faces.Length'>
+                  <property name='maximum' value='20' />
+                </validator>
+                <property name='id' value='htmlInputText' />
+                <property name='value' value='#{courseType.course_type_desc}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='id' value='column' />
+              <property name='label' value='Session_code' />
+              <property name='sort' value='#{courseType.session_code}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='value' value='Session Code' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='value' value='#{courseType.session_code}' />
+                <property name='width' value='input8' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='align' value='center' />
+              <property name='id' value='htmlTableColumn3' />
+              <property name='label' value='Bacs_payment_date' />
+              <property name='sort' value='#{courseType.bacs_payment_date}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText3' />
+                  <property name='value' value='Bacs payment date' />
+                </control>
+              </facet>
+              <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+                <converter converter-id='javax.faces.DateTime'>
+                  <property name='pattern' value='#{user.profile[&quot;user.default.date.format&quot;]}' />
+                </converter>
+                <property name='id' value='dateInput' />
+                <property name='pattern' value='dd/MM/yyyy' />
+                <property name='showTime' value='false' />
+                <property name='showTimezone' value='false' />
+                <property name='value' value='#{courseType.bacs_payment_date}' />
+                <property name='width' value='input6' />
+              </control>
+              <control component-type='com.webmethods.caf.faces.table.SelectRowOnClick' renderer-type='com.webmethods.caf.faces.table.SelectRowOnClick'>
+                <property name='id' value='selectRowOnClick' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='align' value='center' />
+              <property name='id' value='htmlTableColumn4' />
+              <property name='label' value='Fee_cut_off_date' />
+              <property name='sort' value='#{courseType.fee_cut_off_date}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText4' />
+                  <property name='value' value='Fee cut off date' />
+                </control>
+              </facet>
+              <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+                <converter converter-id='javax.faces.DateTime'>
+                  <property name='pattern' value='#{user.profile[&quot;user.default.date.format&quot;]}' />
+                </converter>
+                <property name='id' value='dateInput1' />
+                <property name='pattern' value='dd/MM/yyyy' />
+                <property name='showTime' value='false' />
+                <property name='showTimezone' value='false' />
+                <property name='value' value='#{courseType.fee_cut_off_date}' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='align' value='center' />
+              <property name='id' value='htmlTableColumn5' />
+              <property name='label' value='Fee_period_start' />
+              <property name='sort' value='#{courseType.fee_period_start}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText5' />
+                  <property name='value' value='Fee period start' />
+                </control>
+              </facet>
+              <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+                <converter converter-id='javax.faces.DateTime'>
+                  <property name='pattern' value='#{user.profile[&quot;user.default.date.format&quot;]}' />
+                </converter>
+                <property name='id' value='dateInput2' />
+                <property name='pattern' value='dd/MM/yyyy' />
+                <property name='showTime' value='false' />
+                <property name='showTimezone' value='false' />
+                <property name='value' value='#{courseType.fee_period_start}' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='align' value='center' />
+              <property name='id' value='htmlTableColumn6' />
+              <property name='label' value='Fee_period_end' />
+              <property name='sort' value='#{courseType.fee_period_end}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText6' />
+                  <property name='value' value='Fee period end' />
+                </control>
+              </facet>
+              <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+                <converter converter-id='javax.faces.DateTime'>
+                  <property name='pattern' value='#{user.profile[&quot;user.default.date.format&quot;]}' />
+                </converter>
+                <property name='id' value='dateInput3' />
+                <property name='pattern' value='dd/MM/yyyy' />
+                <property name='showTime' value='false' />
+                <property name='value' value='#{courseType.fee_period_end}' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='align' value='center' />
+              <property name='id' value='htmlTableColumn7' />
+              <property name='label' value='Submitted_date' />
+              <property name='sort' value='#{courseType.submitted_date}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText7' />
+                  <property name='value' value='Submitted date' />
+                </control>
+              </facet>
+              <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+                <converter converter-id='javax.faces.DateTime'>
+                  <property name='pattern' value='#{user.profile[&quot;user.default.date.format&quot;]}' />
+                </converter>
+                <property name='id' value='dateInput4' />
+                <property name='pattern' value='dd/MM/yyyy' />
+                <property name='showTime' value='false' />
+                <property name='showTimezone' value='false' />
+                <property name='value' value='#{courseType.submitted_date}' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='align' value='center' />
+              <property name='id' value='htmlTableColumn8' />
+              <property name='label' value='Batch_run_date' />
+              <property name='sort' value='#{courseType.batch_run_date}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText8' />
+                  <property name='value' value='Batch run date' />
+                </control>
+              </facet>
+              <control component-type='com.webmethods.caf.faces.input.DateInput' renderer-type='com.webmethods.caf.faces.input.DateInput'>
+                <converter converter-id='javax.faces.DateTime'>
+                  <property name='pattern' value='#{user.profile[&quot;user.default.date.format&quot;]}' />
+                </converter>
+                <property name='id' value='dateInput5' />
+                <property name='pattern' value='dd/MM/yyyy' />
+                <property name='showTime' value='false' />
+                <property name='showTimezone' value='false' />
+                <property name='value' value='#{courseType.batch_run_date}' />
+                <property name='width' value='input6' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='align' value='center' />
+              <property name='id' value='htmlTableColumn' />
+              <control component-type='com.webmethods.caf.faces.command.async.Link' renderer-type='com.webmethods.caf.faces.command.async.Link'>
+                <property name='action' value='#{MaintainCTDefaultviewView.cLSetAndUpdate}' signature='java.lang.String action()' />
+                <property name='id' value='link' />
+                <property name='value' value='Update' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='align' value='center' />
+              <property name='id' value='htmlTableColumn9' />
+              <property name='label' value='Last_updated_by' />
+              <property name='sort' value='#{courseType.last_updated_by}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText10' />
+                  <property name='value' value='Last updated by' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText9' />
+                <property name='value' value='#{courseType.last_updated_by}' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.table.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='align' value='center' />
+              <property name='id' value='htmlTableColumn10' />
+              <property name='label' value='Last_updated_on' />
+              <property name='sort' value='#{courseType.last_updated_on}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='htmlOutputText12' />
+                  <property name='value' value='Last updated on' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText11' />
+                <property name='value' value='#{courseType.last_updated_on}' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+            <property name='action' value='#{MaintainCTDefaultviewView.refreshTable}' signature='java.lang.String action()' />
+            <property name='id' value='button' />
+            <property name='value' value='Refresh Table' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow1' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell1' />
+        <property name='width' value='100%' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='id' value='propertyGroup' />
+          <property name='label' value='ERROR GETTING FEE PAYMENT DATES' />
+          <property name='rendered' value='#{MaintainCTDefaultviewView.getCourseTypes.result.error_boolean==&apos;true&apos;}' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine' />
+            <property name='label' value='ERROR TEXT' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText' />
+              <property name='value' value='#{MaintainCTDefaultviewView.getCourseTypes.result.error_text}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine1' />
+            <property name='label' value='ERROR BOOLEAN' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText1' />
+              <property name='value' value='#{MaintainCTDefaultviewView.getCourseTypes.result.error_boolean}' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow3' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell3' />
+        <property name='width' value='100%' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='label' value='ERROR SETTING FEE PAYMENT DATES' />
+          <property name='rendered' value='#{MaintainCTDefaultviewView.setCourseType.result.error_boolean==&apos;true&apos;}' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine2' />
+            <property name='label' value='ERROR BOOLEAN' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText2' />
+              <property name='value' value='#{MaintainCTDefaultviewView.setCourseType.result.error_boolean}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine4' />
+            <property name='label' value='ERROR TEXT' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText4' />
+              <property name='value' value='#{MaintainCTDefaultviewView.setCourseType.result.error_text}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine3' />
+            <property name='label' value='ROW COUNT' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText3' />
+              <property name='value' value='#{MaintainCTDefaultviewView.setCourseType.result.row_count}' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='staticRow7' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell10' />
+      </control>
+    </control>
+  </control>
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+</view>

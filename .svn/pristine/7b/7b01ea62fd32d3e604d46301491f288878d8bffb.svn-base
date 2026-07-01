@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='EditRequestWithAdHocQADefaultviewView' />
+  <property name='preferencesBean' value='EditRequestWithAdHocQA' />
+  <design-time-attribute name='portlet' value='EditRequestWithAdHocQA' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='rendered' value='false' />
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='editRequestWithAdHocQAForm' />
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell' />
+        <property name='width' value='100%' />
+        <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+          <property name='action' value='#{EditRequestWithAdHocQADefaultviewView.editModeRequested}' />
+          <property name='disabled' value='#{!EditRequestWithAdHocQADefaultviewView.editRequestWithAdHocQA.canRequestEdit || EditRequestWithAdHocQADefaultviewView.editRequestWithAdHocQA.editModeRequested}' />
+          <property name='id' value='htmlCommandButton' />
+          <property name='value' value='Update Record' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='rendered' value='false' />
+          <property name='value' value='#{EditRequestWithAdHocQADefaultviewView.fs_triggeradhocqa.endpointAddress}' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='label' value='Output Results' />
+          <property name='rendered' value='#{EditRequestWithAdHocQADefaultviewView.fs_triggeradhocqa.result.error_boolean==&apos;true&apos;}' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Error_boolean' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{EditRequestWithAdHocQADefaultviewView.fs_triggeradhocqa.result.error_boolean}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Error_text' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{EditRequestWithAdHocQADefaultviewView.fs_triggeradhocqa.result.error_text}' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow2' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell2' />
+        <property name='rendered' value='#{EditRequestWithAdHocQADefaultviewView.editRequestWithAdHocQA.showDebug}' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow8' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell8' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText10' />
+              <property name='style' value='margin-right:10px;' />
+              <property name='value' value='Reference ID Property' />
+            </control>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <converter converter-id='javax.faces.Boolean'>
+              </converter>
+              <property name='id' value='htmlOutputText11' />
+              <property name='value' value='#{EditRequestWithAdHocQADefaultviewView.referenceIDProperty}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow1' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell1' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText1' />
+              <property name='style' value='margin-right:10px;' />
+              <property name='value' value='Edit Mode Requested' />
+            </control>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <converter converter-id='javax.faces.Boolean'>
+              </converter>
+              <property name='value' value='#{EditRequestWithAdHocQADefaultviewView.editRequestWithAdHocQA.editModeRequested}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow3' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell3' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText' />
+              <property name='style' value='margin-right:10px;' />
+              <property name='value' value='Can Request Edit' />
+            </control>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <converter converter-id='javax.faces.Boolean'>
+              </converter>
+              <property name='value' value='#{EditRequestWithAdHocQADefaultviewView.editRequestWithAdHocQA.canRequestEdit}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow5' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell5' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText4' />
+              <property name='style' value='margin-right:10px;' />
+              <property name='value' value='Reference ID' />
+            </control>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <converter converter-id='javax.faces.Boolean'>
+              </converter>
+              <property name='id' value='htmlOutputText5' />
+              <property name='value' value='#{EditRequestWithAdHocQADefaultviewView.editRequestWithAdHocQA.referenceID}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow6' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell6' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText6' />
+              <property name='style' value='margin-right:10px;' />
+              <property name='value' value='AdHoc QA Type' />
+            </control>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <converter converter-id='javax.faces.Boolean'>
+              </converter>
+              <property name='id' value='htmlOutputText7' />
+              <property name='value' value='#{EditRequestWithAdHocQADefaultviewView.editRequestWithAdHocQA.adHocQAType}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow7' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell7' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText8' />
+              <property name='style' value='margin-right:10px;' />
+              <property name='value' value='Show Debug' />
+            </control>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <converter converter-id='javax.faces.Boolean'>
+              </converter>
+              <property name='id' value='htmlOutputText9' />
+              <property name='value' value='#{EditRequestWithAdHocQADefaultviewView.editRequestWithAdHocQA.showDebug}' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

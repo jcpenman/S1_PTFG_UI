@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice isConnectionURL="http://localhost:5555" isService="STEPS_PT_UI.audit.WSD:getAuditInformation_WSD" name="getAuditInformation_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.audit.wsd.getauditinformation_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/audit/wsd/getauditinformation_wsd/getAuditInformation_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.audit.WSD:getAuditInformation_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.audit.wsd.getauditinformation_wsd.IgetAuditInformation_WSD_PortType">
+<wsclient managedBean="GetAuditList" operation="getAuditList"/>
+</wsproxy>
+</webservice>
+</wsclients>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="FS_insertFullRecordWrapper_WSD" targetNamespace="http://s5871v/STEPS_PT_UI.LearnerRegistration.WSD:FS_insertFullRecordWrapper" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://s5871v/STEPS_PT_UI.LearnerRegistration.WSD:FS_insertFullRecordWrapper" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://s5871v/STEPS_PT_UI.LearnerRegistration.WSD:FS_insertFullRecordWrapper" xmlns:tns="http://s5871v/STEPS_PT_UI.LearnerRegistration.WSD:FS_insertFullRecordWrapper" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="FS_insertFullRecordWrapper" type="tns:FS_insertFullRecordWrapper"/>
+          <xsd:complexType name="FS_insertFullRecordWrapper">
+            <xsd:sequence>
+              <xsd:element name="learnerId" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="FS_insertFullRecordWrapper_PortType_FS_insertFullRecordWrapper">
+    <wsdl:part name="parameters" element="tns:FS_insertFullRecordWrapper">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="FS_insertFullRecordWrapper_PortType">
+    <wsdl:operation name="FS_insertFullRecordWrapper">
+      <wsdl:input message="tns:FS_insertFullRecordWrapper_PortType_FS_insertFullRecordWrapper">
+    </wsdl:input>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_LearnerRegistration_WSD_FS_insertFullRecordWrapper_Binder" type="tns:FS_insertFullRecordWrapper_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="FS_insertFullRecordWrapper">
+      <soap:operation soapAction="STEPS_PT_UI_LearnerRegistration_WSD_FS_insertFullRecordWrapper_Binder_FS_insertFullRecordWrapper" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_PT_UI.LearnerRegistration.WSD.FS_insertFullRecordWrapper_WSD">
+    <wsdl:port name="STEPS_PT_UI_LearnerRegistration_WSD_FS_insertFullRecordWrapper_Port" binding="tns:STEPS_PT_UI_LearnerRegistration_WSD_FS_insertFullRecordWrapper_Binder">
+      <soap:address location="http://s5871v:5555/ws/STEPS_PT_UI.LearnerRegistration.WSD:FS_insertFullRecordWrapper_WSD/STEPS_PT_UI_LearnerRegistration_WSD_FS_insertFullRecordWrapper_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

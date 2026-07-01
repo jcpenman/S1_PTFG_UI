@@ -1,0 +1,10 @@
+#Wed Apr 14 14:11:13 BST 2010
+eclipse.preferences.version=1
+encoding//WebContent/BooleanSetter/default.view=UTF-8
+encoding//WebContent/DelayedLogout/default.view=UTF-8
+encoding//WebContent/DropLock/default.view=UTF-8
+encoding//WebContent/EditRequest/default.view=UTF-8
+encoding//WebContent/EditRequestWithAdHocQA/default.view=UTF-8
+encoding//WebContent/ReferenceTypeSetter/default.view=UTF-8
+encoding//WebContent/RequestLock/default.view=UTF-8
+instance/org.eclipse.core.net/org.eclipse.core.net.hasMigrated=true

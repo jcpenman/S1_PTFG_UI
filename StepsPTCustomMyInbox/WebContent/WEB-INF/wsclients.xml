@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice authenticationMethod="-1" name="getAppTypes_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.getapptypes_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/tasks/wsd/getapptypes_wsd/getAppTypes_WSD.wsdl" wsdlURL="http://192.168.186.208:5555/ws/STEPS_PT_UI.Tasks.WSD:getAppTypes_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.getapptypes_wsd.IgetAppTypes_WSD_PortType">
+<wsclient managedBean="GetAppTypes" operation="getAppTypes"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\getapptypes_wsd\IgetAppTypes_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\getapptypes_wsd\getAppTypes_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\getapptypes_wsd\GenericDD.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\getapptypes_wsd\getAppTypesResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\getapptypes_wsd\getAppTypes.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\getapptypes_wsd\getAppTypes_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" name="getAppStatus_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.getappstatus_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/tasks/wsd/getappstatus_wsd/getAppStatus_WSD.wsdl" wsdlURL="http://192.168.186.208:5555/ws/STEPS_PT_UI.Tasks.WSD:getAppStatus_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.tasks.wsd.getappstatus_wsd.IgetAppStatus_WSD_PortType">
+<wsclient managedBean="GetAppStatus" operation="getAppStatus"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\getappstatus_wsd\IgetAppStatus_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\getappstatus_wsd\getAppStatus_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\getappstatus_wsd\GenericDD.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\getappstatus_wsd\getAppStatus.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\getappstatus_wsd\getAppStatusResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\is\wsclient\steps_pt_ui\tasks\wsd\getappstatus_wsd\getAppStatus_WSD.map</generatedfile>
+</webservice>
+</wsclients>

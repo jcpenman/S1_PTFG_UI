@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getApplications_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerNavigation/WSD/getApplications_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerNavigation/WSD/getApplications_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerNavigation/WSD/getApplications_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerNavigation/WSD/getApplications_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+          
+          <xsd:complexType name="getApplications">
+            <xsd:sequence>
+              <xsd:element name="learner_id_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getApplicationsResponse">
+            <xsd:sequence>
+              <xsd:element name="Applications" nillable="true" type="tns:ArrayOfApplication"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="Application">
+            <xsd:sequence>
+              <xsd:element name="learner_application_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="session_label" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfApplication">
+<xsd:sequence>
+			<xsd:element name="ArrayOfApplicationItem" type="tns:Application" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getApplications" type="tns:getApplications"/>
+			<xsd:element name="getApplicationsResponse" type="tns:getApplicationsResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getApplications_WSD_PortType_getApplications">
+    <wsdl:part name="parameters" element="tns:getApplications">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getApplications_WSD_PortType_getApplicationsResponse">
+    <wsdl:part name="parameters" element="tns:getApplicationsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getApplications_WSD_PortType">
+    <wsdl:operation name="getApplications">
+      <wsdl:input message="tns:getApplications_WSD_PortType_getApplications">
+    </wsdl:input>
+      <wsdl:output message="tns:getApplications_WSD_PortType_getApplicationsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_LearnerNavigation_WSD_getApplications_WSD_Binder" type="tns:getApplications_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getApplications">
+      <soap:operation soapAction="STEPS_PT_UI_LearnerNavigation_WSD_getApplications_WSD_Binder_getApplications" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getApplications_WSD">
+    <wsdl:port name="STEPS_PT_UI_LearnerNavigation_WSD_getApplications_WSD_Port" binding="tns:STEPS_PT_UI_LearnerNavigation_WSD_getApplications_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.LearnerNavigation.WSD:getApplications_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

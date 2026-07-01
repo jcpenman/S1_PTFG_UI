@@ -1,0 +1,516 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='LearnerApplicationTaskStartDefaultviewView' />
+  <property name='preferencesBean' value='LearnerApplicationTaskStart' />
+  <design-time-attribute name='portlet' value='LearnerApplicationTaskStart' />
+  <design-time-attribute name='taskTypeID' value='41980F48-93E7-8E9B-AF58-3781AC402679' />
+  <design-time-attribute name='taskPortletType' value='taskStart' />
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='taskStartForm' />
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='id' value='statusDialog' />
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='statusDialog' />
+          <property name='value' value='#{LearnerApplicationTaskStart.portletResourcesProvider[&quot;start.dialog.button.ok&quot;]}' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='statusPanel' />
+        <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+          <design-time-attribute name='rolledUp' value='true' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputLink' renderer-type='javax.faces.Link'>
+          <design-time-attribute name='rolledUp' value='true' />
+          <property name='rendered' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskInfo.taskURL != null}' />
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskInfo.taskURL}' />
+          <control component-type='javax.faces.HtmlOutputFormat' renderer-type='javax.faces.Format'>
+            <property name='value' value='#{LearnerApplicationTaskStart.portletResourcesProvider[&quot;start.dialog.link.text&quot;]}' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <property name='label' value='application' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <property name='label' value='Application' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='label' value='SectionA' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='ILARefNum' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.ilarefnum}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Title' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.title}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='OtherTitle' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.otherTitle}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Forename' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.forename}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Surname' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.surname}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='PostCode' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.postCode}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='HouseNum' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.houseNum}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='AddrLine1' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.addrLine1}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='AddrLine2' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.addrLine2}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='AddrLine3' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.addrLine3}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='AddrLine4' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.addrLine4}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Mailsort' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.mailsort}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='DOB' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.dob}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Gender' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.gender}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='PhoneNum' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.phoneNum}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='Email' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.email}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='LiveInScotland' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.liveInScotland}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='TempOutsideScotland' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionA.tempOutsideScotland}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='label' value='SectionB' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='GrossAnnualIncome' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionB.grossAnnualIncome}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='NoIncomeFlag' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionB.noIncomeFlag}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='JobseekersAllowanceFlag' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionB.jobseekersAllowanceFlag}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='CarersAllowanceFlag' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionB.carersAllowanceFlag}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='IncomeSupportFlag' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionB.incomeSupportFlag}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='PensionCreditFlag' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionB.pensionCreditFlag}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='IncapacityBenefitFlag' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionB.incapacityBenefitFlag}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='ChildTaxCreditFlag' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionB.childTaxCreditFlag}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='label' value='SectionC' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='FullInstitutionName' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.fullInstitutionName}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='FullCourseTitle' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.fullCourseTitle}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='FullQualificationLevel' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.fullQualificationLevel}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='NumCourseYears' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.numCourseYears}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='CurrentCourseYear' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.currentCourseYear}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='CourseEndDate' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.courseEndDate}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='FeesHelpFlag' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.feesHelpFlag}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='FeesHelpAmount' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.feesHelpAmount}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='CourseStartDate' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.courseStartDate}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='CourseFee' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.courseFee}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='EndorserSignedFlag' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.endorserSignedFlag}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='EndorserPosition' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.endorserPosition}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='EndorserStampedFlag' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.endorserStampedFlag}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='EndorsedDate' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionC.endorsedDate}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='label' value='SectionD' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='LearnerSignedFlag' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionD.learnerSignedFlag}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='DateSigned' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.application.application.sectionD.dateSigned}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <property name='label' value='taskData' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='User ID' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.userID}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Qa ID' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.qaID}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Task Type' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.taskType}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Date Received' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.dateReceived}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Due Date' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.dueDate}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Name' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.name}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Task Status' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.taskStatus}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Route From' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.routeFrom}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Route To' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.routeTo}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='DOB' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.dob}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Postcode' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.postcode}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Route To Finance' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.routeToFinance}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Qa Approved' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.qaApproved}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <property name='label' value='Reference ID' />
+        <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskData.taskData.referenceID}' />
+          <property name='width' value='input20' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <property name='label' value='#{LearnerApplicationTaskStart.portletResourcesProvider[&quot;start.dialog.newtask&quot;]}' />
+      <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+        <design-time-attribute name='rolledUp' value='true' />
+        <property name='for' value='optionalPanel' />
+        <property name='value' value='#{LearnerApplicationTaskStart.portletResourcesProvider[&quot;start.dialog.toggle.optional&quot;]}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.HideablePanel' renderer-type='com.webmethods.caf.faces.panel.HideablePanel'>
+        <design-time-attribute name='rolledUp' value='true' />
+        <property name='id' value='optionalPanel' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='#{LearnerApplicationTaskStart.portletResourcesProvider[&quot;start.dialog.text.name&quot;]}' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskInfo.name}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='#{LearnerApplicationTaskStart.portletResourcesProvider[&quot;start.dialog.text.desc&quot;]}' />
+            <control component-type='javax.faces.HtmlInputTextarea' renderer-type='javax.faces.Textarea'>
+              <property name='rows' value='3' />
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskInfo.description}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='#{LearnerApplicationTaskStart.portletResourcesProvider[&quot;start.dialog.text.priority&quot;]}' />
+            <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+              <property name='disabledClass' value='disabled' />
+              <property name='enabledClass' value='enabled' />
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskInfo.priority}' />
+              <property name='width' value='input20' />
+              <control component-type='javax.faces.SelectItems' renderer-type=''>
+                <property name='value' value='#{activePageBean.taskPriorityMapProvider}' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='label' value='#{LearnerApplicationTaskStart.portletResourcesProvider[&quot;start.dialog.text.customid&quot;]}' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='value' value='#{LearnerApplicationTaskStartDefaultviewView.learnerApplication.taskInfo.customTaskID}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.PropertySubmit' renderer-type='com.webmethods.caf.faces.panel.PropertySubmit'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{LearnerApplicationTaskStartDefaultviewView.queueNewTask}' />
+          <property name='id' value='startTaskCommandButton' />
+          <property name='onclick' value='CAF.model(&quot;#{LearnerApplicationTaskStartDefaultviewView.clientIds[&quot;statusDialog&quot;]}&quot;).show()' />
+          <property name='refresh' value='statusPanel' />
+          <property name='value' value='#{LearnerApplicationTaskStart.portletResourcesProvider[&quot;start.dialog.button.start&quot;]}' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+          <property name='action' value='#{LearnerApplicationTaskStartDefaultviewView.doReturnURL}' />
+          <property name='rendered' value='#{not empty LearnerApplicationTaskStart.returnUrl}' />
+          <property name='value' value='#{LearnerApplicationTaskStart.portletResourcesProvider[&quot;start.dialog.button.return&quot;]}' />
+        </control>
+      </facet>
+    </control>
+  </control>
+</view>

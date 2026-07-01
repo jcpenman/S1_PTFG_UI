@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="setLearnerApplication_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/setLearnerApplication_WSD" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/setLearnerApplication_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/setLearnerApplication_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/LearnerApplication/WSD/setLearnerApplication_WSD">
+          <xsd:complexType name="setLearnerApplication">
+            <xsd:sequence>
+              <xsd:element name="LearnerApplication" nillable="true" type="tns:LearnerApplicationIn"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="LearnerApplicationIn">
+            <xsd:sequence>
+              <xsd:element name="learner_application_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="course_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="course_type_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="provider_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="application_status_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="rejection_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="total_annual_income_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="tot_ann_inc_evid_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="no_income_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="no_income_evid_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="job_seekers_allowance_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="jsa_evid_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="income_support_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="inc_sup_evid_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="incapacity_benefit_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="inc_ben_evid_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="carers_allowance_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="carers_allowance_evid_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="pension_credit_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="pension_credit_evid_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="max_child_tax_credit_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="max_child_tc_evid_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="session_year_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="course_title_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="current_course_year_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="course_start_date_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="course_end_date_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="length_of_course_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="help_with_fees_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="help_amount_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="fee_requested_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="provider_signature_present_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="date_endorsed_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="stamped_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="learner_signature_present_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="date_signed_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="debt_status_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="comments_for_award_letter_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="endorsed_by_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="benefits_income_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="benefits_income_evid_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="emp_income_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="emp_income_evid_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="credits_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="self_emp_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="self_emp_evid_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="pension_income_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="pension_income_evid_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="employee_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="manual_fee_override_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="hold_lp_report_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="setLearnerApplicationResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="row_count" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="setLearnerApplication" type="tns:setLearnerApplication"/>
+			<xsd:element name="setLearnerApplicationResponse" type="tns:setLearnerApplicationResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="setLearnerApplication_WSD_PortType_setLearnerApplicationResponse">
+    <wsdl:part name="parameters" element="tns:setLearnerApplicationResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="setLearnerApplication_WSD_PortType_setLearnerApplication">
+    <wsdl:part name="parameters" element="tns:setLearnerApplication">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="setLearnerApplication_WSD_PortType">
+    <wsdl:operation name="setLearnerApplication">
+      <wsdl:input message="tns:setLearnerApplication_WSD_PortType_setLearnerApplication">
+    </wsdl:input>
+      <wsdl:output message="tns:setLearnerApplication_WSD_PortType_setLearnerApplicationResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_LearnerApplication_WSD_setLearnerApplication_WSD_Binder" type="tns:setLearnerApplication_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="setLearnerApplication">
+      <soap:operation soapAction="STEPS_PT_UI_LearnerApplication_WSD_setLearnerApplication_WSD_Binder_setLearnerApplication" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="setLearnerApplication_WSD">
+    <wsdl:port name="STEPS_PT_UI_LearnerApplication_WSD_setLearnerApplication_WSD_Port" binding="tns:STEPS_PT_UI_LearnerApplication_WSD_setLearnerApplication_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.LearnerApplication.WSD:setLearnerApplication_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

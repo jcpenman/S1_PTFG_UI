@@ -1,0 +1,33 @@
+<CONFIG>
+	<CONTEXT alias="9BB07479-AD29-5070-5137-8A38BB1BA292.task.app">
+		<folder name="Inbox" description="LearnerAdHocQARework Inbox" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.task.app.inbox" isTaskFolder="true">
+			<Mode type="sync">
+	            <page>
+	            	<row>
+	            		<column>
+	            			
+	            			<ila500adhocqa___learneradhocqareworkinboxbar 
+	                            name="Search For"
+	            				description="Search for LearnerAdHocQARework"
+	                            alias="9BB07479-AD29-5070-5137-8A38BB1BA292.task.app.inbox.bar">
+	                        </ila500adhocqa___learneradhocqareworkinboxbar>
+	                        
+	                        
+	                        <ila500adhocqa___learneradhocqareworkinboxresults
+	                            name="Task Results"
+	                            description="LearnerAdHocQARework search results"
+	                            alias="9BB07479-AD29-5070-5137-8A38BB1BA292.task.app.inbox.result"><relation
+	                            />
+								
+	                            <wiring name="queryString" portlet="9BB07479-AD29-5070-5137-8A38BB1BA292.task.app.inbox.bar" property="lastSearchState"/>
+	                            
+	                        </ila500adhocqa___learneradhocqareworkinboxresults>
+	                        
+	                    </column>
+	                </row>
+	                <hobos/>
+	            </page>
+	        </Mode>
+        </folder>
+    </CONTEXT>
+</CONFIG>

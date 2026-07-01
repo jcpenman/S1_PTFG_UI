@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='DelayedLogoutDefaultviewView' />
+  <property name='preferencesBean' value='DelayedLogout' />
+  <design-time-attribute name='portlet' value='DelayedLogout' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='delayedLogoutForm' />
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell' />
+        <control component-type='javax.faces.HtmlCommandLink' renderer-type='javax.faces.Link'>
+          <property name='action' value='#{DelayedLogoutDefaultviewView.refreshDelayedLogout}' />
+          <property name='id' value='htmlCommandLink' />
+          <property name='value' value='Logout' />
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

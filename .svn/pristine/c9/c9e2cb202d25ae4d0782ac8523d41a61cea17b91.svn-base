@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Summary/WSD/getCaseworkerNotes_WSD" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getCaseworkerNotes_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Summary/WSD/getCaseworkerNotes_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Summary/WSD/getCaseworkerNotes_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Summary/WSD/getCaseworkerNotes_WSD">
+          
+          <xsd:complexType name="getCaseworkerNotes">
+            <xsd:sequence>
+              <xsd:element name="learner_id_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getCaseworkerNotesResponse">
+            <xsd:sequence>
+              <xsd:element name="CaseworkerNotes" nillable="true" type="tns:ArrayOfCaseworkerNotes"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="CaseworkerNotes">
+            <xsd:sequence>
+              <xsd:element name="row_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="description" nillable="true" type="xsd:string"/>
+              <xsd:element name="note_date" nillable="true" type="xsd:string"/>
+              <xsd:element name="session_year" nillable="true" type="xsd:string"/>
+              <xsd:element name="note_text" nillable="true" type="xsd:string" minOccurs="0"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfCaseworkerNotes">
+<xsd:sequence>
+			<xsd:element name="ArrayOfCaseworkerNotesItem" type="tns:CaseworkerNotes" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getCaseworkerNotes" type="tns:getCaseworkerNotes"/>
+			<xsd:element name="getCaseworkerNotesResponse" type="tns:getCaseworkerNotesResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getCaseworkerNotes_WSD_PortType_getCaseworkerNotesResponse">
+    <wsdl:part name="parameters" element="tns:getCaseworkerNotesResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getCaseworkerNotes_WSD_PortType_getCaseworkerNotes">
+    <wsdl:part name="parameters" element="tns:getCaseworkerNotes">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getCaseworkerNotes_WSD_PortType">
+    <wsdl:operation name="getCaseworkerNotes">
+      <wsdl:input message="tns:getCaseworkerNotes_WSD_PortType_getCaseworkerNotes">
+    </wsdl:input>
+      <wsdl:output message="tns:getCaseworkerNotes_WSD_PortType_getCaseworkerNotesResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Summary_WSD_getCaseworkerNotes_WSD_Binder" type="tns:getCaseworkerNotes_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getCaseworkerNotes">
+      <soap:operation soapAction="STEPS_PT_UI_Summary_WSD_getCaseworkerNotes_WSD_Binder_getCaseworkerNotes" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getCaseworkerNotes_WSD">
+    <wsdl:port name="STEPS_PT_UI_Summary_WSD_getCaseworkerNotes_WSD_Port" binding="tns:STEPS_PT_UI_Summary_WSD_getCaseworkerNotes_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.Summary.WSD:getCaseworkerNotes_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

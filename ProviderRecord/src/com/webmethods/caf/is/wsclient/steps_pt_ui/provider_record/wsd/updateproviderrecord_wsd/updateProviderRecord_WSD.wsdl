@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/updateProviderRecord_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="updateProviderRecord_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/updateProviderRecord_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/updateProviderRecord_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Provider_Record/WSD/updateProviderRecord_WSD">
+          <xsd:complexType name="updateProviderRecord">
+            <xsd:sequence>
+              <xsd:element name="provider_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="provider_name_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="provider_house_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="provider_addr_l1_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="provider_addr_l2_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="provider_addr_l3_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="provider_addr_l4_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="provider_post_code_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="provider_tel_no_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="provider_fax_no_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="bank_sort_code_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="bank_account_no_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="main_contact_name_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="main_contact_position_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="main_contact_house_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="main_contact_addr_l1_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="main_contact_addr_l2_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="main_contact_addr_l3_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="main_contact_addr_l4_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="main_contact_post_code_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="main_contact_tel_no_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="main_contact_fax_no_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="main_contact_email_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="fin_contact_name_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="fin_contact_position_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="fin_contact_house_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="fin_contact_addr_l1_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="fin_contact_addr_l2_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="fin_contact_addr_l3_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="fin_contact_addr_l4_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="fin_contact_post_code_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="fin_contact_tel_no_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="fin_contact_fax_no_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="fin_contact_email_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="suspend_payments_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="suspend_letters_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="prov_type_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="prov_status_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="last_updated_by_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="outstanding_amount_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="securezip_password_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="updateProviderRecordResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="row_count" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="updateProviderRecord" type="tns:updateProviderRecord"/>
+			<xsd:element name="updateProviderRecordResponse" type="tns:updateProviderRecordResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="updateProviderRecord_WSD_PortType_updateProviderRecordResponse">
+    <wsdl:part name="parameters" element="tns:updateProviderRecordResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="updateProviderRecord_WSD_PortType_updateProviderRecord">
+    <wsdl:part name="parameters" element="tns:updateProviderRecord">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="updateProviderRecord_WSD_PortType">
+    <wsdl:operation name="updateProviderRecord">
+      <wsdl:input message="tns:updateProviderRecord_WSD_PortType_updateProviderRecord">
+    </wsdl:input>
+      <wsdl:output message="tns:updateProviderRecord_WSD_PortType_updateProviderRecordResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Provider_Record_WSD_updateProviderRecord_WSD_Binder" type="tns:updateProviderRecord_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="updateProviderRecord">
+      <soap:operation soapAction="STEPS_PT_UI_Provider_Record_WSD_updateProviderRecord_WSD_Binder_updateProviderRecord" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="updateProviderRecord_WSD">
+    <wsdl:port name="STEPS_PT_UI_Provider_Record_WSD_updateProviderRecord_WSD_Port" binding="tns:STEPS_PT_UI_Provider_Record_WSD_updateProviderRecord_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.Provider_Record.WSD:updateProviderRecord_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<properties>
+<property>
+	<name>parent</name>
+	<value>skin.wm_skin_pearls_blue</value>
+</property>
+<property>
+	<name>description</name>
+	<value>Steps Skin</value>
+</property>
+<property>
+	<name>colors/preview</name>
+	<value>#0d5b7e</value>
+	<description>preview text</description>
+</property>
+<property>
+	<name>colors/preview-bg</name>
+	<value>#bbd9f2</value>
+	<description>preview background</description>
+</property>
+<property>
+	<name>fonts/preview</name>
+	<description>preview text</description>
+</property>
+<property>
+	<name>images/logo.gif</name>
+	<value>images/saas_logo111.gif</value>
+</property>
+<property>
+	<name>css/extended.css</name>
+	<value>css/extended.css</value>
+</property>
+</properties>

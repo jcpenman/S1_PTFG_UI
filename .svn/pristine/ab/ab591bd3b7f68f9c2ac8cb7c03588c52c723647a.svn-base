@@ -1,0 +1,33 @@
+<CONFIG>
+	<CONTEXT alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.task.app">
+		<folder name="Inbox" description="ProviderAdHocQA Inbox" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.task.app.inbox" isTaskFolder="true">
+			<Mode type="sync">
+	            <page>
+	            	<row>
+	            		<column>
+	            			
+	            			<ila500adhocqa___provideradhocqainboxbar 
+	                            name="Search For"
+	            				description="Search for ProviderAdHocQA"
+	                            alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.task.app.inbox.bar">
+	                        </ila500adhocqa___provideradhocqainboxbar>
+	                        
+	                        
+	                        <ila500adhocqa___provideradhocqainboxresults
+	                            name="Task Results"
+	                            description="ProviderAdHocQA search results"
+	                            alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.task.app.inbox.result"><relation
+	                            />
+								
+	                            <wiring name="queryString" portlet="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.task.app.inbox.bar" property="lastSearchState"/>
+	                            
+	                        </ila500adhocqa___provideradhocqainboxresults>
+	                        
+	                    </column>
+	                </row>
+	                <hobos/>
+	            </page>
+	        </Mode>
+        </folder>
+    </CONTEXT>
+</CONFIG>

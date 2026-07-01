@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='ReferenceTypeSetterDefaultviewView' />
+  <property name='preferencesBean' value='ReferenceTypeSetter' />
+  <design-time-attribute name='portlet' value='ReferenceTypeSetter' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+      <property name='id' value='htmlOutputText' />
+      <property name='value' value='This is a utility portlet for wiring reference type values to other portlets.' />
+    </control>
+  </control>
+</view>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Search/WSD/TaskLearnerSearchQuery_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="TaskLearnerSearchQuery_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Search/WSD/TaskLearnerSearchQuery_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Search/WSD/TaskLearnerSearchQuery_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Search/WSD/TaskLearnerSearchQuery_WSD">
+          
+          <xsd:complexType name="TaskLearnerSearchQuery">
+            <xsd:sequence>
+              <xsd:element name="LearnerID" nillable="true" type="xsd:string"/>
+              <xsd:element name="Forename" nillable="true" type="xsd:string"/>
+              <xsd:element name="Surname" nillable="true" type="xsd:string"/>
+              <xsd:element name="DOB" nillable="true" type="xsd:string"/>
+              <xsd:element name="Postcode" nillable="true" type="xsd:string"/>
+              <xsd:element name="MaxResults" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="TaskLearnerSearchQueryResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="FinalList" nillable="true" type="tns:ArrayOfTaskLearnerSearchResultsList"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="TaskLearnerSearchResultsList">
+            <xsd:sequence>
+              <xsd:element name="rowID" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="parentRowID" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="nodeName" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="reference_id" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="no_tasks" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="name" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="TaskID" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="assignedToList" nillable="true" type="tns:ArrayOfstring" minOccurs="0"/>
+              <xsd:element name="acceptedByList" nillable="true" type="tns:ArrayOfstring" minOccurs="0"/>
+              <xsd:element name="forenames" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="surname" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="dob" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="postcode" nillable="true" type="xsd:string" minOccurs="0"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfstring">
+<xsd:sequence>
+			<xsd:element name="ArrayOfstringItem" type="xsd:string" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfTaskLearnerSearchResultsList">
+<xsd:sequence>
+			<xsd:element name="ArrayOfTaskLearnerSearchResultsListItem" type="tns:TaskLearnerSearchResultsList" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="TaskLearnerSearchQuery" type="tns:TaskLearnerSearchQuery"/>
+			<xsd:element name="TaskLearnerSearchQueryResponse" type="tns:TaskLearnerSearchQueryResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="TaskLearnerSearchQuery_WSD_PortType_TaskLearnerSearchQuery">
+    <wsdl:part name="parameters" element="tns:TaskLearnerSearchQuery">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="TaskLearnerSearchQuery_WSD_PortType_TaskLearnerSearchQueryResponse">
+    <wsdl:part name="parameters" element="tns:TaskLearnerSearchQueryResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="TaskLearnerSearchQuery_WSD_PortType">
+    <wsdl:operation name="TaskLearnerSearchQuery">
+      <wsdl:input message="tns:TaskLearnerSearchQuery_WSD_PortType_TaskLearnerSearchQuery">
+    </wsdl:input>
+      <wsdl:output message="tns:TaskLearnerSearchQuery_WSD_PortType_TaskLearnerSearchQueryResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Search_WSD_TaskLearnerSearchQuery_WSD_Binder" type="tns:TaskLearnerSearchQuery_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="TaskLearnerSearchQuery">
+      <soap:operation soapAction="STEPS_PT_UI_Search_WSD_TaskLearnerSearchQuery_WSD_Binder_TaskLearnerSearchQuery" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="TaskLearnerSearchQuery_WSD">
+    <wsdl:port name="STEPS_PT_UI_Search_WSD_TaskLearnerSearchQuery_WSD_Port" binding="tns:STEPS_PT_UI_Search_WSD_TaskLearnerSearchQuery_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.Search.WSD:TaskLearnerSearchQuery_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

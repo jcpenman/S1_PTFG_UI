@@ -1,0 +1,1424 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='LearnerApplicationQAViewDefaultviewView' />
+  <property name='preferencesBean' value='LearnerApplicationQAView' />
+  <design-time-attribute name='taskTypeID' value='A8F71658-E953-C566-065B-ED93D2AA172E' />
+  <design-time-attribute name='taskPortletType' value='taskView' />
+  <design-time-attribute name='portlet' value='LearnerApplicationQAView' />
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='taskViewForm' />
+    <control component-type='com.webmethods.caf.faces.panel.PropertySubmit' renderer-type='com.webmethods.caf.faces.panel.PropertySubmit'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='rendered' value='false' />
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{LearnerApplicationQAViewDefaultviewView.submitTask}' />
+          <property name='disabled' value='#{not LearnerApplicationQAViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='rendered' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.autoAccept || LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.submit&quot;]}' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+          <property name='action' value='#{LearnerApplicationQAViewDefaultviewView.cancelView}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.return&quot;]}' />
+        </control>
+      </facet>
+      <facet name='previous'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.acceptTask}' />
+          <property name='disabled' value='#{not LearnerApplicationQAViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='rendered' value='#{!LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.autoAccept &amp;&amp; !LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.accept&quot;]}' />
+        </control>
+      </facet>
+      <facet name='next'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.unacceptTask}' />
+          <property name='disabled' value='#{not LearnerApplicationQAViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+          <property name='rendered' value='#{!LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.autoAccept &amp;&amp; LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.currentUserAccepted}' />
+          <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.release&quot;]}' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{LearnerApplicationQAViewDefaultviewView.completeTask}' />
+        <property name='disabled' value='#{not LearnerApplicationQAViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+        <property name='rendered' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.autoAccept || LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.currentUserAccepted}' />
+        <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;button.action.complete&quot;]}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+        <property name='disabled' value='#{not LearnerApplicationQAViewDefaultviewView.taskDisplayProvider.activeStatus}' />
+        <property name='for' value=':assignToForm:assignedPrincipalPicker' />
+        <property name='id' value='toggleAssignedPrincipalPicker' />
+        <property name='rendered' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.adhocRouting}' />
+        <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;toggle.action.assignto&quot;]}' />
+        <property name='way' value='show' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow3' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='align' value='left' />
+        <property name='id' value='staticCell3' />
+        <property name='style' value='font-size: 18px;' />
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText3' />
+          <property name='value' value='Learner Application QA Workflow' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.DisableablePanel' renderer-type='com.webmethods.caf.faces.panel.DisableablePanel'>
+      <property name='disabled' value='#{!LearnerApplicationQAViewDefaultviewView.learnerApplicationQAView.editMode||!LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.currentUserAccepted}' />
+      <property name='id' value='TaskViewButtonsPanel' />
+      <property name='style' value='margin-top:5px;' />
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{LearnerApplicationQAViewDefaultviewView.releaseToOthers}' />
+        <property name='disabled' value='' />
+        <property name='id' value='htmlCommandButton4' />
+        <property name='value' value='Release To Others' />
+      </control>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{LearnerApplicationQAViewDefaultviewView.cancelView}' />
+        <property name='id' value='htmlCommandButton3' />
+        <property name='value' value='Return To MyInbox' />
+      </control>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{LearnerApplicationQAViewDefaultviewView.pend}' />
+        <property name='id' value='htmlCommandButton' />
+        <property name='value' value='Pend' />
+      </control>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{LearnerApplicationQAViewDefaultviewView.pass}' />
+        <property name='id' value='htmlCommandButton1' />
+        <property name='value' value='Pass' />
+      </control>
+      <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+        <property name='action' value='#{LearnerApplicationQAViewDefaultviewView.fail}' />
+        <property name='id' value='htmlCommandButton2' />
+        <property name='value' value='Fail' />
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow' />
+      <property name='rendered' value='#{!LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.currentUserAccepted}' />
+      <property name='style' value='margin-top:5px;' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='staticCell' />
+        <property name='rendered' value='' />
+        <property name='style' value='color: #FF0000; font-size: 14px' />
+        <property name='width' value='100%' />
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText1' />
+          <property name='value' value='This task is already accepted by user  ' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText2' />
+          <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.lastAcceptedBy}' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText' />
+          <property name='value' value='.  All task actions are disabled.' />
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='blockPanel' />
+      <property name='rendered' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQAView.showDebug}' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <design-time-attribute name='rolledUp' value='true' />
+        <property name='id' value='propertyGroup6' />
+        <property name='label' value='application' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='id' value='propertyGroup7' />
+          <property name='label' value='Application' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+            <property name='id' value='propertyGroup8' />
+            <property name='label' value='SectionA' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine62' />
+              <property name='label' value='ILARefNum' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText62' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.ilarefnum}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine63' />
+              <property name='label' value='Title' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText63' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.title}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine64' />
+              <property name='label' value='OtherTitle' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText64' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.otherTitle}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine65' />
+              <property name='label' value='Forename' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText65' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.forename}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine66' />
+              <property name='label' value='Surname' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText66' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.surname}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine67' />
+              <property name='label' value='PostCode' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText67' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.postCode}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine68' />
+              <property name='label' value='HouseNum' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText68' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.houseNum}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine69' />
+              <property name='label' value='AddrLine1' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText69' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.addrLine1}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine70' />
+              <property name='label' value='AddrLine2' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText70' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.addrLine2}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine71' />
+              <property name='label' value='AddrLine3' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText71' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.addrLine3}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine72' />
+              <property name='label' value='AddrLine4' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText72' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.addrLine4}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine73' />
+              <property name='label' value='Mailsort' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText73' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.mailsort}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine74' />
+              <property name='label' value='DOB' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText74' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.dob}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine75' />
+              <property name='label' value='Gender' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText75' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.gender}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine76' />
+              <property name='label' value='PhoneNum' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText76' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.phoneNum}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine77' />
+              <property name='label' value='Email' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText77' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.email}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine78' />
+              <property name='label' value='LiveInScotland' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText78' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.liveInScotland}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine79' />
+              <property name='label' value='TempOutsideScotland' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText79' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionA.tempOutsideScotland}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+            <property name='id' value='propertyGroup9' />
+            <property name='label' value='SectionB' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine80' />
+              <property name='label' value='GrossAnnualIncome' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText80' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionB.grossAnnualIncome}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine81' />
+              <property name='label' value='NoIncomeFlag' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText81' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionB.noIncomeFlag}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine82' />
+              <property name='label' value='JobseekersAllowanceFlag' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText82' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionB.jobseekersAllowanceFlag}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine83' />
+              <property name='label' value='CarersAllowanceFlag' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText83' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionB.carersAllowanceFlag}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine84' />
+              <property name='label' value='IncomeSupportFlag' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText84' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionB.incomeSupportFlag}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine85' />
+              <property name='label' value='PensionCreditFlag' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText85' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionB.pensionCreditFlag}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine86' />
+              <property name='label' value='IncapacityBenefitFlag' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText86' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionB.incapacityBenefitFlag}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine87' />
+              <property name='label' value='ChildTaxCreditFlag' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText87' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionB.childTaxCreditFlag}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+            <property name='id' value='propertyGroup10' />
+            <property name='label' value='SectionC' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine88' />
+              <property name='label' value='FullInstitutionName' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText88' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.fullInstitutionName}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine89' />
+              <property name='label' value='FullCourseTitle' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText89' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.fullCourseTitle}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine90' />
+              <property name='label' value='FullQualificationLevel' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText90' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.fullQualificationLevel}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine91' />
+              <property name='label' value='NumCourseYears' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText91' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.numCourseYears}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine92' />
+              <property name='label' value='CurrentCourseYear' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText92' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.currentCourseYear}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine93' />
+              <property name='label' value='CourseEndDate' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText93' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.courseEndDate}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine94' />
+              <property name='label' value='FeesHelpFlag' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText94' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.feesHelpFlag}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine95' />
+              <property name='label' value='FeesHelpAmount' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText95' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.feesHelpAmount}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine96' />
+              <property name='label' value='CourseStartDate' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText96' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.courseStartDate}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine97' />
+              <property name='label' value='CourseFee' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText97' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.courseFee}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine98' />
+              <property name='label' value='EndorserSignedFlag' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText98' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.endorserSignedFlag}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine99' />
+              <property name='label' value='EndorserPosition' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText99' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.endorserPosition}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine100' />
+              <property name='label' value='EndorserStampedFlag' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText100' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.endorserStampedFlag}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine101' />
+              <property name='label' value='EndorsedDate' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText101' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionC.endorsedDate}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+            <property name='id' value='propertyGroup11' />
+            <property name='label' value='SectionD' />
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine102' />
+              <property name='label' value='LearnerSignedFlag' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText102' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionD.learnerSignedFlag}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+              <property name='id' value='propertyLine103' />
+              <property name='label' value='DateSigned' />
+              <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlInputText103' />
+                <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.application.application.sectionD.dateSigned}' />
+                <property name='width' value='input20' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <design-time-attribute name='rolledUp' value='true' />
+        <property name='id' value='propertyGroup1' />
+        <property name='label' value='meta' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine14' />
+          <property name='label' value='App ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText14' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.appID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine15' />
+          <property name='label' value='Course ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText15' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.courseID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine16' />
+          <property name='label' value='Provider ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText16' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.providerID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine17' />
+          <property name='label' value='Title ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText17' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.titleID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine18' />
+          <property name='label' value='App Status ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText18' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.appStatusID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine19' />
+          <property name='label' value='User ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText19' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.userID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine20' />
+          <property name='label' value='Rejection ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText20' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.rejectionID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine21' />
+          <property name='label' value='Course Type ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText21' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.courseTypeID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine22' />
+          <property name='label' value='Session' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText22' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.session}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine23' />
+          <property name='label' value='App Rejected' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText23' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.appRejected}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine24' />
+          <property name='label' value='App Returned' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText24' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.appReturned}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine25' />
+          <property name='label' value='Check QA' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText25' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.checkQA}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine26' />
+          <property name='label' value='Deceased Flag' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText26' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.deceasedFlag}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine27' />
+          <property name='label' value='Mail Returned Date' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText27' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.mailReturnedDate}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine28' />
+          <property name='label' value='Date App Received' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText28' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.dateAppReceived}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine29' />
+          <property name='label' value='Hold Payments' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText29' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.holdPayments}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine30' />
+          <property name='label' value='Hold Letters' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText30' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.holdLetters}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='id' value='propertyGroup2' />
+          <property name='label' value='Warning' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine31' />
+            <property name='label' value='Check GRASS' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText31' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.warning.checkGRASS}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine32' />
+            <property name='label' value='Grass Checked' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText32' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.warning.grassChecked}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine33' />
+            <property name='label' value='Num Grass Checked' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText33' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.warning.numGrassChecked}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine34' />
+            <property name='label' value='Check STEPS' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText34' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.warning.checkSTEPS}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine35' />
+            <property name='label' value='Steps Checked' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText35' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.warning.stepsChecked}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine36' />
+            <property name='label' value='Num Steps Checked' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText36' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.warning.numStepsChecked}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine37' />
+            <property name='label' value='Check ILA200' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText37' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.warning.checkILA200}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine38' />
+            <property name='label' value='Ila 200Checked' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText38' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.warning.ila200Checked}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine39' />
+            <property name='label' value='Num ILA200Checked' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText39' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.warning.numILA200Checked}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine40' />
+            <property name='label' value='Check ILA500' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText40' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.warning.checkILA500}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine41' />
+            <property name='label' value='Ila 500Checked' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText41' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.warning.ila500Checked}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine42' />
+            <property name='label' value='Num ILA500Checked' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText42' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.warning.numILA500Checked}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='id' value='propertyGroup3' />
+          <property name='label' value='Duplicates' />
+          <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+            <property name='footerClass' value='portlet-section-footer' />
+            <property name='headerClass' value='portlet-section-subheader' />
+            <property name='id' value='asyncTable' />
+            <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+            <property name='rows' value='10' />
+            <property name='selectedRowClass' value='portlet-section-selected' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.duplicates.grass}' />
+            <property name='var' value='gras' />
+            <property name='width' value='100%' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText2' />
+                <property name='value' value='GRASS' />
+              </control>
+            </facet>
+            <facet name='footer'>
+              <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+                <property name='id' value='prevNext' />
+                <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                  <property name='id' value='blockPanel' />
+                  <property name='style' value='text-align:center;' />
+                  <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                    <property name='id' value='dataTotal' />
+                  </control>
+                </control>
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='id' value='htmlTableColumn' />
+              <property name='label' value='Grass[i]' />
+              <property name='sort' value='#{gras}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText1' />
+                  <property name='value' value='Grass[i]' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText' />
+                <property name='value' value='#{gras}' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+            <property name='footerClass' value='portlet-section-footer' />
+            <property name='headerClass' value='portlet-section-subheader' />
+            <property name='id' value='asyncTable1' />
+            <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+            <property name='rows' value='10' />
+            <property name='selectedRowClass' value='portlet-section-selected' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.duplicates.steps}' />
+            <property name='var' value='step' />
+            <property name='width' value='100%' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText2' />
+                <property name='value' value='STEPS' />
+              </control>
+            </facet>
+            <facet name='footer'>
+              <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+                <property name='id' value='prevNext' />
+                <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                  <property name='id' value='blockPanel' />
+                  <property name='style' value='text-align:center;' />
+                  <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                    <property name='id' value='dataTotal' />
+                  </control>
+                </control>
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='id' value='htmlTableColumn' />
+              <property name='label' value='Steps[i]' />
+              <property name='sort' value='#{step}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText1' />
+                  <property name='value' value='Steps[i]' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText' />
+                <property name='value' value='#{step}' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+            <property name='footerClass' value='portlet-section-footer' />
+            <property name='headerClass' value='portlet-section-subheader' />
+            <property name='id' value='asyncTable2' />
+            <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+            <property name='rows' value='10' />
+            <property name='selectedRowClass' value='portlet-section-selected' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.duplicates.ila200}' />
+            <property name='var' value='ila200' />
+            <property name='width' value='100%' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText2' />
+                <property name='value' value='ILA200' />
+              </control>
+            </facet>
+            <facet name='footer'>
+              <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+                <property name='id' value='prevNext' />
+                <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                  <property name='id' value='blockPanel' />
+                  <property name='style' value='text-align:center;' />
+                  <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                    <property name='id' value='dataTotal' />
+                  </control>
+                </control>
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='id' value='htmlTableColumn' />
+              <property name='label' value='Ila 200[i]' />
+              <property name='sort' value='#{ila200}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText1' />
+                  <property name='value' value='Ila 200[i]' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText' />
+                <property name='value' value='#{ila200}' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+            <property name='footerClass' value='portlet-section-footer' />
+            <property name='headerClass' value='portlet-section-subheader' />
+            <property name='id' value='asyncTable3' />
+            <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+            <property name='rows' value='10' />
+            <property name='selectedRowClass' value='portlet-section-selected' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.duplicates.ila500}' />
+            <property name='var' value='ila500' />
+            <property name='width' value='100%' />
+            <facet name='header'>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText2' />
+                <property name='value' value='ILA500' />
+              </control>
+            </facet>
+            <facet name='footer'>
+              <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+                <property name='id' value='prevNext' />
+                <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+                  <property name='id' value='blockPanel' />
+                  <property name='style' value='text-align:center;' />
+                  <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+                    <property name='id' value='dataTotal' />
+                  </control>
+                </control>
+              </control>
+            </facet>
+            <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+              <property name='id' value='htmlTableColumn' />
+              <property name='label' value='Ila 500[i]' />
+              <property name='sort' value='#{ila500}' />
+              <facet name='header'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText1' />
+                  <property name='value' value='Ila 500[i]' />
+                </control>
+              </facet>
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText' />
+                <property name='value' value='#{ila500}' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='id' value='propertyGroup4' />
+          <property name='label' value='Payment' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine43' />
+            <property name='label' value='Fee Grant' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText43' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.payment.feeGrant}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine44' />
+            <property name='label' value='Fee Requested' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText44' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.payment.feeRequested}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine45' />
+            <property name='label' value='Letter Comments' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText45' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.payment.letterComments}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine46' />
+            <property name='label' value='Amount Paid' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText46' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.payment.amountPaid}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine47' />
+            <property name='label' value='Payment Date' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText47' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.payment.paymentDate}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine48' />
+            <property name='label' value='Recover Fees' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText48' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.payment.recoverFees}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine49' />
+            <property name='label' value='Debt Status' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText49' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.payment.debtStatus}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine50' />
+            <property name='label' value='Date Withdrawn' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText50' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.payment.dateWithdrawn}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine51' />
+            <property name='label' value='Date Actioned' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText51' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.payment.dateActioned}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine52' />
+            <property name='label' value='Non Attendance Flag' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText52' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.payment.nonAttendanceFlag}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine53' />
+            <property name='label' value='Duplicate Award Notice' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText53' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.payment.duplicateAwardNotice}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='id' value='propertyGroup5' />
+          <property name='label' value='Income' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine54' />
+            <property name='label' value='GAIEvidenceID' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText54' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.income.gaievidenceid}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine55' />
+            <property name='label' value='NIEvidenceID' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText55' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.income.nievidenceid}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine56' />
+            <property name='label' value='JSAEvidenceID' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText56' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.income.jsaevidenceid}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine57' />
+            <property name='label' value='CAEvidenceID' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText57' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.income.caevidenceid}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine58' />
+            <property name='label' value='ISEvidenceID' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText58' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.income.isevidenceid}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine59' />
+            <property name='label' value='PCEvidenceID' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText59' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.income.pcevidenceid}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine60' />
+            <property name='label' value='IBEvidenceID' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText60' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.income.ibevidenceid}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine61' />
+            <property name='label' value='CTCEvidenceID' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlInputText61' />
+              <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.meta.income.ctcevidenceid}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <design-time-attribute name='rolledUp' value='true' />
+        <property name='id' value='propertyGroup' />
+        <property name='label' value='taskData' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine' />
+          <property name='label' value='User ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.userID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine1' />
+          <property name='label' value='Qa ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText1' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.qaID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine2' />
+          <property name='label' value='Task Type' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText2' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.taskType}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine3' />
+          <property name='label' value='Date Received' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText3' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.dateReceived}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine4' />
+          <property name='label' value='Due Date' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText4' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.dueDate}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine5' />
+          <property name='label' value='Name' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText5' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.name}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine6' />
+          <property name='label' value='Task Status' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText6' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.taskStatus}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine7' />
+          <property name='label' value='Route From' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText7' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.routeFrom}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine8' />
+          <property name='label' value='Route To' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText8' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.routeTo}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine9' />
+          <property name='label' value='DOB' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText9' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.dob}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine10' />
+          <property name='label' value='Postcode' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText10' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.postcode}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine11' />
+          <property name='label' value='Route To Finance' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText11' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.routeToFinance}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine12' />
+          <property name='label' value='Qa Approved' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText12' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.qaApproved}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='id' value='propertyLine13' />
+          <property name='label' value='Reference ID' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlInputText13' />
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskData.taskData.referenceID}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow2' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell2' />
+        <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+          <property name='action' value='#{LearnerApplicationQAViewDefaultviewView.enableTaskButtons}' />
+          <property name='disabled' value='' />
+          <property name='id' value='EnableButtonsControl' />
+          <property name='refresh' value='taskViewForm:TaskViewButtonsPanel' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='id' value='staticRow1' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='staticCell1' />
+        <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+          <property name='action' value='#{LearnerApplicationQAViewDefaultviewView.disableTaskButtons}' />
+          <property name='disabled' value='' />
+          <property name='id' value='DisableButtonsControl' />
+          <property name='refresh' value='taskViewForm:TaskViewButtonsPanel' />
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='for' value=':taskViewForm:optionalPanel' />
+      <property name='rendered' value='false' />
+      <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;toggle.task.info&quot;]}' />
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.HideablePanel' renderer-type='com.webmethods.caf.faces.panel.HideablePanel'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='id' value='optionalPanel' />
+      <property name='rendered' value='false' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+        <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.panel.label&quot;]}' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.name.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.name}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.desc.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.description}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.created.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.createdDate}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='escape' value='false' />
+            <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.createdby.label&quot;]}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.createdBy}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.lastmod.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.lastModifiedDate}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='escape' value='false' />
+            <property name='value' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.lastmodby.label&quot;]}' />
+          </control>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.lastModifiedBy}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.expires.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <converter converter-id='com.webmethods.caf.faces.converter.FormattedDateTime'>
+              <property name='displayTime' value='true' />
+              <property name='pattern' value='#{portletUserAttributes[&quot;user.default.date.format&quot;]}' />
+              <property name='patternTime' value='#{portletUserAttributes[&quot;user.default.time.format&quot;]}' />
+              <property name='timePrecision' value='0' />
+              <property name='timeZone' value='#{portletUserAttributes[&quot;user.default.time_zone&quot;]}' />
+            </converter>
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.expireDate}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+          <property name='label' value='#{activePreferencesBean.portletResourcesProvider[&quot;task.info.status.label&quot;]}' />
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.taskInfo.status}' />
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='globalOnly' value='true' />
+    </control>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='assignToForm' />
+    <property name='rendered' value='#{LearnerApplicationQAViewDefaultviewView.learnerApplicationQA.adhocRouting}' />
+    <control component-type='com.webmethods.caf.faces.panel.PrincipalPickerModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='applyButtonAction' value='#{LearnerApplicationQAViewDefaultviewView.assignToPrincipals}' />
+      <property name='groupSearchAllowed' value='false' />
+      <property name='id' value='assignedPrincipalPicker' />
+      <property name='lazy' value='' />
+      <property name='progressDelay' value='' />
+      <property name='refreshOnShow' value='' />
+      <property name='suppressInputs' value='' />
+      <property name='targetValue' value='#{LearnerApplicationQAViewDefaultviewView.principalList}' />
+      <property name='twoPass' value='' />
+    </control>
+  </control>
+</view>

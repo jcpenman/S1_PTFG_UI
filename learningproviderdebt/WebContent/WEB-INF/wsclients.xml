@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice isConnectionURL="http://192.168.186.3:5555" isService="STEPS_PT_UI.Provider_Record.WSD:getProviderDebt_WSD" name="getProviderDebt_WSD" package="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.getproviderdebt_wsd" password="{DES}vrFIelCdkow=" requiresAuth="true" soapLibrary="glue" username="Administrator" wsdlFile="src/com/webmethods/caf/is/wsclient/steps_pt_ui/provider_record/wsd/getproviderdebt_wsd/getProviderDebt_WSD.wsdl" wsdlURL="http://gv37eda:5555/ws/STEPS_PT_UI.Provider_Record.WSD:getProviderDebt_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.is.wsclient.steps_pt_ui.provider_record.wsd.getproviderdebt_wsd.IgetProviderDebt_WSD_PortType">
+<wsclient managedBean="GetProviderDebt" operation="getProviderDebt"/>
+</wsproxy>
+</webservice>
+</wsclients>

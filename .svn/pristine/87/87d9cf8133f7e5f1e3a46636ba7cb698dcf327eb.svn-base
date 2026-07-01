@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Shared_Resources/WSD/showPreviousApplications_WSD" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="showPreviousApplications_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Shared_Resources/WSD/showPreviousApplications_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/Shared_Resources/WSD/showPreviousApplications_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/Shared_Resources/WSD/showPreviousApplications_WSD">
+          
+          <xsd:complexType name="showPreviousApplications">
+            <xsd:sequence>
+              <xsd:element name="learner_id_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="showPreviousApplicationsResponse">
+            <xsd:sequence>
+              <xsd:element name="ApplicationSummaries" nillable="true" type="tns:ArrayOfApplicationSummary"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ApplicationSummary">
+            <xsd:sequence>
+              <xsd:element name="session_year_out" nillable="true" type="xsd:string"/>
+              <xsd:element name="date_app_recd_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="application_status_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="provider_id_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="course_title_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="course_start_date_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="course_end_date_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="current_course_year_out" nillable="true" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="date_of_last_calc_out" nillable="true" type="xsd:string" minOccurs="0"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfApplicationSummary">
+<xsd:sequence>
+			<xsd:element name="ArrayOfApplicationSummaryItem" type="tns:ApplicationSummary" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="showPreviousApplications" type="tns:showPreviousApplications"/>
+			<xsd:element name="showPreviousApplicationsResponse" type="tns:showPreviousApplicationsResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="showPreviousApplications_WSD_PortType_showPreviousApplicationsResponse">
+    <wsdl:part name="parameters" element="tns:showPreviousApplicationsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="showPreviousApplications_WSD_PortType_showPreviousApplications">
+    <wsdl:part name="parameters" element="tns:showPreviousApplications">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="showPreviousApplications_WSD_PortType">
+    <wsdl:operation name="showPreviousApplications">
+      <wsdl:input message="tns:showPreviousApplications_WSD_PortType_showPreviousApplications">
+    </wsdl:input>
+      <wsdl:output message="tns:showPreviousApplications_WSD_PortType_showPreviousApplicationsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Shared_Resources_WSD_showPreviousApplications_WSD_Binder" type="tns:showPreviousApplications_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="showPreviousApplications">
+      <soap:operation soapAction="STEPS_PT_UI_Shared_Resources_WSD_showPreviousApplications_WSD_Binder_showPreviousApplications" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="showPreviousApplications_WSD">
+    <wsdl:port name="STEPS_PT_UI_Shared_Resources_WSD_showPreviousApplications_WSD_Port" binding="tns:STEPS_PT_UI_Shared_Resources_WSD_showPreviousApplications_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.Shared_Resources.WSD:showPreviousApplications_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

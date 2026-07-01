@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getProviderContEmails_WSD" targetNamespace="http://saas208/STEPS_PT_UI.Provider_Record.Flow" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:tns="http://saas208/STEPS_PT_UI.Provider_Record.Flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas208/STEPS_PT_UI.Provider_Record.Flow" xmlns:tns="http://saas208/STEPS_PT_UI.Provider_Record.Flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="getProviderContEmails" type="tns:getProviderContEmails"/>
+          <xsd:element name="getProviderContEmailsResponse" type="tns:getProviderContEmailsResponse"/>
+          <xsd:complexType name="getProviderContEmails">
+            <xsd:sequence>
+              <xsd:element name="provIdCode" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getProviderContEmailsResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element maxOccurs="unbounded" name="providerContEmails" nillable="true" type="tns:providerContEmail"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="providerContEmail">
+            <xsd:sequence>
+              <xsd:element name="email_address" nillable="true" type="xsd:string"/>
+              <xsd:element name="fee_report" nillable="true" type="xsd:string"/>
+              <xsd:element name="status_report" nillable="true" type="xsd:string"/>
+              <xsd:element name="provID" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getProviderContEmails_WSD_PortType_getProviderContEmailsResponse">
+    <wsdl:part name="parameters" element="tns:getProviderContEmailsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getProviderContEmails_WSD_PortType_getProviderContEmails">
+    <wsdl:part name="parameters" element="tns:getProviderContEmails">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getProviderContEmails_WSD_PortType">
+    <wsdl:operation name="getProviderContEmails">
+      <wsdl:input message="tns:getProviderContEmails_WSD_PortType_getProviderContEmails">
+    </wsdl:input>
+      <wsdl:output message="tns:getProviderContEmails_WSD_PortType_getProviderContEmailsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_Provider_Record_Flow_getProviderContEmails_WSD_Binder" type="tns:getProviderContEmails_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getProviderContEmails">
+      <soap:operation soapAction="STEPS_PT_UI_Provider_Record_Flow_getProviderContEmails_WSD_Binder_getProviderContEmails" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="STEPS_PT_UI.Provider_Record.WSD.getProviderContEmails_WSD">
+    <wsdl:port name="STEPS_PT_UI_Provider_Record_Flow_getProviderContEmails_WSD_Port" binding="tns:STEPS_PT_UI_Provider_Record_Flow_getProviderContEmails_WSD_Binder">
+      <soap:address location="http://saas208:5555/ws/STEPS_PT_UI.Provider_Record.WSD.getProviderContEmails_WSD/STEPS_PT_UI_Provider_Record_Flow_getProviderContEmails_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

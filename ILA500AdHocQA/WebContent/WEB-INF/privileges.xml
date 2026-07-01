@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+	
+<context alias="webm.func.priv.task.engine">
+	<Mode type="sync">
+		<wm_xt_fabricfolder name="ProviderAdHocQARework Task" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privileges" description="Container with standard task privileges">
+			<wm_xt_fabricfolder name="Tasks Administration">
+				<basic name="Enable/Disable Task" description="Privilege to modify properties of a task type" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.modifytasktype" allowEdit="false" />
+				<basic name="Delete Task" description="Privilege to delete a task type" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.deletetasktype" allowEdit="false" />
+				<basic name="Queue New Task" description="Privilege to queue new task of this type" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.queuetask" allowEdit="false" />
+			<basic name="Tasks Administration" description="Privilege to administer other people's tasks. This is required in order to be able to access tasks from Task List Management" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.admin" allowEdit="false" /></wm_xt_fabricfolder>
+			<wm_xt_fabricfolder name="Tasks Management">
+				<basic name="View Task Data" description="Privilege to view task business data. This is required in order to be able to search for tasks in the Inbox and Task List Management" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.viewdata" allowEdit="false" />
+				<basic name="View Task Info" description="Privilege to view general task info" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.viewinfo" allowEdit="false" />
+				<basic name="View Task Audit" description="Privilege to view task audit trail" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.viewaudit" allowEdit="false" />
+				<basic name="Complete Task" description="Privilege to complete a task" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.complete" allowEdit="false" />			
+				<basic name="Cancel Task" description="Privilege to cancel a task" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.cancel" allowEdit="false" />			
+				<basic name="Suspend Task" description="Privilege to suspend a task" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.suspend" allowEdit="false" />			
+				<basic name="Resume Task" description="Privilege to resume a task" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.resume" allowEdit="false" />			
+				<basic name="Delegate Task" description="Privilege to delegate a task to people" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.delegate" allowEdit="false" />			
+				<basic name="Accept Task" description="Privilege to accept/unaccept a task to on behalf of other people" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.accept" allowEdit="false" />			
+				<basic name="Assign Task" description="Privilege to assign the task to people" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.assign" allowEdit="false" />
+				<basic name="Modify Task Data" description="Privilege to modify task business data" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.modifydata" allowEdit="false" />
+				<basic name="Modify Task Info" description="Privilege to modify task general info" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.modifyinfo" allowEdit="false" />
+				<basic name="Subscribe to a Task" description="Privilege to subscribe to task notifications" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.subscribe" allowEdit="false" />
+				<basic name="Rollback Task" description="Privilege to rollback task state from audit trail" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.rollback" allowEdit="false" />
+				<basic name="Delete Task" description="Privilege to delete a task" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.delete" allowEdit="false" />
+			</wm_xt_fabricfolder>
+			<wm_xt_fabricfolder name="Rules Management">
+				<basic name="Create New Rule" description="Privilege to create new task rule" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.createrule" allowEdit="false" />
+				<basic name="Modify Rule" description="Privilege to modify task rule" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.modifyrule" allowEdit="false" />
+				<basic name="Modify Rule Variables" description="Privilege to modify task rule variables only" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.modifyrulevars" allowEdit="false" />
+				<basic name="Delete Rule" description="Privilege to delete a task rule" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.deleterule" allowEdit="false" />
+			</wm_xt_fabricfolder>
+		<wm_xt_fabricfolder name="Task Comments" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.comment.privileges">
+	<basic name="View Comments" description="Privilege to view task comments" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.viewcomment" allowEdit="false" />
+	<basic name="Add Comment" description="Privilege to add a new comment to a task" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.createcomment" allowEdit="false" />
+	<basic name="Update Comment" description="Privilege to update a comment added to a task" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.updatecomment" allowEdit="false" />
+	<basic name="Update Other People's Comment" description="Privilege to update other people comment added to a task" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.updateotherpeoplecomment" allowEdit="false" />
+	<basic name="Delete Comments" description="Privilege to delete a comment added to a task" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.deletecomment" allowEdit="false" />
+	<basic name="Delete Other People's Comment" description="Privilege to delete other people comment added to a task" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.deleteotherpeoplecomment" allowEdit="false" />
+</wm_xt_fabricfolder><wm_xt_fabricfolder name="Task Collaboration" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.collaboration.privileges">
+	<basic name="View Collaboration Process" description="Privilege to view task collaboration process" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.viewcollaboration" allowEdit="false" />
+	<basic name="Create Collaboration Process" description="Privilege to create new collaboration tasks" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.createcollaboration" allowEdit="false" />
+	<basic name="Update Collaboration Process" description="Privilege to update collaboration process" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.updatecollaboration" allowEdit="false" />
+	<basic name="Delete Collaboration Process" description="Privilege to delete collaboration process" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.deletecollaboration" allowEdit="false" />
+	<basic name="Search User's Collaboration Processes" description="Privilege to search Collaboration Processes user participates with" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.searchusercollaboration" allowEdit="false" />
+	<basic name="Search Other People's Collaboration Processes" description="Privilege to search any collaboration processes" alias="54A64963-CD62-C2D7-3DF9-42CC4BEDFEC8.privilege.searchallcollaboration" allowEdit="false" />
+</wm_xt_fabricfolder></wm_xt_fabricfolder>
+	</Mode>
+</context><context alias="webm.func.priv.task.engine">
+	<Mode type="sync">
+		<wm_xt_fabricfolder name="LearnerAdHocQARework Task" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privileges" description="Container with standard task privileges">
+			<wm_xt_fabricfolder name="Tasks Administration">
+				<basic name="Enable/Disable Task" description="Privilege to modify properties of a task type" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.modifytasktype" allowEdit="false" />
+				<basic name="Delete Task" description="Privilege to delete a task type" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.deletetasktype" allowEdit="false" />
+				<basic name="Queue New Task" description="Privilege to queue new task of this type" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.queuetask" allowEdit="false" />
+			<basic name="Tasks Administration" description="Privilege to administer other people's tasks. This is required in order to be able to access tasks from Task List Management" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.admin" allowEdit="false" /></wm_xt_fabricfolder>
+			<wm_xt_fabricfolder name="Tasks Management">
+				<basic name="View Task Data" description="Privilege to view task business data. This is required in order to be able to search for tasks in the Inbox and Task List Management" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.viewdata" allowEdit="false" />
+				<basic name="View Task Info" description="Privilege to view general task info" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.viewinfo" allowEdit="false" />
+				<basic name="View Task Audit" description="Privilege to view task audit trail" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.viewaudit" allowEdit="false" />
+				<basic name="Complete Task" description="Privilege to complete a task" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.complete" allowEdit="false" />			
+				<basic name="Cancel Task" description="Privilege to cancel a task" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.cancel" allowEdit="false" />			
+				<basic name="Suspend Task" description="Privilege to suspend a task" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.suspend" allowEdit="false" />			
+				<basic name="Resume Task" description="Privilege to resume a task" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.resume" allowEdit="false" />			
+				<basic name="Delegate Task" description="Privilege to delegate a task to people" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.delegate" allowEdit="false" />			
+				<basic name="Accept Task" description="Privilege to accept/unaccept a task to on behalf of other people" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.accept" allowEdit="false" />			
+				<basic name="Assign Task" description="Privilege to assign the task to people" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.assign" allowEdit="false" />
+				<basic name="Modify Task Data" description="Privilege to modify task business data" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.modifydata" allowEdit="false" />
+				<basic name="Modify Task Info" description="Privilege to modify task general info" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.modifyinfo" allowEdit="false" />
+				<basic name="Subscribe to a Task" description="Privilege to subscribe to task notifications" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.subscribe" allowEdit="false" />
+				<basic name="Rollback Task" description="Privilege to rollback task state from audit trail" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.rollback" allowEdit="false" />
+				<basic name="Delete Task" description="Privilege to delete a task" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.delete" allowEdit="false" />
+			</wm_xt_fabricfolder>
+			<wm_xt_fabricfolder name="Rules Management">
+				<basic name="Create New Rule" description="Privilege to create new task rule" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.createrule" allowEdit="false" />
+				<basic name="Modify Rule" description="Privilege to modify task rule" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.modifyrule" allowEdit="false" />
+				<basic name="Modify Rule Variables" description="Privilege to modify task rule variables only" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.modifyrulevars" allowEdit="false" />
+				<basic name="Delete Rule" description="Privilege to delete a task rule" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.deleterule" allowEdit="false" />
+			</wm_xt_fabricfolder>
+		<wm_xt_fabricfolder name="Task Comments" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.comment.privileges">
+	<basic name="View Comments" description="Privilege to view task comments" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.viewcomment" allowEdit="false" />
+	<basic name="Add Comment" description="Privilege to add a new comment to a task" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.createcomment" allowEdit="false" />
+	<basic name="Update Comment" description="Privilege to update a comment added to a task" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.updatecomment" allowEdit="false" />
+	<basic name="Update Other People's Comment" description="Privilege to update other people comment added to a task" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.updateotherpeoplecomment" allowEdit="false" />
+	<basic name="Delete Comments" description="Privilege to delete a comment added to a task" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.deletecomment" allowEdit="false" />
+	<basic name="Delete Other People's Comment" description="Privilege to delete other people comment added to a task" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.deleteotherpeoplecomment" allowEdit="false" />
+</wm_xt_fabricfolder><wm_xt_fabricfolder name="Task Collaboration" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.collaboration.privileges">
+	<basic name="View Collaboration Process" description="Privilege to view task collaboration process" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.viewcollaboration" allowEdit="false" />
+	<basic name="Create Collaboration Process" description="Privilege to create new collaboration tasks" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.createcollaboration" allowEdit="false" />
+	<basic name="Update Collaboration Process" description="Privilege to update collaboration process" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.updatecollaboration" allowEdit="false" />
+	<basic name="Delete Collaboration Process" description="Privilege to delete collaboration process" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.deletecollaboration" allowEdit="false" />
+	<basic name="Search User's Collaboration Processes" description="Privilege to search Collaboration Processes user participates with" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.searchusercollaboration" allowEdit="false" />
+	<basic name="Search Other People's Collaboration Processes" description="Privilege to search any collaboration processes" alias="9BB07479-AD29-5070-5137-8A38BB1BA292.privilege.searchallcollaboration" allowEdit="false" />
+</wm_xt_fabricfolder></wm_xt_fabricfolder>
+	</Mode>
+</context><context alias="webm.func.priv.task.engine">
+	<Mode type="sync">
+		<wm_xt_fabricfolder name="ProviderAdHocQA Task" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privileges" description="Container with standard task privileges">
+			<wm_xt_fabricfolder name="Tasks Administration">
+				<basic name="Enable/Disable Task" description="Privilege to modify properties of a task type" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.modifytasktype" allowEdit="false" />
+				<basic name="Delete Task" description="Privilege to delete a task type" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.deletetasktype" allowEdit="false" />
+				<basic name="Queue New Task" description="Privilege to queue new task of this type" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.queuetask" allowEdit="false" />
+			<basic name="Tasks Administration" description="Privilege to administer other people's tasks. This is required in order to be able to access tasks from Task List Management" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.admin" allowEdit="false" /></wm_xt_fabricfolder>
+			<wm_xt_fabricfolder name="Tasks Management">
+				<basic name="View Task Data" description="Privilege to view task business data. This is required in order to be able to search for tasks in the Inbox and Task List Management" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.viewdata" allowEdit="false" />
+				<basic name="View Task Info" description="Privilege to view general task info" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.viewinfo" allowEdit="false" />
+				<basic name="View Task Audit" description="Privilege to view task audit trail" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.viewaudit" allowEdit="false" />
+				<basic name="Complete Task" description="Privilege to complete a task" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.complete" allowEdit="false" />			
+				<basic name="Cancel Task" description="Privilege to cancel a task" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.cancel" allowEdit="false" />			
+				<basic name="Suspend Task" description="Privilege to suspend a task" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.suspend" allowEdit="false" />			
+				<basic name="Resume Task" description="Privilege to resume a task" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.resume" allowEdit="false" />			
+				<basic name="Delegate Task" description="Privilege to delegate a task to people" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.delegate" allowEdit="false" />			
+				<basic name="Accept Task" description="Privilege to accept/unaccept a task to on behalf of other people" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.accept" allowEdit="false" />			
+				<basic name="Assign Task" description="Privilege to assign the task to people" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.assign" allowEdit="false" />
+				<basic name="Modify Task Data" description="Privilege to modify task business data" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.modifydata" allowEdit="false" />
+				<basic name="Modify Task Info" description="Privilege to modify task general info" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.modifyinfo" allowEdit="false" />
+				<basic name="Subscribe to a Task" description="Privilege to subscribe to task notifications" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.subscribe" allowEdit="false" />
+				<basic name="Rollback Task" description="Privilege to rollback task state from audit trail" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.rollback" allowEdit="false" />
+				<basic name="Delete Task" description="Privilege to delete a task" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.delete" allowEdit="false" />
+			</wm_xt_fabricfolder>
+			<wm_xt_fabricfolder name="Rules Management">
+				<basic name="Create New Rule" description="Privilege to create new task rule" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.createrule" allowEdit="false" />
+				<basic name="Modify Rule" description="Privilege to modify task rule" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.modifyrule" allowEdit="false" />
+				<basic name="Modify Rule Variables" description="Privilege to modify task rule variables only" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.modifyrulevars" allowEdit="false" />
+				<basic name="Delete Rule" description="Privilege to delete a task rule" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.deleterule" allowEdit="false" />
+			</wm_xt_fabricfolder>
+		<wm_xt_fabricfolder name="Task Comments" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.comment.privileges">
+	<basic name="View Comments" description="Privilege to view task comments" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.viewcomment" allowEdit="false" />
+	<basic name="Add Comment" description="Privilege to add a new comment to a task" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.createcomment" allowEdit="false" />
+	<basic name="Update Comment" description="Privilege to update a comment added to a task" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.updatecomment" allowEdit="false" />
+	<basic name="Update Other People's Comment" description="Privilege to update other people comment added to a task" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.updateotherpeoplecomment" allowEdit="false" />
+	<basic name="Delete Comments" description="Privilege to delete a comment added to a task" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.deletecomment" allowEdit="false" />
+	<basic name="Delete Other People's Comment" description="Privilege to delete other people comment added to a task" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.deleteotherpeoplecomment" allowEdit="false" />
+</wm_xt_fabricfolder><wm_xt_fabricfolder name="Task Collaboration" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.collaboration.privileges">
+	<basic name="View Collaboration Process" description="Privilege to view task collaboration process" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.viewcollaboration" allowEdit="false" />
+	<basic name="Create Collaboration Process" description="Privilege to create new collaboration tasks" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.createcollaboration" allowEdit="false" />
+	<basic name="Update Collaboration Process" description="Privilege to update collaboration process" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.updatecollaboration" allowEdit="false" />
+	<basic name="Delete Collaboration Process" description="Privilege to delete collaboration process" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.deletecollaboration" allowEdit="false" />
+	<basic name="Search User's Collaboration Processes" description="Privilege to search Collaboration Processes user participates with" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.searchusercollaboration" allowEdit="false" />
+	<basic name="Search Other People's Collaboration Processes" description="Privilege to search any collaboration processes" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.privilege.searchallcollaboration" allowEdit="false" />
+</wm_xt_fabricfolder></wm_xt_fabricfolder>
+	</Mode>
+</context><context alias="webm.func.priv.task.engine">
+	<Mode type="sync">
+		<wm_xt_fabricfolder name="LearnerAdHocQA Task" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privileges" description="Container with standard task privileges">
+			<wm_xt_fabricfolder name="Tasks Administration">
+				<basic name="Enable/Disable Task" description="Privilege to modify properties of a task type" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.modifytasktype" allowEdit="false" />
+				<basic name="Delete Task" description="Privilege to delete a task type" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.deletetasktype" allowEdit="false" />
+				<basic name="Queue New Task" description="Privilege to queue new task of this type" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.queuetask" allowEdit="false" />
+			<basic name="Tasks Administration" description="Privilege to administer other people's tasks. This is required in order to be able to access tasks from Task List Management" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.admin" allowEdit="false" /></wm_xt_fabricfolder>
+			<wm_xt_fabricfolder name="Tasks Management">
+				<basic name="View Task Data" description="Privilege to view task business data. This is required in order to be able to search for tasks in the Inbox and Task List Management" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.viewdata" allowEdit="false" />
+				<basic name="View Task Info" description="Privilege to view general task info" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.viewinfo" allowEdit="false" />
+				<basic name="View Task Audit" description="Privilege to view task audit trail" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.viewaudit" allowEdit="false" />
+				<basic name="Complete Task" description="Privilege to complete a task" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.complete" allowEdit="false" />			
+				<basic name="Cancel Task" description="Privilege to cancel a task" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.cancel" allowEdit="false" />			
+				<basic name="Suspend Task" description="Privilege to suspend a task" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.suspend" allowEdit="false" />			
+				<basic name="Resume Task" description="Privilege to resume a task" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.resume" allowEdit="false" />			
+				<basic name="Delegate Task" description="Privilege to delegate a task to people" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.delegate" allowEdit="false" />			
+				<basic name="Accept Task" description="Privilege to accept/unaccept a task to on behalf of other people" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.accept" allowEdit="false" />			
+				<basic name="Assign Task" description="Privilege to assign the task to people" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.assign" allowEdit="false" />
+				<basic name="Modify Task Data" description="Privilege to modify task business data" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.modifydata" allowEdit="false" />
+				<basic name="Modify Task Info" description="Privilege to modify task general info" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.modifyinfo" allowEdit="false" />
+				<basic name="Subscribe to a Task" description="Privilege to subscribe to task notifications" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.subscribe" allowEdit="false" />
+				<basic name="Rollback Task" description="Privilege to rollback task state from audit trail" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.rollback" allowEdit="false" />
+				<basic name="Delete Task" description="Privilege to delete a task" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.delete" allowEdit="false" />
+			</wm_xt_fabricfolder>
+			<wm_xt_fabricfolder name="Rules Management">
+				<basic name="Create New Rule" description="Privilege to create new task rule" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.createrule" allowEdit="false" />
+				<basic name="Modify Rule" description="Privilege to modify task rule" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.modifyrule" allowEdit="false" />
+				<basic name="Modify Rule Variables" description="Privilege to modify task rule variables only" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.modifyrulevars" allowEdit="false" />
+				<basic name="Delete Rule" description="Privilege to delete a task rule" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.deleterule" allowEdit="false" />
+			</wm_xt_fabricfolder>
+		<wm_xt_fabricfolder name="Task Comments" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.comment.privileges">
+	<basic name="View Comments" description="Privilege to view task comments" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.viewcomment" allowEdit="false" />
+	<basic name="Add Comment" description="Privilege to add a new comment to a task" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.createcomment" allowEdit="false" />
+	<basic name="Update Comment" description="Privilege to update a comment added to a task" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.updatecomment" allowEdit="false" />
+	<basic name="Update Other People's Comment" description="Privilege to update other people comment added to a task" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.updateotherpeoplecomment" allowEdit="false" />
+	<basic name="Delete Comments" description="Privilege to delete a comment added to a task" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.deletecomment" allowEdit="false" />
+	<basic name="Delete Other People's Comment" description="Privilege to delete other people comment added to a task" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.deleteotherpeoplecomment" allowEdit="false" />
+</wm_xt_fabricfolder><wm_xt_fabricfolder name="Task Collaboration" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.collaboration.privileges">
+	<basic name="View Collaboration Process" description="Privilege to view task collaboration process" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.viewcollaboration" allowEdit="false" />
+	<basic name="Create Collaboration Process" description="Privilege to create new collaboration tasks" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.createcollaboration" allowEdit="false" />
+	<basic name="Update Collaboration Process" description="Privilege to update collaboration process" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.updatecollaboration" allowEdit="false" />
+	<basic name="Delete Collaboration Process" description="Privilege to delete collaboration process" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.deletecollaboration" allowEdit="false" />
+	<basic name="Search User's Collaboration Processes" description="Privilege to search Collaboration Processes user participates with" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.searchusercollaboration" allowEdit="false" />
+	<basic name="Search Other People's Collaboration Processes" description="Privilege to search any collaboration processes" alias="2B4B2010-0F91-C3D1-A0EC-FDD6410A2848.privilege.searchallcollaboration" allowEdit="false" />
+</wm_xt_fabricfolder></wm_xt_fabricfolder>
+	</Mode>
+</context></CONFIG> 
+ 

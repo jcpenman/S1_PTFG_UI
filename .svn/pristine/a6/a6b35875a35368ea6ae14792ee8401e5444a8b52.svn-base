@@ -1,0 +1,17 @@
+<CONFIG>
+	<CONTEXT alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.task.app">
+		<folder name="Details" description="ProviderAdHocQA Details" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.task.app.details.page" isTaskFolder="false">
+            <page>
+            	<row>
+            		<column>
+            			<wm_task_search___taskviews name="Task View" alias="83759B10-7C1A-EB12-3D6E-2FA1BF1CBE97.task.app.details.portlet">
+                            <layout name="titlebar" value="false"/>
+                            <layout name="border" value="false"/>            			
+            			</wm_task_search___taskviews> 
+                    </column>
+                </row>
+                <hobos/>
+            </page>
+        </folder>
+    </CONTEXT>
+</CONFIG>

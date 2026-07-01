@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/DocumentRegister/WSD/getDocumentEntries_WSD" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="getDocumentEntries_WSD" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/DocumentRegister/WSD/getDocumentEntries_WSD">
+  <wsdl:types>
+    <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/STEPS_PT_UI/DocumentRegister/WSD/getDocumentEntries_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://WMSTEPSIS/STEPS_PT_UI/DocumentRegister/WSD/getDocumentEntries_WSD">
+          
+          <xsd:complexType name="getDocumentEntries">
+            <xsd:sequence>
+              <xsd:element name="learner_id_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getDocumentEntriesResponse">
+            <xsd:sequence>
+              <xsd:element name="getDocumentRegister" nillable="true" type="tns:ArrayOfgetDocumentRegister"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getDocumentRegister">
+            <xsd:sequence>
+              <xsd:element name="session_year" nillable="true" type="xsd:string"/>
+              <xsd:element name="document" nillable="true" type="xsd:string"/>
+              <xsd:element name="received_date" nillable="true" type="xsd:string"/>
+              <xsd:element name="returned_date" nillable="true" type="xsd:string"/>
+              <xsd:element name="last_updated_by" nillable="true" type="xsd:string"/>
+              <xsd:element name="last_updated_on" nillable="true" type="xsd:string"/>
+              <xsd:element name="doc_reg_id" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfgetDocumentRegister">
+<xsd:sequence>
+			<xsd:element name="ArrayOfgetDocumentRegisterItem" type="tns:getDocumentRegister" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getDocumentEntries" type="tns:getDocumentEntries"/>
+			<xsd:element name="getDocumentEntriesResponse" type="tns:getDocumentEntriesResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getDocumentEntries_WSD_PortType_getDocumentEntries">
+    <wsdl:part name="parameters" element="tns:getDocumentEntries">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getDocumentEntries_WSD_PortType_getDocumentEntriesResponse">
+    <wsdl:part name="parameters" element="tns:getDocumentEntriesResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getDocumentEntries_WSD_PortType">
+    <wsdl:operation name="getDocumentEntries">
+      <wsdl:input message="tns:getDocumentEntries_WSD_PortType_getDocumentEntries">
+    </wsdl:input>
+      <wsdl:output message="tns:getDocumentEntries_WSD_PortType_getDocumentEntriesResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="STEPS_PT_UI_DocumentRegister_WSD_getDocumentEntries_WSD_Binder" type="tns:getDocumentEntries_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getDocumentEntries">
+      <soap:operation soapAction="STEPS_PT_UI_DocumentRegister_WSD_getDocumentEntries_WSD_Binder_getDocumentEntries" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getDocumentEntries_WSD">
+    <wsdl:port name="STEPS_PT_UI_DocumentRegister_WSD_getDocumentEntries_WSD_Port" binding="tns:STEPS_PT_UI_DocumentRegister_WSD_getDocumentEntries_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/STEPS_PT_UI.DocumentRegister.WSD:getDocumentEntries_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

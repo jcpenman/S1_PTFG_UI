@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='FooterDefaultviewView' />
+  <property name='preferencesBean' value='Footer' />
+  <design-time-attribute name='portlet' value='Footer' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+    <property name='id' value='messages' />
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='footerForm' />
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <property name='cellmargin' value='2%' />
+      <property name='id' value='footerStaticRow' />
+      <property name='style' value='background-color: white;' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='align' value='left' />
+        <property name='id' value='environmentLabelStaticCell' />
+        <property name='width' value='33%' />
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='environmentLabelHtmlOutputText' />
+          <property name='style' value='font-size: 3em; font-weight: bold;color: #427fed; text-align: left;' />
+          <property name='value' value='#{FooterDefaultviewView.getPTFGEnvironment.result.environment}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='align' value='center' />
+        <property name='id' value='releaseVersionStaticCell' />
+        <property name='style' value='margin-top: 2em;' />
+        <property name='width' value='33%' />
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='versionLabelHtmlOutputText' />
+          <property name='style' value='font-weight: bold; color: #666; text-align: center;' />
+          <property name='value' value='PTFG Version : ' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='specificationHtmlOutputText' />
+          <property name='style' value='text-align: center;' />
+          <property name='value' value='#{FooterDefaultviewView.specification} - ' />
+        </control>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='implementationHtmlOutputText' />
+          <property name='style' value='text-align: center;' />
+          <property name='value' value='#{FooterDefaultviewView.implementation}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <property name='id' value='placeholderStaticCell' />
+        <property name='width' value='33%' />
+      </control>
+    </control>
+  </control>
+</view>
